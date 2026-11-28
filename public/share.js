@@ -31,8 +31,15 @@
     '.shr-menu .shr-ic svg{width:16px;height:16px;display:block}.shr-menu .shr-i.hot .shr-ic{background:var(--sup);color:#fff}' +
     '.shr-menu .shr-t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
     '@media (max-width:700px){.opt-head>h2{flex:1 1 0;min-width:0}.shr-open{width:36px;height:36px;min-height:0;padding:0;display:grid;place-items:center;font-size:0;align-self:flex-start}.shr-open svg{width:17px;height:17px}}.shr-open svg{display:none}@media (max-width:700px){.shr-open svg{display:block}}' +
-    '.shr-hit{outline:2px solid var(--neu,#d9b84a);outline-offset:4px}';
+    '.shr-hit{outline:2px solid var(--neu,#d9b84a);outline-offset:4px}' +
+    '.opt::after,#ax article.card::after,.rev::after,.detail::after{content:"abundancedonors.org";display:block;order:99;align-self:flex-end;margin-top:6px;font:600 11px/1 var(--body,Inter,sans-serif);letter-spacing:.02em;color:var(--muted);opacity:.9;pointer-events:none}';
   var st0 = mk('style'); st0.textContent = css; document.head.append(st0);
+
+  // ---------- preview pages: /groups, /funders, /a/<card>, /g/<group>, /f/<funder> (build-social-pages.py) ----------
+  var SOCIAL = {groups: [], funders: [], cards: []};
+  if (window.fetch) fetch('/cards/social.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { if (j && j.groups) SOCIAL = j; }).catch(function () {});
+  var has = function (list, id) { return (SOCIAL[list] || []).indexOf(id) >= 0; };
+  var qs = function (h) { var q = (h || '').split('?')[1] || ''; return q ? '?' + q : ''; };
 
   // ---------- members: which have their own page, and their X handle ----------
   var MEMBERS = {};
@@ -118,6 +125,8 @@
     }
     drop.forEach(function (d) { if (d !== clone) d.remove(); });
     clone.style.margin = '0'; clone.style.boxSizing = 'border-box'; clone.style.width = W + 'px'; clone.style.minHeight = '0'; clone.style.height = 'auto';
+    // A card that floats over the chart: lay the copy out in place, at its full length, instead of at its spot on the screen.
+    clone.style.position = 'static'; clone.style.left = clone.style.top = clone.style.right = clone.style.bottom = 'auto'; clone.style.transform = 'none'; clone.style.maxHeight = 'none'; clone.style.overflowY = 'visible'; clone.style.overflowX = 'visible';
     // Measure the copy off-screen: with the filters and notes removed it is shorter than the original.
     var probe = mk('div'); probe.style.cssText = 'position:fixed;left:-99999px;top:0;width:' + W + 'px;'; probe.append(clone); document.body.append(probe);
     var H = Math.ceil(clone.getBoundingClientRect().height) || H0; probe.remove();
@@ -128,7 +137,7 @@
     }).then(function (img) {
       var PADX = 20, FOOT = 46, scale = Math.min(2, 4000 / (W + 2 * PADX), 8000 / (H + PADX + FOOT)), c = document.createElement('canvas'), bg = getComputedStyle(document.body).backgroundColor || '#0f1318';
       c.width = Math.round((W + 2 * PADX) * scale); c.height = Math.round((H + PADX + FOOT) * scale);
-      var g = c.getContext('2d'), paint = function () { g.setTransform(scale, 0, 0, scale, 0, 0); g.fillStyle = bg; g.fillRect(0, 0, W + 2 * PADX, H + PADX + FOOT); g.drawImage(img, PADX, PADX, W, H); g.fillStyle = '#9aa6b4'; g.font = '600 14px Inter, system-ui, sans-serif'; g.textBaseline = 'middle'; g.fillText('abundancedonors.org', PADX, H + PADX + FOOT / 2); g.textAlign = 'right'; g.font = '500 13px Inter, system-ui, sans-serif'; g.fillText('BAAJA vote count', W + PADX, H + PADX + FOOT / 2); g.textAlign = 'left'; };
+      var g = c.getContext('2d'), paint = function () { g.setTransform(scale, 0, 0, scale, 0, 0); g.fillStyle = bg; g.fillRect(0, 0, W + 2 * PADX, H + PADX + FOOT); g.drawImage(img, PADX, PADX, W, H); g.fillStyle = '#e8ecf1'; g.font = '700 17px Inter, system-ui, sans-serif'; g.textBaseline = 'middle'; g.fillText('abundancedonors.org', PADX, H + PADX + FOOT / 2); g.fillStyle = '#9aa6b4'; g.textAlign = 'right'; g.font = '500 13px Inter, system-ui, sans-serif'; g.fillText('BAAJA vote count', W + PADX, H + PADX + FOOT / 2); g.textAlign = 'left'; };
       // Safari can skip pictures inside the first paint of an SVG; paint again after a moment.
       paint(); return new Promise(function (res) { setTimeout(function () { paint(); setTimeout(function () { paint(); c.toBlob(function (b) { res(b); }, 'image/png'); }, 120); }, 120); });
     });
@@ -186,12 +195,12 @@
   var hashUrl = function (fn, fallback) { var h = (window[fn] && window[fn]()) || fallback; return SITE + '/' + h; };
   var sections = [
     ['opt-d', function () { var h = (window.CONGRESS_HASH && window.CONGRESS_HASH()) || '', m = /state=([A-Z]{2})/.exec(h); return {title: $('d-title').textContent, url: m ? SITE + '/' + m[1].toLowerCase() : h ? SITE + '/' + h : SITE + '/ca'}; }],
-    ['opt-un', function () { return {title: 'Advocacy groups and unions, against and for', url: hashUrl('UNIONS_HASH', '#unions')}; }],
-    ['opt-f', function () { return {title: 'The funders behind each side', url: hashUrl('FUNDING_HASH', '#funding')}; }]
+    ['opt-un', function () { return {title: 'Advocacy groups and unions, against and for', url: SITE + '/groups' + qs(window.UNIONS_HASH && window.UNIONS_HASH())}; }],
+    ['opt-f', function () { return {title: 'The funders behind each side', url: SITE + '/funders' + qs(window.FUNDING_HASH && window.FUNDING_HASH())}; }]
   ];
   sections.forEach(function (s) { var sec = $(s[0]); if (sec) attach(sec.querySelector('.opt-head'), sec, s[1]); });
   var cards = [].slice.call(document.querySelectorAll('#ax article.card'));
-  cards.forEach(function (c) { var h = c.querySelector('h3'); if (!h) return; var id = slug(h.textContent); c.dataset.card = id; attach(c.querySelector('.ch') || h.parentNode, c, function () { return {title: h.textContent.trim(), url: SITE + '/#analysis?card=' + id}; }); });
+  cards.forEach(function (c) { var h = c.querySelector('h3'); if (!h) return; var id = slug(h.textContent); c.dataset.card = id; attach(c.querySelector('.ch') || h.parentNode, c, function () { return {title: h.textContent.trim(), url: has('cards', id) ? SITE + '/a/' + id : SITE + '/#analysis?card=' + id}; }); });
 
   // A link to one Analysis card: open its section if it is folded, bring it into view, and mark it for a moment.
   var toCard = function () {
@@ -202,4 +211,59 @@
     setTimeout(function () { var y = c.getBoundingClientRect().top + window.scrollY - 140; window.scrollTo({top: Math.max(0, y)}); c.classList.add('shr-hit'); setTimeout(function () { c.classList.remove('shr-hit'); }, 2600); }, 80);
   };
   window.addEventListener('hashchange', toCard); toCard();
+
+  // ---------- a group's, a union's or a funder's card: its own share row ----------
+  var short$ = function (v) { return v >= 1e9 ? '$' + (v / 1e9).toFixed(1) + 'B' : v >= 1e6 ? '$' + (v >= 1e7 ? Math.round(v / 1e6) : (v / 1e6).toFixed(1)) + 'M' : v >= 1e3 ? '$' + Math.round(v / 1e3) + 'K' : '$' + Math.round(v); };
+  var nameOf = function (det) { var h = det.querySelector('h3'); if (!h) return ''; var t = ''; h.childNodes.forEach(function (n) { if (n.nodeType === 3) t += n.textContent; }); return t.trim(); };
+  var detailRow = function (det, kind) {
+    if (det.hidden || det.querySelector('.shr-row')) return;
+    var name = nameOf(det); if (!name) return;
+    var id = slug(name), text, url, title = name;
+    if (kind === 'funder') {
+      var r = (window.FUNDER_ROWS || []).filter(function (x) { return x.name === name; })[0]; if (!r) return;
+      var parts = []; if (r.opp) parts.push(short$(r.opp) + ' to groups against BAAJA'); if (r.sup) parts.push(short$(r.sup) + ' to groups for it');
+      text = name + ' gave ' + (parts.join(' and ') || 'grants to groups on BAAJA') + ', the bipartisan permitting bill. See where the money went:';
+      url = has('funders', id) ? SITE + '/f/' + id : SITE + '/funders?where=all';
+    } else {
+      var o = (typeof ORGS !== 'undefined' ? ORGS : []).filter(function (x) { return x.name === name; })[0];
+      var side = o ? o.side : 'Supports';
+      text = name + (side === 'Opposes' ? ' is against BAAJA' : side === 'Supports' ? ' is for BAAJA' : ' is split on BAAJA') + ', the bipartisan permitting bill. ' + (kind === 'union' ? 'See every union and group on record:' : 'See who funds it:');
+      url = kind === 'group' && has('groups', id) ? SITE + '/g/' + id : SITE + '/groups';
+    }
+    var row = mk('div', 'shr-row'); row.setAttribute('data-noshot', '');
+    row.append(link('shr-b p', 'Post on X', xUrl(text, url)));
+    if (NATIVE && PHONE) row.append(btn('shr-b', 'Share', function () { native({text: text, url: url}); }));
+    row.append(btn('shr-b', 'Copy link', function () { copy(url, this); }));
+    row.append(btn('shr-b', NATIVE && PHONE ? 'Picture' : 'Save picture', function () {
+      var me = this; flash(me, 'Making…');
+      snapshot(det, title).then(function (blob) {
+        if (!blob) throw 0;
+        var file = slug(title) + '.png';
+        if (NATIVE && PHONE && navigator.canShare && navigator.canShare({files: [new File([blob], file, {type: 'image/png'})]})) return navigator.share({files: [new File([blob], file, {type: 'image/png'})], text: text + ' ' + url}).catch(function () {});
+        var u = URL.createObjectURL(blob), a = mk('a'); a.href = u; a.download = file; document.body.append(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000);
+      }).catch(function () { flash(me, 'Could not make it'); });
+    }));
+    var h3 = det.querySelector('h3'), head = h3; while (head && head.parentNode !== det) head = head.parentNode; if (head) det.insertBefore(row, head.nextSibling); else det.append(row);
+  };
+  [['b-detail', 'group'], ['un-detail', 'union'], ['f-detail', 'funder']].forEach(function (p) {
+    var det = $(p[0]); if (!det || !window.MutationObserver) return;
+    new MutationObserver(function () { detailRow(det, p[1]); }).observe(det, {childList: true, attributes: true, attributeFilter: ['hidden']});
+  });
+
+  // A link to one group (#unions?g=sierra-club) or one funder (#funding?f=arnold-ventures): open its card once the chart is drawn.
+  (function () {
+    var h = location.hash, q = new URLSearchParams(h.split('?')[1] || ''), g = /^#(unions|groups)/.test(h) && q.get('g'), f = /^#fund/.test(h) && q.get('f');
+    if (!g && !f) return;
+    var tries = 0, go = function () {
+      if (g) {
+        var o = (typeof ORGS !== 'undefined' ? ORGS : []).filter(function (x) { return slug(x.name) === g; })[0], svg = document.getElementById('un');
+        if (o && window.OPEN_GROUP && svg && svg.querySelector('g')) { var node = null; d3.select(svg).selectAll('g').each(function (d) { if (d && d.k && d.k.group && d.k.group.name === o.name) node = this; }); window.OPEN_GROUP(o, node || svg); return; }
+      } else {
+        var r = (window.FUNDER_ROWS || []).filter(function (x) { return slug(x.name) === f; })[0], fs = document.getElementById('ft');
+        if (r && window.OPEN_FUNDER && fs && fs.querySelector('g')) { window.OPEN_FUNDER(r.name); return; }
+      }
+      if (++tries < 40) setTimeout(go, 150);
+    };
+    setTimeout(go, 300);
+  })();
 })();

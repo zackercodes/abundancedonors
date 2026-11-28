@@ -1364,6 +1364,8 @@ const POP = (function () {
     det.append(el('p', 'Counts only grants named in a public source, so the totals are partial. Click a slice to open its source.', 'd-foot'));
     POP.show(det, node);
   };
+  // Open one funder's card by name, for links to /f/<funder>: on its tile if it has one, else beside the chart.
+  window.OPEN_FUNDER = (name) => { const r = rows.find((x) => x.name === name); if (!r) return false; let node = null; svg.selectAll('g.fund').each(function (t) { if (t.r === r) node = this; }); open(r, node || svg.node()); return true; };
 
   const render = () => {
     POP.close();

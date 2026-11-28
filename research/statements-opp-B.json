@@ -1,0 +1,492 @@
+{
+ "generated": "2026-11-27",
+ "method": "For each of the 16 groups: a web search for the group's name with the bill's name, a search limited to the group's own site, the group's own site search where it has one, and a scan of the group's official Bluesky feed back to late September 2026 through Bluesky's public API. Every item listed was opened and read (press releases, blog posts and letters as full pages or PDFs; Bluesky posts as the post text returned by the API), and every quote was checked by machine against the saved page text. Dates are US Eastern. News items come from Common Dreams, TIME and Field & Stream articles that quote the group by name. Coalition sign-ons already recorded in analysis-timeline.json are not repeated.",
+ "caveats": [
+  "X, Instagram, LinkedIn, Facebook and YouTube were not searched: none could be loaded without a login. Bluesky was the only social platform read, so social posts are undercounted. WE ACT, Public Citizen, Xerces, ELPC, ALDF and IFAW had no Bluesky posts about the bill; no Bluesky account was found for Environment America or EarthRights.",
+  "Environment America: its own statement, 'STATEMENT: Senate votes to advance misguided permitting reform bill' (https://environmentamerica.org/media-center/statement-senate-votes-to-advance-misguided-permitting-reform-bill/), exists in search results but the site returned HTTP 403, the Internet Archive has no copy and could not capture one, so it is not listed. The only item is a news quote already in analysis-timeline.json.",
+  "Climate Justice Alliance's Nov 9 statement is headlined as a response to the Senate's 'vote to pass' the bill, but it was published the night of the Nov 9 procedural vote (page metadata: published Nov 10 02:02 UTC, modified Nov 11), ten days before actual passage.",
+  "Three groups' own words are conditional rather than flat opposition: National Wildlife Federation ('cannot support ... in its current form', with praise for the sponsors), American Bird Conservancy (alert titled 'Fix BAAJA'; oppose unless substantially amended) and Surfrider through the Outdoor Alliance letter ('cannot support ... without significant changes', while backing the transmission title).",
+  "The Surfrider letter item is an Outdoor Alliance coalition letter that Surfrider's CEO signed as one of ten member groups; Surfrider did not lead it. The quote is the coalition's wording.",
+  "The WE ACT Nov 20 item is a joint release with the Platform for a Just Climate; the bill is rejected in the release's headline and summary, and Peggy Shepard's own quote in it does not name the bill. The Sept 30 coalition statement appears under both WE ACT and Climate Justice Alliance because each co-led it and published it on its own site.",
+  "Dates of undated pages: the American Bird Conservancy alert is dated from its form record (created Nov 18, updated Nov 23); the Climate Justice Alliance campaign page from page metadata (first published Oct 15, text updated after Nov 19); the SUWA action alert shows Nov 20 but its URL ('tell-your-senators') suggests an earlier version aimed at the Senate.",
+  "The Oil Change International Nov 19 analysis and the TIME article were read through a fetch tool, not saved locally; their quotes were checked against a Common Dreams article quoting the analysis and Oil Change's own Bluesky post quoting the TIME piece.",
+  "IFAW's petition page (action.ifaw.org/page/189823) was opened and left out: it is about H.R. 1897, the ESA Amendments Act, not this bill. A Nov 12 Common Dreams op-ed on the bill's Endangered Species Act provisions is by Defenders of Wildlife staff, not any group here."
+ ],
+ "groups": {
+  "Climate Justice Alliance": [
+   {
+    "date": "2026-10-27",
+    "form": "press release",
+    "outlet": "Climate Justice Alliance",
+    "title": "More than 100 Environmental, Faith and Labor Groups Urge Senators Heinrich and Whitehouse to Reject Permitting Bill Ahead of November 9 Vote",
+    "quote": "BAAJA codifies environmental injustice",
+    "what": "Announces a CJA-led letter from over 100 groups asking Heinrich and Whitehouse to reject the bill for gutting environmental laws and locking in fossil fuel projects.",
+    "url": "https://climatejusticealliance.org/100ej-groups-letter-opposing-baaja/"
+   },
+   {
+    "date": "2026-11-03",
+    "form": "blog post",
+    "outlet": "Climate Justice Alliance",
+    "title": "New Permitting Bill in Senate Would Lock in Fossil Fuel Dominance for Generations",
+    "quote": "This bill would gut bedrock environmental laws created over half a century ago",
+    "what": "Executive director KD Chavez walks through how the bill widens review exemptions, limits Tribal input and lets polluters sue the government.",
+    "url": "https://climatejusticealliance.org/baaja-fossil-fuel-dominance/"
+   },
+   {
+    "date": "2026-11-09",
+    "form": "statement",
+    "outlet": "Climate Justice Alliance",
+    "title": "Senate's vote to pass BAAJA \"betrays families and communities across this country\"",
+    "quote": "This vote is shameful.",
+    "what": "Legislative director Mar Zepeda Salazar, after the Nov 9 Senate vote (which the release calls passage), says the bill was written by polluting industries behind closed doors.",
+    "url": "https://climatejusticealliance.org/senate-vote-baaja-betrayal/"
+   },
+   {
+    "date": "2026-10-15",
+    "form": "action alert",
+    "outlet": "Climate Justice Alliance",
+    "title": "The Bipartisan American \"Affordability and Jobs\" Act (BAAJA) Is a Dirty Deal.",
+    "quote": "BAAJA will cost communities in every state and territory the most",
+    "what": "Campaign page (first posted Oct 15, updated after Senate passage) asking people to call House members and Hakeem Jeffries to oppose the bill.",
+    "url": "https://climatejusticealliance.org/baaja/"
+   },
+   {
+    "date": "2026-09-30",
+    "form": "statement",
+    "outlet": "Climate Justice Alliance",
+    "title": "Broad Coalition Demands Affordable, Safe Energy, Rejects Polluter-Driven Permitting Reform",
+    "quote": "this deal was negotiated in the dark",
+    "what": "Joint statement CJA co-led with GreenLatinos, Indigenous Environmental Network, WE ACT and Western Environmental Law Center opposing the bill on introduction day.",
+    "url": "https://climatejusticealliance.org/broadcoalitionrejects-polluter-driven-permitting-reform/"
+   },
+   {
+    "date": "2026-11-18",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "We're down to the wire on BAAJA, and any calls this morning will be extremely important.",
+    "quote": "BAAJA is the biggest rollback in environmental protections, an attack on Tribal sovereignty",
+    "what": "Asks followers to call their senators before the final cloture vote and say no to the bill.",
+    "url": "https://bsky.app/profile/cjaourpower.bsky.social/post/3n2lv5mmbgs25"
+   }
+  ],
+  "WE ACT for Environmental Justice": [
+   {
+    "date": "2026-11-17",
+    "form": "press release",
+    "outlet": "WE ACT for Environmental Justice",
+    "title": "We Demand Real Clean Energy Solutions, Not A Sell-Out BAAJA Permitting Bill That Sacrifices Our Communities",
+    "quote": "We demand this insidious bill be blocked",
+    "what": "Chief federal officer Leslie Fields calls the bill a rushed backroom deal that betrays environmental justice communities and urges Congress to block it before the Nov 18 vote.",
+    "url": "https://weact.org/updates/we-demand-real-clean-energy-solutions-not-a-sell-out-baaja-permitting-bill-that-sacrifices-our-communities/"
+   },
+   {
+    "date": "2026-09-30",
+    "form": "statement",
+    "outlet": "WE ACT for Environmental Justice",
+    "title": "Broad Coalition Demands Affordable, Safe Energy, Rejects Polluter-Driven Permitting Reform",
+    "quote": "it will enable a no-guardrails buildout of dangerous projects",
+    "what": "Joint statement WE ACT co-led on introduction day saying the deal would harm health, raise energy costs and lock in fossil fuel projects in overburdened communities.",
+    "url": "https://weact.org/updates/broad-coalition-demands-affordable-safe-energy-rejects-polluter-driven-permitting-reform/"
+   },
+   {
+    "date": "2026-11-20",
+    "form": "press release",
+    "outlet": "WE ACT for Environmental Justice",
+    "title": "Coalitions Launch New Just Climate Agenda, Reject BAAJA as Giveaway to Dirty Data Centers",
+    "quote": "rejecting BAAJA as a giveaway to big tech and polluters",
+    "what": "Joint release on a Nov 19 Capitol event WE ACT co-hosted, offering an environmental justice agenda as the alternative; Peggy Shepard's own quote does not name the bill.",
+    "url": "https://weact.org/updates/coalitions-launch-new-just-climate-agenda-reject-baaja-as-giveaway-to-dirty-data-centers/"
+   }
+  ],
+  "Oil Change International": [
+   {
+    "date": "2026-09-30",
+    "form": "press release",
+    "outlet": "Common Dreams",
+    "title": "A Blatant Giveaway to Big Oil and Big Tech: Oil Change International Opposes Potential Permitting Bill",
+    "quote": "We urge all senators to stand firm against this bill.",
+    "what": "US campaigns manager Collin Rees says the deal would worsen the climate crisis, speed fossil fuel and data center projects and raise electricity prices.",
+    "url": "https://www.commondreams.org/newswire/a-blatant-giveaway-to-big-oil-and-big-tech-oil-change-international-opposes-potential-permitting-bill"
+   },
+   {
+    "date": "2026-10-22",
+    "form": "analysis",
+    "outlet": "Oil Change International",
+    "title": "The Permitting Bill Is The Fossil Fuel Industry's Climate Action Kill Switch",
+    "quote": "This means no fossil fuel phaseout, ever.",
+    "what": "Research co-director Lorne Stockman argues the bill would lock in Trump-era EPA rollbacks and stop future administrations from reining in fossil fuels.",
+    "url": "https://oilchange.org/blogs/permitting-bill-emissions/"
+   },
+   {
+    "date": "2026-11-07",
+    "form": "press release",
+    "outlet": "Oil Change International",
+    "title": "BAAJA is still Bad: Congress Must Reject This Fossil Fuel Giveaway",
+    "quote": "It is exactly what the fossil fuel industry has been asking for years.",
+    "what": "Executive director Elizabeth Bast reaffirms opposition after the amendment, saying the bill leaves US emissions far short of even a modest 2040 climate goal.",
+    "url": "https://oilchange.org/news/baaja-is-still-bad-congress-must-reject-this-fossil-fuel-giveaway/"
+   },
+   {
+    "date": "2026-11-11",
+    "form": "statement",
+    "outlet": "Common Dreams",
+    "title": "Oil Change International Response to New Amendments to BAAJA",
+    "quote": "The Senate must not rush to vote on this bill.",
+    "what": "Elizabeth Bast says the amendments do not fix the bill, which still fast-tracks fossil fuel projects and will not lower household energy costs.",
+    "url": "https://www.commondreams.org/newswire/oil-change-international-response-to-new-amendments-to-baaja"
+   },
+   {
+    "date": "2026-11-19",
+    "form": "analysis",
+    "outlet": "Oil Change International",
+    "title": "BAAJA Fails to Stop Skyrocketing Energy Prices",
+    "quote": "does not address affordability or the climate crisis",
+    "what": "Lorne Stockman uses Rhodium Group numbers to argue household electricity bills would still be about $157 a year higher in 2040 with the bill.",
+    "url": "https://oilchange.org/blogs/baaja-fails-affordability/"
+   },
+   {
+    "date": "2026-11-10",
+    "form": "news quote",
+    "outlet": "TIME",
+    "title": "Congress's Permitting Bill Is a 'Massive Giveaway' to the AI Data Center Industry, Critics Warn",
+    "quote": "This bill is a massive giveaway to the data center industry",
+    "what": "US campaigns manager Allie Rosenbluth tells TIME the bill goes against what midterm voters wanted and opens a backdoor for fossil fuels through data centers.",
+    "url": "https://time.com/article/2026/11/10/permitting-bill-data-centers/"
+   }
+  ],
+  "Environment America": [
+   {
+    "date": "2026-11-10",
+    "form": "news quote",
+    "outlet": "Common Dreams",
+    "title": "Days After Midterm Blowout, 22 Democrats Join GOP to Advance 'Massive Giveaway' to Big Oil",
+    "quote": "we definitely shouldn't be taking away the public's right to weigh in on projects",
+    "what": "Executive director Lisa Frank, after the Nov 9 vote, says clean energy does not require endangering wildlife, weakening water rules or cutting the public out.",
+    "url": "https://www.commondreams.org/news/senate-advances-permitting-reform"
+   }
+  ],
+  "National Wildlife Federation": [
+   {
+    "date": "2026-11-08",
+    "form": "press release",
+    "outlet": "National Wildlife Federation",
+    "title": "National Wildlife Federation Cannot Support Permitting Package in its Current Form",
+    "quote": "we cannot support the legislation in its current form",
+    "what": "President Collin O'Mara praises the sponsors and the grid provisions but says certain harm to wildlife should not be traded for uncertain climate benefits.",
+    "url": "https://www.nwf.org/Home/Latest-News/Press-Releases/2026/11-8-26-Permitting-Statement"
+   },
+   {
+    "date": "2026-11-20",
+    "form": "press release",
+    "outlet": "National Wildlife Federation",
+    "title": "House Should Listen to Tribes, States, Communities, Conservationists",
+    "quote": "too many flaws to be rushed through the lame-duck session of Congress",
+    "what": "After Senate passage, O'Mara asks the House to set the bill aside and write its own permitting proposal next year.",
+    "url": "https://www.nwf.org/Home/Latest-News/Press-Releases/2026/11-20-26-BAAJA-House"
+   },
+   {
+    "date": "2026-11-25",
+    "form": "news quote",
+    "outlet": "Field & Stream",
+    "title": "Controversial Senate Bill Would Speed Up Development on Public Lands",
+    "quote": "it kind of locks it in once it's done",
+    "what": "Sporting advocacy director Aaron Kindle says NWF favors permitting reform but this bill narrows reviews, locks in permits and is moving too fast.",
+    "url": "https://fieldandstream.com/stories/conservation/public-lands-and-waters/bajaa-permitting-bill-public-lands"
+   },
+   {
+    "date": "2026-11-09",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "We cannot support the permitting bill (BAAJA) in its current form.",
+    "quote": "We urge Congress: don't rush this.",
+    "what": "Says NWF cannot back the bill as written and asks Congress to work with states and Tribes instead of rushing.",
+    "url": "https://bsky.app/profile/nwf.org/post/3mzvmzkcsef2r"
+   },
+   {
+    "date": "2026-11-16",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "Without substantial changes, the Bipartisan American Affordability and Jobs Act is too risky for nature and wildlife.",
+    "quote": "is too risky for nature and wildlife",
+    "what": "Asks followers to tell Congress, through the NWF Action Fund, to vote against the bill unless it is changed.",
+    "url": "https://bsky.app/profile/nwf.org/post/3n2h53d2kte2s"
+   }
+  ],
+  "Southern Environmental Law Center": [
+   {
+    "date": "2026-11-09",
+    "form": "press release",
+    "outlet": "Southern Environmental Law Center",
+    "title": "Updates to BAAJA make it a worse deal for the South",
+    "quote": "We would like to see such legislation come forward, but this bill isn't it",
+    "what": "Says the manager's amendment added ambiguity and exempted Southern monopoly utilities from the transmission planning that was one of the bill's few good parts.",
+    "url": "https://www.selc.org/press-release/selc-statement-baaja-cloture-vote/"
+   },
+   {
+    "date": "2026-11-19",
+    "form": "press release",
+    "outlet": "Southern Environmental Law Center",
+    "title": "Senate vote for BAAJA puts fossil fuels over communities",
+    "quote": "We hope that the House will vote this bill down",
+    "what": "After passage, SELC says the bill takes court access and public input from Southern communities and was pushed through with no hearings or floor amendments.",
+    "url": "https://www.selc.org/press-release/baaja-senate-vote/"
+   },
+   {
+    "date": "2026-11-20",
+    "form": "analysis",
+    "outlet": "Southern Environmental Law Center",
+    "title": "How a bad deal in Congress would cause lasting harm to the South",
+    "quote": "We shouldn't have to work with artificial urgency.",
+    "what": "SELC's experts explain how the bill would speed gas plants and data centers, cut the public out of pipeline decisions and lock in bad permits.",
+    "url": "https://www.selc.org/news/how-a-bad-deal-in-congress-would-cause-lasting-harm-to-the-south/"
+   },
+   {
+    "date": "2026-09-30",
+    "form": "press release",
+    "outlet": "Southern Environmental Law Center",
+    "title": "\"Bipartisan American Affordability and Jobs Act\" would roll back environmental protections for communities",
+    "quote": "uses the idea of permitting reform as a smoke screen for weakening environmental protections",
+    "what": "Introduction-day release listing first concerns: a short deadline to sue, weaker state water authority, weaker species protections and Trump-era decisions made irreversible.",
+    "url": "https://www.selc.org/press-release/bipartisan-american-affordability-and-jobs-act-would-roll-back-environmental-protections-for-communities/"
+   },
+   {
+    "date": "2026-11-12",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "The Senate is debating legislation that would fast-track data center development",
+    "quote": "Tell your senator: Vote NO on BAAJA",
+    "what": "Links to SELC's action page, which calls the bill a fossil fuel industry wish list, and asks people to contact their senator.",
+    "url": "https://bsky.app/profile/selc.bsky.social/post/3n25deavnky24"
+   }
+  ],
+  "Conservation Law Foundation": [
+   {
+    "date": "2026-11-09",
+    "form": "press release",
+    "outlet": "Conservation Law Foundation",
+    "title": "Senate Permitting Bill Puts Communities at Risk",
+    "quote": "Senators should vote no and send negotiators back to write a bill",
+    "what": "President Brad Campbell says permitting needs an overhaul but this revised deal strips agencies, states, tribes and communities of power to stop harmful projects.",
+    "url": "https://www.clf.org/newsroom/senate-permitting-bill-puts-communities-at-risk/"
+   },
+   {
+    "date": "2026-11-23",
+    "form": "blog post",
+    "outlet": "Conservation Law Foundation",
+    "title": "What Is the BAAJA Bill? Clean Water, Wildlife, and Communities at Risk",
+    "quote": "CLF opposes this irresponsible bill alongside community partners and environmental advocates",
+    "what": "Explainer calling the bill the most sweeping rollback of environmental law in decades and asking readers to urge House members to oppose it.",
+    "url": "https://www.clf.org/blog/baaja-bill-explainer/"
+   },
+   {
+    "date": "2026-09-30",
+    "form": "press release",
+    "outlet": "Conservation Law Foundation",
+    "title": "Senate's Backroom Energy Deal Puts Clean Energy at Risk",
+    "quote": "appears to adopt a fossil fuel industry wish-list",
+    "what": "Brad Campbell says the bill came from a backroom negotiation and rests on a Trump promise to allow clean energy that he will break.",
+    "url": "https://www.clf.org/newsroom/senates-backroom-energy-deal-puts-communities-and-clean-energy-at-risk/"
+   },
+   {
+    "date": "2026-11-16",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "URGENT: BAAJA could weaken critical protections for clean water, endangered species, and communities",
+    "quote": "Tell your senators to vote NO today.",
+    "what": "Warns the bill would make it easier to destroy wetlands and increase pollution, with a link to CLF's action form.",
+    "url": "https://bsky.app/profile/theclf.bsky.social/post/3n2hbgwirws2m"
+   },
+   {
+    "date": "2026-11-23",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "What makes BAAJA so bad? Well, if Trump wholeheartedly supports it, that should tell you something.",
+    "quote": "Tell your representative today to vote NO on BAAJA.",
+    "what": "Says the bill would benefit Big Oil and data center developers while weakening environmental protections.",
+    "url": "https://bsky.app/profile/theclf.bsky.social/post/3n2yp6td5aa2s"
+   }
+  ],
+  "International Fund for Animal Welfare": [
+   {
+    "date": "2026-11-06",
+    "form": "blog post",
+    "outlet": "International Fund for Animal Welfare",
+    "title": "Attacks on the Endangered Species Act put US wildlife at risk",
+    "quote": "shows a flagrant disregard for the American public's love of imperiled wildlife and habitats",
+    "what": "Explains how the bill would redefine best available science and hand species reviews to states, with a call script; a Nov 20 update condemns Senate passage.",
+    "url": "https://www.ifaw.org/journal/endangered-species-act-proposed-changes-wildlife"
+   }
+  ],
+  "American Bird Conservancy": [
+   {
+    "date": "2026-11-18",
+    "form": "action alert",
+    "outlet": "American Bird Conservancy",
+    "title": "Support Protections for Birds and their Habitats: Fix BAAJA",
+    "quote": "this bill would put birds and their habitats at unprecedented risk",
+    "what": "Backs faster renewable energy approvals but asks supporters to tell Congress to oppose the bill unless its review exemptions and court limits are substantially amended.",
+    "url": "https://act.abcbirds.org/a/take-action-federal-baaja"
+   },
+   {
+    "date": "2026-11-24",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "The Bipartisan American Affordability and Jobs Act (BAAJA) is intended to streamline renewable energy projects",
+    "quote": "it would significantly reduce protections for birds and other wildlife",
+    "what": "Says the bill in its current form weakens protections under laws like the Endangered Species Act and links to the action alert.",
+    "url": "https://bsky.app/profile/abcbirds.bsky.social/post/3n33nasg63c2o"
+   }
+  ],
+  "Animal Legal Defense Fund": [],
+  "Public Citizen": [
+   {
+    "date": "2026-11-06",
+    "form": "statement",
+    "outlet": "Public Citizen",
+    "title": "Public Citizen Opposes Senate Permitting Bill",
+    "quote": "It fast-tracks the permitting of all manner of projects",
+    "what": "Climate Program director David Arkush says the transmission and ratepayer parts are strong but outweighed by weakened environmental laws, more LNG exports and gas-powered data centers.",
+    "url": "https://www.citizen.org/news/public-citizen-opposes-senate-permitting-bill/"
+   },
+   {
+    "date": "2026-11-08",
+    "form": "analysis",
+    "outlet": "Public Citizen",
+    "title": "Senate Permitting Legislation—S. 5653, or BAAJA—Undermines Regulation of Existing LNG Exports, Exposing Consumers To Massive Affordability Harm",
+    "quote": "BAAJA will have catastrophic impacts not only on the climate",
+    "what": "Energy Program director Tyson Slocum argues Title IV would stop the Energy Department from modifying existing LNG export authorizations, locking in exports that raise domestic prices.",
+    "url": "https://www.citizen.org/article/senate-permitting-legislation-baaja-lng-exports-affordability-harm/"
+   },
+   {
+    "date": "2026-11-08",
+    "form": "news quote",
+    "outlet": "Common Dreams",
+    "title": "Despite Midterm Win, Are Democrats About to Help GOP Pass 'Massive Giveaway' to Big Oil and Big Tech?",
+    "quote": "This is not the time to pass a bill that enables Big Tech",
+    "what": "David Arkush says voters just rejected data centers and a better deal can be reached once the new Congress is seated.",
+    "url": "https://www.commondreams.org/news/democrats-permitting-reform"
+   }
+  ],
+  "Surfrider Foundation": [
+   {
+    "date": "2026-10-27",
+    "form": "blog post",
+    "outlet": "Surfrider Foundation",
+    "title": "How Upcoming Congressional Actions Could Elevate the Risk of Offshore Drilling",
+    "quote": "the bill threatens those very climate benefits",
+    "what": "Policy lead Katie Day says the bill helps renewables but also locks in fossil fuel and seabed mining projects and weakens water law; Surfrider wants a no vote.",
+    "url": "https://www.surfrider.org/news/how-upcoming-congressional-actions-could-elevate-the-risk-of-offshore-drilling"
+   },
+   {
+    "date": "2026-10-29",
+    "form": "letter",
+    "outlet": "Outdoor Alliance (PDF hosted by The Mountaineers)",
+    "title": "Re: Bipartisan American Affordability and Jobs Act",
+    "quote": "we cannot support this legislation without significant changes",
+    "what": "Letter from the ten-member Outdoor Alliance, signed by Surfrider CEO Chad Nelsen, backing the transmission title but asking senators to strike the water-certification and project-certainty sections.",
+    "url": "https://www.mountaineers.org/conservation/advocacy/comment-letters/2026/10-29-2026-oa-comments-on-baaja-permitting-reform.pdf"
+   },
+   {
+    "date": "2026-11-12",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "On Monday, the Senate advanced a permitting reform bill that threatens our ocean, coasts, and communities",
+    "quote": "Call your senators today and tell them to vote NO on BAAJA",
+    "what": "Says the bill rolls back clean water protections and fast-tracks fossil fuel extraction projects.",
+    "url": "https://bsky.app/profile/surfrider.org/post/3n25e6uwwes2u"
+   },
+   {
+    "date": "2026-11-20",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "Urgent Action Needed! Yesterday, the Senate passed a permitting reform bill",
+    "quote": "threatens our ocean, coasts, and communities",
+    "what": "After Senate passage, says House members now have a chance to stop the bill from becoming law.",
+    "url": "https://bsky.app/profile/surfrider.org/post/3n2r4xh5ew225"
+   }
+  ],
+  "Southern Utah Wilderness Alliance": [
+   {
+    "date": "2026-11-03",
+    "form": "statement",
+    "outlet": "Southern Utah Wilderness Alliance",
+    "title": "SUWA Statement on Bipartisan American Affordability and Jobs Act of 2026 – 11.3.26",
+    "quote": "This bill imperils those hard-won protections and places industry in the driver's seat",
+    "what": "DC director Travis Hammill says the bill would lock in mining, drilling and data center permits on Utah public lands and weaken protection of cultural sites.",
+    "url": "https://suwa.org/suwa-statement-on-bipartisan-american-affordability-and-jobs-act-of-2026-11-3-26/"
+   },
+   {
+    "date": "2026-11-19",
+    "form": "statement",
+    "outlet": "Southern Utah Wilderness Alliance",
+    "title": "SUWA Statement on Senate Passage of Bipartisan American Affordability and Jobs Act (BAAJA) – 11.19.26",
+    "quote": "This fight is not over.",
+    "what": "Travis Hammill says the Senate undermined the laws that protect southern Utah and asks people to urge their House member to vote no.",
+    "url": "https://suwa.org/suwa-statement-on-senate-passage-of-bipartisan-american-affordability-and-jobs-act-baaja-11-19-26/"
+   },
+   {
+    "date": "2026-11-20",
+    "form": "action alert",
+    "outlet": "Southern Utah Wilderness Alliance",
+    "title": "Tell Your Representative to Oppose the Permitting Reform Bill (BAAJA)!",
+    "quote": "poses one of the most significant threats to America's public lands",
+    "what": "Asks supporters to contact House members, saying the bill could block action on mining claims in Bears Ears and Grand Staircase-Escalante.",
+    "url": "https://suwa.org/tell-your-senators-to-oppose-the-permitting-reform-bill/"
+   },
+   {
+    "date": "2026-11-09",
+    "form": "statement",
+    "outlet": "Southern Utah Wilderness Alliance",
+    "title": "SUWA Statement on Initial Senate Vote on Bipartisan American Affordability and Jobs Act of 2026 – 11.9.26",
+    "quote": "you should be opposed to this bill",
+    "what": "Issued after the 73-25 vote to proceed; repeats that the bill puts industry in charge of public lands decisions and asks people to contact senators.",
+    "url": "https://suwa.org/suwa-statement-on-initial-senate-vote-on-bipartisan-american-affordability-and-jobs-act-of-2026-11-9-26/"
+   },
+   {
+    "date": "2026-11-20",
+    "form": "social post",
+    "outlet": "Bluesky",
+    "title": "Last night, the Senate voted 62-33 to pass BAAJA.",
+    "quote": "This bill could lock in harmful development projects on public lands",
+    "what": "Says the bill could block future action on more than 200 mining claims in Bears Ears and Grand Staircase-Escalante.",
+    "url": "https://bsky.app/profile/protectwildutah.bsky.social/post/3n2r43esjis2h"
+   }
+  ],
+  "Xerces Society": [],
+  "Environmental Law & Policy Center": [
+   {
+    "date": "2026-10-27",
+    "form": "blog post",
+    "outlet": "Environmental Law & Policy Center",
+    "title": "Don't Eviscerate Clean Water Programs with the Permitting Reform Bill",
+    "quote": "ELPC is opposing BAAJA in its current form",
+    "what": "Senior attorney Nancy Stoner says the fossil fuel benefits match or exceed the renewable ones and come at the cost of gutting core environmental laws.",
+    "url": "https://elpc.org/blog/dont-eviscerate-clean-water-programs-with-the-permitting-reform-bill/"
+   },
+   {
+    "date": "2026-09-30",
+    "form": "press release",
+    "outlet": "Environmental Law & Policy Center",
+    "title": "Senate Bill Would Codify Worst of Trump Administration Rollbacks of Water Protections",
+    "quote": "This bill contains an industry wish list of Clean Water Act exemptions",
+    "what": "Nancy Stoner says the bill would curtail state and Tribal power under Clean Water Act Section 401 and should leave that section out.",
+    "url": "https://elpc.org/news/senate-bill-would-codify-worst-of-trump-administration-rollbacks-of-water-protections/"
+   },
+   {
+    "date": "2026-10-16",
+    "form": "analysis",
+    "outlet": "Environmental Law & Policy Center",
+    "title": "BAAJA's Clean Water Act Provisions Drastically Narrow Existing CWA Section 401",
+    "quote": "would eviscerate existing authority of states and Tribes to protect water quality",
+    "what": "Legal memo arguing the bill's Section 401 changes reach every federally permitted activity, not only pipelines and transmission lines, and compound pending Trump water rules.",
+    "url": "https://elpc.org/wp-content/uploads/2026/10/ELPC-BAAJA-CWA-Analysis-10.16.26.pdf"
+   }
+  ],
+  "EarthRights International": []
+ },
+ "nothing_found": {
+  "Animal Legal Defense Fund": "Web search, aldf.org site search for 'BAAJA' (zero results) and 'permitting' (29 results, none about this bill), and its Bluesky feed back to before September 2026: nothing about S. 5653. The only trace is its sign-on to the Oct 6 Endangered Species Act letter already in analysis-timeline.json.",
+  "Xerces Society": "Web search, xerces.org site search for 'BAAJA' and 'permitting', and its Bluesky feed since May 2026: nothing about this bill. Its Endangered Species Act pages are about the 2025 agency rule changes. Only the Oct 5 coalition letter sign-on is known.",
+  "EarthRights International": "Web search and earthrights.org site search for 'BAAJA' (zero results) and 'permitting reform' (only 2022-era posts): nothing about this bill. Its 2026 releases are about protest language in the pipeline safety bill. No Bluesky account found. Only the Oct 5 coalition letter sign-on is known."
+ }
+}

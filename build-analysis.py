@@ -54,8 +54,7 @@ STYLE = """
 /*END-AN-STYLE*/
 """
 
-LEDE = ('<p class="lede">This report was compiled for California donors planning end-of-year gifts to policymaking organizations. Each card is one way to look at '
-        'who funds each side of the permitting bill, drawn from public records. Red is against the bill, blue is for it. '
+LEDE = ('<p class="lede">This report was compiled for California donors planning end-of-year gifts to policymaking organizations. '
         'How the numbers were made, and a form to report an error, are on the <a href="/#analysis">methodology page</a>.</p>')
 
 

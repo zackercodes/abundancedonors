@@ -822,5 +822,24 @@
   "misc": 1159558,
   "profund": 0,
   "formtype": 0
+ },
+ {
+  "entity": "Bipartisan Policy Center Action (c4)",
+  "family": "Bipartisan Policy Center",
+  "listed": 4920917,
+  "fy": "2024",
+  "matched": true,
+  "year": 2024,
+  "total": 4920917,
+  "contrib": 4824341,
+  "program": 0,
+  "invest": 96576,
+  "royalties": 0,
+  "rent": 0,
+  "events": 0,
+  "sales": 0,
+  "misc": 0,
+  "profund": 0,
+  "formtype": 0
  }
 ]

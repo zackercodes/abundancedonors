@@ -1,0 +1,179 @@
+<title>Abundance Donors Footer Options</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: four full-width footer mockups stacked, each sitting under a stub of the page it closes. Site tokens, single dark look. */
+:root {
+  --bg: #0f1318; --panel: #181e27; --fg: #e8ecf1; --muted: #9aa6b4; --line: #2c3541;
+  --opp: #e5484d; --sup: #3d8fe6; --neu: #d9b84a;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+html { background: var(--bg); }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); line-height: 1.5; font-size: 16px; }
+.page { padding-block: 28px 64px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 44px; }
+h1 { font-family: var(--display); font-weight: 600; font-size: 1.7rem; margin: 0; text-wrap: balance; }
+.intro { margin: 8px 0 0; color: var(--muted); max-width: 68ch; text-wrap: pretty; }
+.intro b { color: var(--fg); font-weight: 600; }
+.option { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.o-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.o-tag { font-family: var(--display); font-weight: 600; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.o-head h2 { font-family: var(--display); font-weight: 600; font-size: 1.2rem; margin: 0; }
+.o-pick { font-size: 0.78rem; font-weight: 600; color: var(--neu); border: 1px solid color-mix(in srgb, var(--neu) 50%, transparent); padding: 1px 8px; }
+.o-note { margin: 0; color: var(--muted); font-size: 0.92rem; max-width: 80ch; text-wrap: pretty; }
+.stage { border: 1px solid var(--line); background: var(--bg); padding: 0 20px 22px; display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.stub { background: var(--panel); border: 1px solid var(--line); border-top: 0; padding: 14px 18px; color: var(--muted); font-size: 0.9rem; }
+
+/* Shared footer pieces */
+.f { color: var(--muted); font-size: 0.9rem; min-width: 0; }
+.f p { margin: 0; text-wrap: pretty; }
+.f a { color: var(--sup); font-weight: 600; text-underline-offset: 3px; }
+.f a:hover { color: var(--fg); }
+.f .lab { font-family: var(--display); font-weight: 600; font-size: 0.76rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--fg); margin: 0 0 6px; }
+.f button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+.f button:focus-visible, .f a:focus-visible { outline: 2px solid var(--sup); outline-offset: 3px; }
+.pm { display: inline-flex; flex: none; width: 20px; height: 20px; align-items: center; justify-content: center; border: 1px solid var(--line); color: var(--muted); font-weight: 500; line-height: 1; }
+.pm::before { content: "+"; }
+[aria-expanded="true"] .pm::before { content: "\2212"; }
+.cols { display: grid; gap: 22px 40px; }
+.cols.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cols.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* A: one line */
+.fa { border-top: 1px solid var(--line); padding-top: 14px; display: flex; flex-direction: column; gap: 16px; }
+.fa .bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 28px; }
+.fa .tog { display: inline-flex; align-items: center; gap: 9px; font-family: var(--display); font-weight: 600; font-size: 0.95rem; color: var(--fg); }
+.fa .tog:hover .pm { border-color: var(--muted); color: var(--fg); }
+
+/* B: three drawers */
+.fb { border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.fb .tab { grid-row: 1; display: flex; align-items: flex-start; gap: 10px; padding: 14px 18px 14px 0; border-top: 2px solid transparent; margin-top: -1px; }
+.fb .tab + .pan + .tab { padding-left: 18px; border-left: 1px solid var(--line); }
+.fb .tab b { display: block; font-family: var(--display); font-weight: 600; font-size: 0.95rem; color: var(--fg); }
+.fb .tab span.t { display: block; font-size: 0.84rem; }
+.fb .tab[aria-expanded="true"] { border-top-color: var(--sup); }
+.fb .tab:hover b { color: #fff; }
+.fb .pan { grid-row: 2; grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 14px; }
+
+/* C: a taste of each */
+.fc { border-top: 1px solid var(--line); padding-top: 18px; display: flex; flex-direction: column; gap: 12px; }
+.fc.shut .cols p:not(.lab) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.fc .more { align-self: flex-start; display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 0.86rem; color: var(--fg); }
+
+/* D: open, three columns */
+.fd { background: var(--panel); border-top: 1px solid var(--line); margin: 0 -20px -22px; padding: 22px 20px 24px; }
+
+@media (max-width: 760px) {
+  .page { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); gap: 36px; }
+  .stage { padding: 0 14px 18px; }
+  .cols.two, .cols.three { grid-template-columns: minmax(0, 1fr); }
+  .fb { grid-template-columns: minmax(0, 1fr); }
+  .fb .tab, .fb .pan { grid-row: auto; grid-column: 1; }
+  .fb .tab, .fb .tab + .pan + .tab { padding: 12px 0; border-left: 0; border-top: 1px solid var(--line); margin-top: 0; }
+  .fb .tab:first-child { border-top: 0; }
+  .fb .tab[aria-expanded="true"] { border-top-color: var(--line); }
+  .fb .pan { border-top: 0; padding: 0 0 14px 30px; }
+  .fd { margin: 0 -14px -18px; padding: 18px 14px 20px; }
+}
+</style>
+
+<div class="page">
+  <header>
+    <h1>Footer options for abundancedonors.org</h1>
+    <p class="intro">Four ways to set the same footer. Every one carries all three paragraphs word for word; they differ in how much shows before a click. <b>The mockups work:</b> click them. Each sits under a stub of the page so you can judge it in place.</p>
+  </header>
+
+  <!-- A -->
+  <section class="option">
+    <div class="o-head"><span class="o-tag">Option A</span><h2>One line</h2><span class="o-pick">My pick</span></div>
+    <p class="o-note">Closed, the footer is a single row: a "Sources and method" switch on the left, the credit sentence on the right. Open, Sources and Analysis sit side by side. The credit and the GitHub link never hide.</p>
+    <div class="stage">
+      <div class="stub">Hover a face to read it; click one and the evidence opens beside it.</div>
+      <footer class="f fa">
+        <div class="bar">
+          <button type="button" class="tog" aria-expanded="false" aria-controls="a-pan" data-tog><span class="pm" aria-hidden="true"></span>Sources and method</button>
+          <p>Made by <a href="https://www.linkedin.com/in/zacharyrosen/" target="_blank" rel="noopener">Zack Rosen</a> and Claude. The code and data are open source <a href="https://github.com/zackercodes/abundancedonors" target="_blank" rel="noopener">on GitHub</a>. Edits and pull requests are welcome.</p>
+        </div>
+        <div class="cols two" id="a-pan" hidden>
+          <div><p class="lab">Sources</p><p>Positions come from Senate roll calls and each member's, group's and union's own public statements. Dollar figures come from IRS Form 990 filings read through ProPublica's Nonprofit Explorer, union filings, and funders' published grant lists. Every figure links to its source on the card that opens when you click it.</p></div>
+          <div><p class="lab">Analysis</p><p>Groups are sized by one year of revenue and funders by their documented grants to groups that took a side, so the totals are partial and are not money spent on this bill. <a href="https://abundancedonors.org/#analysis" target="_blank" rel="noopener">Read the full analysis and methodology, or report an error</a>.</p></div>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- B -->
+  <section class="option">
+    <div class="o-head"><span class="o-tag">Option B</span><h2>Three drawers</h2></div>
+    <p class="o-note">Closed, three named drawers in a row, each with a few words saying what is inside. Click one and its paragraph opens underneath; the others stay shut. The short teasers are new wording of mine.</p>
+    <div class="stage">
+      <div class="stub">Hover a face to read it; click one and the evidence opens beside it.</div>
+      <footer class="f fb" data-group>
+        <button type="button" class="tab" aria-expanded="false" aria-controls="b1" data-tog><span class="pm" aria-hidden="true"></span><span><b>Sources</b><span class="t">Roll calls, public statements, IRS filings</span></span></button>
+        <div class="pan" id="b1" hidden><p>Positions come from Senate roll calls and each member's, group's and union's own public statements. Dollar figures come from IRS Form 990 filings read through ProPublica's Nonprofit Explorer, union filings, and funders' published grant lists. Every figure links to its source on the card that opens when you click it.</p></div>
+        <button type="button" class="tab" aria-expanded="false" aria-controls="b2" data-tog><span class="pm" aria-hidden="true"></span><span><b>Analysis</b><span class="t">How groups and funders are sized</span></span></button>
+        <div class="pan" id="b2" hidden><p>Groups are sized by one year of revenue and funders by their documented grants to groups that took a side, so the totals are partial and are not money spent on this bill. <a href="https://abundancedonors.org/#analysis" target="_blank" rel="noopener">Read the full analysis and methodology, or report an error</a>.</p></div>
+        <button type="button" class="tab" aria-expanded="false" aria-controls="b3" data-tog><span class="pm" aria-hidden="true"></span><span><b>About</b><span class="t">Who made this, and the open source code</span></span></button>
+        <div class="pan" id="b3" hidden><p>Made by <a href="https://www.linkedin.com/in/zacharyrosen/" target="_blank" rel="noopener">Zack Rosen</a> and Claude. The code and data are open source <a href="https://github.com/zackercodes/abundancedonors" target="_blank" rel="noopener">on GitHub</a>. Edits and pull requests are welcome.</p></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- C -->
+  <section class="option">
+    <div class="o-head"><span class="o-tag">Option C</span><h2>A taste of each</h2></div>
+    <p class="o-note">Closed, three labelled columns each show their first two lines, so a reader sees what the footer holds without clicking. "Show all" opens the rest. On a wide screen the third column already fits, so little is hidden.</p>
+    <div class="stage">
+      <div class="stub">Hover a face to read it; click one and the evidence opens beside it.</div>
+      <footer class="f fc shut" id="c-foot">
+        <div class="cols three">
+          <div><p class="lab">Sources</p><p>Positions come from Senate roll calls and each member's, group's and union's own public statements. Dollar figures come from IRS Form 990 filings read through ProPublica's Nonprofit Explorer, union filings, and funders' published grant lists. Every figure links to its source on the card that opens when you click it.</p></div>
+          <div><p class="lab">Analysis</p><p>Groups are sized by one year of revenue and funders by their documented grants to groups that took a side, so the totals are partial and are not money spent on this bill. <a href="https://abundancedonors.org/#analysis" target="_blank" rel="noopener">Read the full analysis and methodology, or report an error</a>.</p></div>
+          <div><p class="lab">About</p><p>Made by <a href="https://www.linkedin.com/in/zacharyrosen/" target="_blank" rel="noopener">Zack Rosen</a> and Claude. The code and data are open source <a href="https://github.com/zackercodes/abundancedonors" target="_blank" rel="noopener">on GitHub</a>. Edits and pull requests are welcome.</p></div>
+        </div>
+        <button type="button" class="more" id="c-more" aria-expanded="false"><span class="pm" aria-hidden="true"></span><span id="c-word">Show all</span></button>
+      </footer>
+    </div>
+  </section>
+
+  <!-- D -->
+  <section class="option">
+    <div class="o-head"><span class="o-tag">Option D</span><h2>Open, in three columns</h2></div>
+    <p class="o-note">Nothing collapses. The same three paragraphs get labels, columns and a darker band so the footer reads as a finished block and not as leftover text. Tallest of the four.</p>
+    <div class="stage">
+      <div class="stub">Hover a face to read it; click one and the evidence opens beside it.</div>
+      <footer class="f fd">
+        <div class="cols three">
+          <div><p class="lab">Sources</p><p>Positions come from Senate roll calls and each member's, group's and union's own public statements. Dollar figures come from IRS Form 990 filings read through ProPublica's Nonprofit Explorer, union filings, and funders' published grant lists. Every figure links to its source on the card that opens when you click it.</p></div>
+          <div><p class="lab">Analysis</p><p>Groups are sized by one year of revenue and funders by their documented grants to groups that took a side, so the totals are partial and are not money spent on this bill. <a href="https://abundancedonors.org/#analysis" target="_blank" rel="noopener">Read the full analysis and methodology, or report an error</a>.</p></div>
+          <div><p class="lab">About</p><p>Made by <a href="https://www.linkedin.com/in/zacharyrosen/" target="_blank" rel="noopener">Zack Rosen</a> and Claude. The code and data are open source <a href="https://github.com/zackercodes/abundancedonors" target="_blank" rel="noopener">on GitHub</a>. Edits and pull requests are welcome.</p></div>
+        </div>
+      </footer>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  document.querySelectorAll('[data-tog]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var open = b.getAttribute('aria-expanded') !== 'true';
+      var group = b.closest('[data-group]');
+      if (group && open) group.querySelectorAll('[data-tog]').forEach(function (o) {
+        o.setAttribute('aria-expanded', 'false');
+        document.getElementById(o.getAttribute('aria-controls')).hidden = true;
+      });
+      b.setAttribute('aria-expanded', String(open));
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !open;
+    });
+  });
+  var more = document.getElementById('c-more'), foot = document.getElementById('c-foot'), word = document.getElementById('c-word');
+  more.addEventListener('click', function () {
+    var open = foot.classList.contains('shut');
+    foot.classList.toggle('shut', !open);
+    more.setAttribute('aria-expanded', String(open));
+    word.textContent = open ? 'Show less' : 'Show all';
+  });
+})();
+</script>

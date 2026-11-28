@@ -62,24 +62,47 @@
     for (const b of filt.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.v === v));
     sel.value = st || ''; sel.parentNode.classList.toggle('on', !!st);
     titleEl.textContent = v === 'senate' ? 'The full Senate' : v === 'house' ? 'The full House' : stName(st) + "'s congressional delegation";
-    verdictEl.textContent = v === 'ca' ? 'One face per California member, seated in an arc and grouped by position, with the two senators set apart in the middle. A position counts only if the member cast a recorded vote or said it publicly. As of November 27, 2026. Click a face for the evidence behind the call.'
+    verdictEl.textContent = v === 'ca' ? 'One face per California member, grouped by position, with the two senators first and tagged. A position counts only if the member cast a recorded vote or said it publicly. As of November 27, 2026. Click a face for the evidence behind the call.'
       : v === 'senate' ? 'One face per senator, placed by the vote on final passage: Senate Roll Call 270 on November 19, 2026, which passed 62 to 33 with 5 not voting. Click a face for the record.'
       : v === 'house' ? 'One face per House member, including the six non-voting delegates, grouped by position. The House has not voted. California members are placed by what they have said publicly; members from other states have not been researched yet and are shown as "don\'t know".'
       : 'One face per member from ' + stName(st) + '. Senators are placed by their vote on final passage (Senate Roll Call 270, November 19, 2026). The House has not voted, and House members outside California have not been researched yet, so they are shown as "don\'t know".';
     svg.attr('aria-label', set.length + ' portraits, one per member, ringed by position');
-    const phone = PHONE(); let R, pts, labels = [], VW, VH, more = null;
+    const phone = PHONE(); let R, pts, labels = [], VW, VH, more = null, capW = 104;
     if (phone) {
       // Phone: faces in a grid under three headings, big enough to tap.
-      VW = PHONE_W(); R = set.length > 120 ? 16 : 22; const cell = 2 * R + 10, per = Math.max(4, Math.floor(VW / cell)), x0 = (VW - per * cell) / 2 + cell / 2; let y = 0; pts = [];
+      // A state with 20 or fewer members gets large faces, three to a row, with names; bigger sets get a tighter grid.
+      const capP = !!st && set.length <= 20; VW = PHONE_W(); R = set.length > 120 ? 16 : capP ? Math.min(36, Math.floor(VW / 3 / 2) - 12) : 22;
+      const cell = capP ? Math.floor(VW / 3) : 2 * R + 10, rowH = capP ? 2 * R + 58 : cell + 4, per = capP ? 3 : Math.max(4, Math.floor(VW / cell)), x0 = (VW - per * cell) / 2 + cell / 2; let y = 0; pts = []; capW = cell;
       for (const [p, word] of [['Opposes', 'against BAAJA'], ['Supports', 'for BAAJA'], ["Don't know", "don't know"]]) {
         const mine = mid.filter((m) => m.pos === p).concat(arc.filter((m) => m.pos === p)); if (!mine.length) continue;
         labels.push({x: 2, y: y + 20, a: 'start', p, t: p === "Don't know" ? dk(mine.length) : mine.length + ' ' + word}); y += 34;
         const fold = p === "Don't know" && mine.length > 100 && !state.all, shown = fold ? mine.slice(0, per * 3) : mine;
-        shown.forEach((m, i) => pts.push({...m, x: x0 + (i % per) * cell, y: y + R + Math.floor(i / per) * (cell + 4)}));
-        y += Math.ceil(shown.length / per) * (cell + 4) + 14;
+        shown.forEach((m, i) => pts.push({...m, cap: capP, sen: !capP && !!st && m.d === 'S', x: x0 + (i % per) * cell, y: y + R + Math.floor(i / per) * rowH}));
+        y += Math.ceil(shown.length / per) * rowH + 14;
         if (fold) { more = {y: y + 6, n: mine.length}; y += 44; }
       }
       VH = y;
+    } else if (st) {
+      // One layout for every state: three columns (against, don't know, for), each as wide as its share of the members,
+      // with the faces as large as will fit. Names go under the faces whenever the faces can stay big with them.
+      VW = 960; const HMAX = 480, EMPTY = 130, GAPC = 24, FLOORW = 150;
+      const cols = [['Opposes', 'against BAAJA'], ["Don't know", "don't know"], ['Supports', 'for BAAJA']].map(([p, word]) => ({p, word, mine: mid.filter((m) => m.pos === p).concat(arc.filter((m) => m.pos === p))}));
+      const full = cols.filter((c) => c.mine.length), avail = VW - (cols.length - full.length) * EMPTY - GAPC * (cols.length - 1);
+      let ws = full.map((c) => Math.max(FLOORW, (avail * c.mine.length) / set.length)); const over = d3.sum(ws) - avail;
+      if (over > 0) { const flex = d3.sum(ws, (w) => Math.max(0, w - FLOORW)); ws = ws.map((w) => (w > FLOORW ? w - (over * (w - FLOORW)) / flex : w)); }
+      full.forEach((c, i) => { c.w = ws[i]; }); for (const c of cols) if (!c.mine.length) c.w = EMPTY;
+      const lay = (r, cap) => { const cw = cap ? Math.max(2 * r + 14, 104) : 2 * r + 10, ch = 2 * r + (cap ? 60 : 12); let rows = 1; for (const c of full) { c.per = Math.max(1, Math.floor(c.w / cw)); rows = Math.max(rows, Math.ceil(c.mine.length / c.per)); } return {r, cap, cw, ch, h: 50 + rows * ch}; };
+      const best = (cap) => { for (let r = 44; r > 10; r--) { const l = lay(r, cap); if (l.h <= HMAX) return l; } return lay(10, cap); };
+      let L = best(true); if (L.r < 26) L = best(false);
+      R = L.r; pts = []; let x = 0; capW = L.cw;
+      for (const c of cols) {
+        const cx = x + c.w / 2, k = c.mine.length;
+        labels.push({x: cx, y: 26, a: 'middle', p: c.p, t: c.p === "Don't know" ? (c.w >= 330 ? dk(k) : k + " don't know") : k + ' ' + (c.w >= 150 ? c.word : c.word.split(' ')[0])});
+        c.mine.forEach((m, i) => { const row = Math.floor(i / c.per), inRow = Math.min(c.per, k - row * c.per); pts.push({...m, R, cap: L.cap, sen: !L.cap && m.d === 'S', x: cx + ((i % c.per) - (inRow - 1) / 2) * L.cw, y: 50 + R + row * L.ch}); });
+        if (!k) svg.append('text').attr('class', 'sub').attr('x', cx).attr('y', 50 + R).attr('text-anchor', 'middle').style('font-size', '13px').text('None');
+        x += c.w + GAPC;
+      }
+      VH = L.h;
     } else {
       const big = arc.length > 120, maxR = big ? 440 : 300, cx = 480, cy = maxR + 70; VW = 960; VH = cy + 70;
       const h = hemicycle(arc.length, cx, cy, maxR); R = h.R;
@@ -104,16 +127,37 @@
     g.filter((d) => d.img && !inSp(d)).append('image').attr('href', (d) => (rOf(d) < 18 ? 'faces/s/' : 'faces/') + d.img + '.jpg').attr('x', (d) => -rOf(d)).attr('y', (d) => -rOf(d)).attr('width', (d) => 2 * rOf(d)).attr('height', (d) => 2 * rOf(d) * 1.22).attr('preserveAspectRatio', 'xMidYMin slice').attr('clip-path', (d) => 'url(#face-clip-' + String(rOf(d)).replace('.', '_') + ')');
     g.append('circle').attr('class', 'ring').attr('r', rOf).attr('stroke', (d) => COLOR[d.pos]).style('stroke-width', (d) => (rOf(d) < 18 ? Math.max(1.5, rOf(d) * 0.2) + 'px' : null));
     g.append('circle').attr('class', 'halo').attr('r', (d) => rOf(d) + (rOf(d) < 18 ? 2.5 : 4.5));
+    // Captions under each face in the small-delegation layout: the name on two lines (first name, then the rest), then the seat.
+    const nameLines = (nm) => { const w = nm.split(' '); let k = 1; while (k < w.length - 1 && /^[A-Z]\.$/.test(w[k])) k++; return w.length < 2 ? [nm, ''] : [w.slice(0, k).join(' '), w.slice(k).join(' ')]; };
+    // A long name shrinks a little, and is cut with "…" past that, so it never runs into the next face or off the edge.
+    const capG = g.filter((d) => d.cap), capBase = phone ? 11.5 : 12.5, capMax = Math.floor((capW - 4) / (9.5 * 0.56));
+    const capTxt = (t) => (t.length > capMax ? t.slice(0, capMax - 1).trimEnd() + '…' : t), capFs = (d, i) => Math.max(9.5, Math.min(capBase, (capW - 4) / (Math.max(1, nameLines(d.name)[i].length) * 0.56))) + 'px';
+    capG.append('text').attr('class', 'lab').attr('text-anchor', 'middle').attr('y', (d) => rOf(d) + 19).style('fill', 'var(--fg)').style('font-size', (d) => capFs(d, 0)).style('font-weight', 500).text((d) => capTxt(nameLines(d.name)[0]));
+    capG.append('text').attr('class', 'lab').attr('text-anchor', 'middle').attr('y', (d) => rOf(d) + 34).style('fill', 'var(--fg)').style('font-size', (d) => capFs(d, 1)).text((d) => capTxt(nameLines(d.name)[1]));
+    capG.append('text').attr('class', 'sub').attr('text-anchor', 'middle').attr('y', (d) => rOf(d) + 50).style('font-size', '11.5px').text((d) => (d.d === 'S' ? 'Senator' : seat(d)));
+    // Where there is no room for names, senators still get a small tag so they can be told from House members.
+    const senG = g.filter((d) => d.sen);
+    senG.append('rect').attr('x', -15).attr('y', (d) => rOf(d) - 8).attr('width', 30).attr('height', 15).attr('rx', 7.5).style('fill', 'var(--bg)').attr('stroke', (d) => COLOR[d.pos]).style('pointer-events', 'none');
+    senG.append('text').attr('class', 'lab').attr('text-anchor', 'middle').attr('y', (d) => rOf(d) + 3).style('fill', 'var(--fg)').style('font-size', '10px').text('Sen');
     g.on('pointerenter focus', (ev, d) => hover(d))
      .on('click', function (ev, d) { hover(d); open(d, this); })
      .on('keydown', function (ev, d) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(d, this); } });
     if (more) { const mg = svg.append('g').attr('class', 'd-more').attr('tabindex', 0).attr('role', 'button').style('cursor', 'pointer').on('click', () => { state.all = true; drawD(); }).on('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); state.all = true; drawD(); } }); mg.append('rect').attr('x', 1).attr('y', more.y).attr('width', VW - 2).attr('height', 30).attr('rx', 15).attr('fill', 'none').attr('stroke', 'var(--line)'); mg.append('text').attr('x', VW / 2).attr('y', more.y + 20).attr('text-anchor', 'middle').style('font-size', '13px').style('font-weight', 600).text('Show all ' + more.n); }
     for (const l of labels) svg.append('text').attr('class', 'zone').attr('x', l.x).attr('y', l.y).attr('text-anchor', l.a).style('fill', COLOR[l.p]).text(l.t);
   };
-  const go = (v) => { state.view = v; state.all = false; drawD(); el.textContent = 'Hover a face to read it; click one and the evidence opens beside it.'; if (!document.getElementById('opt-d').hidden) history.replaceState(null, '', window.CONGRESS_HASH() || location.pathname + location.search); };
+  let picked = q0.has('view') || q0.has('state');
+  const go = (v) => { picked = true; state.view = v; state.all = false; drawD(); el.textContent = 'Hover a face to read it; click one and the evidence opens beside it.'; if (!document.getElementById('opt-d').hidden) history.replaceState(null, '', window.CONGRESS_HASH() || location.pathname + location.search); };
   for (const b of filt.querySelectorAll('button')) b.addEventListener('click', () => go(b.dataset.v));
   // Picking the blank line while a state is showing keeps that state; California is the 'ca' view.
   sel.addEventListener('change', () => { if (!sel.value) { drawD(); return; } go(sel.value === 'CA' ? 'ca' : 'st:' + sel.value); });
   drawD();
+  // With no state in the link, start on the visitor's own: the one they chose in the banner before, or the one their connection points to.
+  // Nothing is asked of the browser, and any choice made on the page wins.
+  const auto = (st) => { if (picked || !st || st === 'CA' || !ALL.some((m) => m.st === st)) return; state.view = 'st:' + st; state.all = false; drawD(); };
+  if (!picked) {
+    let saved = null; try { saved = localStorage.getItem('th-state'); } catch (e) {}
+    if (saved) auto(saved);
+    else if (window.fetch) fetch('/api/geo').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.state) auto(j.state); }).catch(() => {});
+  }
   onWidthChange(drawD);
 })();

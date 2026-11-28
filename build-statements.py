@@ -45,8 +45,30 @@ for o in json.load(open('orgs.json')):
     if o.get('side') in ('Opposes', 'Supports'):
         add(o['family'], {'form': 'source for its side', 'what': o.get('role'), 'url': o.get('evidence_url')})
 
+# Each entry is shown as title, publication, date. Titles come from the research or from the page itself.
+import os, urllib.parse
+TITLES = json.load(open('research/statement-titles.json')) if os.path.exists('research/statement-titles.json') else {}
+PUBS = {'commondreams.org': 'Common Dreams', 'yaleclimateconnections.org': 'Yale Climate Connections', 'insideclimatenews.org': 'Inside Climate News', 'hcn.org': 'High Country News', 'punchbowl.news': 'Punchbowl News', 'epw.senate.gov': 'Senate EPW Committee', 'energy.senate.gov': 'Senate Energy Committee', 'bsky.app': 'Bluesky', 'grist.org': 'Grist', 'en.wikipedia.org': 'Wikipedia', 'solarpowerworldonline.com': 'Solar Power World'}
+FALLBACK = {'coalition letter': 'Coalition letter', 'letter': 'Letter', 'endorsement list': 'List of endorsers', 'news quote': 'News report', 'statement': 'Statement', 'analysis': 'Analysis', 'policy brief': 'Policy brief', 'blog post': 'Blog post', 'op-ed': 'Op-ed', 'press release': 'Press release', 'social post': 'Post', 'action alert': 'Action alert', 'video': 'Video'}
+def host(u):
+    return urllib.parse.urlparse(re.sub(r'^https?://web\.archive\.org/web/\d+/', '', u)).netloc.lower().removeprefix('www.')
+def clean(t):
+    if not t or re.search(r'just a moment|forbidden|access denied|attention required|not found|^error', t, re.I): return None
+    t = re.sub(r'\s+[|»\u2013\u2014-]\s+[^|»\u2013\u2014-]{2,40}$', '', t).strip()
+    return re.sub(r'^(RELEASE|PRESS RELEASE|STATEMENT)\s*[:|]\s*', '', t, flags=re.I).strip() or None
+for name, rows in list(out.items()):
+    own = [r for r in rows if r.get('form') != 'source for its side']
+    rows = own or rows  # the third-party roundup is kept only when nothing of the group's own was found
+    done = []
+    for r in rows:
+        h = host(r['url'])
+        pub = r.get('outlet') or PUBS.get(h) or h
+        if 'reprint' not in pub: pub = re.sub(r'\s*\([^)]*\)$', '', pub)
+        title = clean(r.get('title')) or clean(TITLES.get(r['url'])) or FALLBACK.get(r.get('form'), 'Source')
+        done.append({'t': title, 'p': pub, 'd': r.get('date') or '', 'url': r['url']})
+    out[name] = done
 for rows in out.values():
-    rows.sort(key=lambda r: r.get('date') or '', reverse=True)
+    rows.sort(key=lambda r: r['d'], reverse=True)
 blob = 'const SAID = ' + json.dumps(out, ensure_ascii=False).replace('</', '<\\/') + ';\n'
 s, n = re.subn(r'const SAID = .*?;\n', lambda m: blob, s, count=1)
 assert n == 1, 'SAID line not found'

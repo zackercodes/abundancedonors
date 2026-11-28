@@ -7,7 +7,6 @@ the rest of the site. Rerun after build-age-cards.py or any edit to the cards pa
 import re
 
 SRC, PAGE = 'public/analysis/index.html', 'public/index.html'
-LEDE = 'Each card is one way to look at who funds each side of the permitting bill. Red is against the bill, blue is for it.'
 
 
 def scope(css):
@@ -42,7 +41,8 @@ def main():
     css = re.search(r'<style>(.*?)</style>', src, re.S).group(1)
     body = re.search(r'<main>(.*)</main>', src, re.S).group(1)
     body = re.sub(r'<h1>.*?</h1>', '', body, count=1, flags=re.S)
-    body = re.sub(r'<p class="lede">.*?</p>', lambda m: '<p class="lede">' + LEDE + '</p>', body, count=1, flags=re.S)
+    # The tab has no lede of its own: the section bar comes first.
+    body = re.sub(r'<p class="lede">.*?</p>', '', body, count=1, flags=re.S)
     body = body.replace('<a href="/">Back to the site</a>', '')
     # The site footer already carries the 'Made by' line; one per page.
     body = re.sub(r'<p class="by">.*?</p>', '', body, flags=re.S)

@@ -845,10 +845,22 @@
       "california": "This is the AFL-CIO's California state federation.",
       "domain": "calaborfed.org",
       "note": "No membership figure looked up."
+    },
+    {
+      "name": "AFGE Council 238 (American Federation of Government Employees, EPA employees)",
+      "short": "AFGE Council 238",
+      "position": "against",
+      "what": "Press release Nov 17, 2026, 'EPA Union Calls on Congress to Reject BAAJA': president Justin Chen, 'representing 8,000 EPA workers', said 'AFGE Council 238 calls on Congress to oppose this legislation' and 'Congress must reject BAAJA'. A council of an AFL-CIO union, not the national AFGE; no national AFGE statement was found.",
+      "date": "2026-11-17",
+      "position_source": "https://foe.org/wp-content/uploads/2026/11/EPA-Union-Calls-on-Congress-to-Reject-BAAJA.pdf",
+      "members": 8000,
+      "members_kind": "as stated in its press release",
+      "aflcio_affiliate": true,
+      "not_drawn": "too small to draw at the chart's scale; named in the method note"
     }
   ],
   "could_not_verify": [
-    "The AFL-CIO's Nov 12 letter itself: aflcio.org returned HTTP 403 to automated fetches for the legislative alert page, so the letter text, signer and exact date were not read. The date, title and the signer (Government Affairs Director Jody Calemine) come from search-result summaries; the endorsement itself is confirmed by the Senate Energy Committee Democrats' Nov 12 release.",
+    "Resolved 2026-11-28: the letter was read through an Internet Archive copy (see research/analysis-timeline.json). The AFL-CIO's Nov 12 letter itself: aflcio.org returned HTTP 403 to automated fetches for the legislative alert page, so the letter text, signer and exact date were not read. The date, title and the signer (Government Affairs Director Jody Calemine) come from search-result summaries; the endorsement itself is confirmed by the Senate Energy Committee Democrats' Nov 12 release.",
     "Teamsters, SMART, Iron Workers and Boilermakers: no statement or letter from the unions themselves was found; the only source is the Senate Energy Committee Democrats' Nov 12 release that lists them.",
     "The date of NABTU President Sean McGarvey's letter (quoted in Sen. Capito's Nov 10 release).",
     "The brief said IUOE was on the Nov 9 letter of 85 organizations. It is not: the only unions on that sign-on letter are the UA and the Utility Workers. IUOE sent its own letter to Thune and Schumer the same day.",

@@ -40,6 +40,14 @@ def main():
             if not b or st == 'CA' or not x.get('url') or b in SKIP: continue
             if x.get('class') == 'for' and b not in FOR: FOR[b] = x
             elif x.get('class') == 'against' and b not in HOLD: AGAINST[b] = x
+    # Third source, on Zack's decision 2026-11-28: the BAAJA Tracker (alexepstein.ai), cited on each card. Used only for
+    # House members outside California with no position from this site's own research above, which takes precedence.
+    TRK = {}
+    for f in sorted(glob.glob('research/baaja-tracker-*.json')):
+        t = json.load(open(f))
+        for b, x in t['members'].items():
+            if x['chamber'] != 'house' or x['state'] == 'CA' or x['position'] not in ('supports', 'opposes'): continue
+            TRK[b] = dict(x, url=t['source'] + '/' + x['slug'], fetched=t['fetched'])
     both = set(FOR) & set(AGAINST)
     for b in both: print('CONFLICT, left unplaced:', b, FOR[b].get('name')); FOR.pop(b); AGAINST.pop(b)
     rows = []
@@ -56,6 +64,12 @@ def main():
         # Same list and same exclusions as the header's thank-you data (apply-house-supporters.py). The research
         # file's "against" list is not applied here: several of those entries ask for changes rather than oppose.
         x = FOR.get(m['b']) or AGAINST.get(m['b'])
+        t = TRK.get(m['b']) if not x and m['d'] != 'S' else None
+        if t:
+            when = datetime.date.fromisoformat(t['fetched']).strftime('%B %-d, %Y')
+            r['pos'] = 'Supports' if t['position'] == 'supports' else 'Opposes'
+            r['basis'] = t['summary'].rstrip() + ' Source: BAAJA Tracker (alexepstein.ai), read ' + when + '.'
+            r['src'] = t['url']
         if x and m['d'] != 'S':
             try: when = datetime.date.fromisoformat(x['date']).strftime('%B %-d, %Y')
             except Exception: when = ''

@@ -1,0 +1,5397 @@
+{
+ "source": "https://alexepstein.ai/baaja-tracker",
+ "fetched": "2026-11-28",
+ "note": "Each member's position and summary as published by the BAAJA Tracker (alexepstein.ai) on the fetch date. Used for House members outside California whom this site's own research had not placed; this site's primary-sourced positions take precedence where the two differ.",
+ "members": {
+  "A000055": {
+   "slug": "robert-b-aderholt",
+   "name": "Robert B. Aderholt",
+   "chamber": "house",
+   "state": "AL",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "A000148": {
+   "slug": "jake-auchincloss",
+   "name": "Jake Auchincloss",
+   "chamber": "house",
+   "state": "MA",
+   "district": 4,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Auchincloss supports the bill, saying it \"would expedite the build-out of generation and transmission, cut permitting times, and get stricter on utility companies.\" He believes these efforts \"could lower energy rates for Bay Staters\" and has urged taking up the Senate's bipartisan permitting legislation in the lame duck."
+  },
+  "A000369": {
+   "slug": "mark-e-amodei",
+   "name": "Mark E. Amodei",
+   "chamber": "house",
+   "state": "NV",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "A000370": {
+   "slug": "alma-s-adams",
+   "name": "Alma S. Adams",
+   "chamber": "house",
+   "state": "NC",
+   "district": 12,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "A000371": {
+   "slug": "pete-aguilar",
+   "name": "Pete Aguilar",
+   "chamber": "house",
+   "state": "CA",
+   "district": 33,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "A000372": {
+   "slug": "rick-w-allen",
+   "name": "Rick W. Allen",
+   "chamber": "house",
+   "state": "GA",
+   "district": 12,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "A000375": {
+   "slug": "jodey-c-arrington",
+   "name": "Jodey C. Arrington",
+   "chamber": "house",
+   "state": "TX",
+   "district": 19,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "A000379": {
+   "slug": "mark-alford",
+   "name": "Mark Alford",
+   "chamber": "house",
+   "state": "MO",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "A000380": {
+   "slug": "gabe-amo",
+   "name": "Gabe Amo",
+   "chamber": "house",
+   "state": "RI",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "A000381": {
+   "slug": "yassamin-ansari",
+   "name": "Yassamin Ansari",
+   "chamber": "house",
+   "state": "AZ",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "A000382": {
+   "slug": "angela-d-alsobrooks",
+   "name": "Angela D. Alsobrooks",
+   "chamber": "senate",
+   "state": "MD",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Alsobrooks opposes BAAJA, saying the bill \"as written, is not a reflection\" of the signal voters sent, and that permitting reform shouldn't come at the expense of clean water. She voted no on passage, and said an amendment on Clean Water Act and Chesapeake Bay concerns could \"make it possible for us to support.\""
+  },
+  "A000383": {
+   "slug": "alan-armstrong",
+   "name": "Alan Armstrong",
+   "chamber": "senate",
+   "state": "OK",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Armstrong supports the bill and voted yes on passage on November 19. He said, \"I rise today in support of this bipartisan permitting reform legislation,\" and called it \"the most critical piece of legislation Congress could pass\" on affordability and energy security."
+  },
+  "B000490": {
+   "slug": "sanford-d-bishop-jr",
+   "name": "Sanford D. Bishop, Jr.",
+   "chamber": "house",
+   "state": "GA",
+   "district": 2,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Bishop supports the bill as a member of the Blue Dog Coalition, whose joint statement calls it \"America's best opportunity to pass a comprehensive permitting package\" and urges House and Senate leadership to schedule a floor vote in November."
+  },
+  "B000668": {
+   "slug": "cliff-bentz",
+   "name": "Cliff Bentz",
+   "chamber": "house",
+   "state": "OR",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B000740": {
+   "slug": "stephanie-i-bice",
+   "name": "Stephanie I. Bice",
+   "chamber": "house",
+   "state": "OK",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B000825": {
+   "slug": "lauren-boebert",
+   "name": "Lauren Boebert",
+   "chamber": "house",
+   "state": "CO",
+   "district": 4,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Boebert has not committed on the bill. She called permitting reform \"useful\" and said red tape \"gets trimmed,\" but said \"the hype doesn't match\" and that treating it \"like a miracle\" is \"not so much\" warranted."
+  },
+  "B001230": {
+   "slug": "tammy-baldwin",
+   "name": "Tammy Baldwin",
+   "chamber": "senate",
+   "state": "WI",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Baldwin opposes the bill, voting no on passage on Nov. 19. She said it \"did not go far enough to do right by Wisconsin\" and did not sufficiently protect \"local communities, states and tribes.\""
+  },
+  "B001236": {
+   "slug": "john-boozman",
+   "name": "John Boozman",
+   "chamber": "senate",
+   "state": "AR",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Boozman supports the bill. He voted yes on Senate passage and says he is \"proud to support\" the bipartisan permitting reform. He now \"strongly encourage[s] the House to pass this bill and send it to the president's desk.\""
+  },
+  "B001243": {
+   "slug": "marsha-blackburn",
+   "name": "Marsha Blackburn",
+   "chamber": "senate",
+   "state": "TN",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Blackburn supports the bill, voting yes on passage and calling it \"vital legislation\" that will \"lower energy costs for Tennessee families and get America building again\" by cutting red tape. She also welcomed that it is one step closer to the president's signature."
+  },
+  "B001257": {
+   "slug": "gus-m-bilirakis",
+   "name": "Gus M. Bilirakis",
+   "chamber": "house",
+   "state": "FL",
+   "district": 12,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Bilirakis supports the Bipartisan American Affordability and Jobs Act. He wrote on X, \"I applaud the Senate for passing\" the bill, and said he looks forward to supporting it when it comes before the House."
+  },
+  "B001260": {
+   "slug": "vern-buchanan",
+   "name": "Vern Buchanan",
+   "chamber": "house",
+   "state": "FL",
+   "district": 16,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001261": {
+   "slug": "john-barrasso",
+   "name": "John Barrasso",
+   "chamber": "senate",
+   "state": "WY",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Barrasso supports BAAJA, voting yes on passage on Nov. 19. He says the bill \"cuts Washington red tape, streamlines environmental reviews, and reins in never-ending, abusive legal challenges,\" and calls it good for Wyoming and America."
+  },
+  "B001267": {
+   "slug": "michael-f-bennet",
+   "name": "Michael F. Bennet",
+   "chamber": "senate",
+   "state": "CO",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Bennet opposes BAAJA and voted no on final passage on Nov. 19. He said, \"I cannot support advancing this bill at this time,\" citing concerns about Tribal governments' ability to protect cultural resources and ancestral homelands."
+  },
+  "B001277": {
+   "slug": "richard-blumenthal",
+   "name": "Richard Blumenthal",
+   "chamber": "senate",
+   "state": "CT",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Blumenthal opposes the bill, voting no on passage. He said he \"could not vote for this legislation without changes that better safeguard our water supply, protect tribal sovereignty, and secure other vital interests,\" while backing permitting reform that preserves environmental protections."
+  },
+  "B001278": {
+   "slug": "suzanne-bonamici",
+   "name": "Suzanne Bonamici",
+   "chamber": "house",
+   "state": "OR",
+   "district": 1,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Bonamici has not committed on BAAJA. She and fellow SEEC leaders praised its transmission policies but said it \"includes environmental rollbacks that are concerning to us,\" and they noted the Manager's Amendment \"made some improvements\" while urging further changes."
+  },
+  "B001281": {
+   "slug": "joyce-beatty",
+   "name": "Joyce Beatty",
+   "chamber": "house",
+   "state": "OH",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "B001282": {
+   "slug": "andy-barr",
+   "name": "Andy Barr",
+   "chamber": "house",
+   "state": "KY",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001285": {
+   "slug": "julia-brownley",
+   "name": "Julia Brownley",
+   "chamber": "house",
+   "state": "CA",
+   "district": 26,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "B001287": {
+   "slug": "ami-bera",
+   "name": "Ami Bera",
+   "chamber": "house",
+   "state": "CA",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "B001288": {
+   "slug": "cory-a-booker",
+   "name": "Cory A. Booker",
+   "chamber": "senate",
+   "state": "NJ",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Booker opposes the bill, saying \"I cannot support the bill in its current form\" because it would weaken environmental laws and tribal sovereignty protections. He voted no on final passage and says he wants amendments, including stronger anti-corruption protections."
+  },
+  "B001291": {
+   "slug": "brian-babin",
+   "name": "Brian Babin",
+   "chamber": "house",
+   "state": "TX",
+   "district": 36,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001292": {
+   "slug": "donald-s-beyer-jr",
+   "name": "Donald S. Beyer, Jr.",
+   "chamber": "house",
+   "state": "VA",
+   "district": 8,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Beyer opposes the bill, according to Hill Heat's Nov. 23 report that his office confirmed his position. On Nov. 12, he had joined other SEEC leaders in supporting parts of the bill while seeking further changes."
+  },
+  "B001295": {
+   "slug": "mike-bost",
+   "name": "Mike Bost",
+   "chamber": "house",
+   "state": "IL",
+   "district": 12,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001296": {
+   "slug": "brendan-f-boyle",
+   "name": "Brendan F. Boyle",
+   "chamber": "house",
+   "state": "PA",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "B001298": {
+   "slug": "don-bacon",
+   "name": "Don Bacon",
+   "chamber": "house",
+   "state": "NE",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001299": {
+   "slug": "jim-banks",
+   "name": "Jim Banks",
+   "chamber": "senate",
+   "state": "IN",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Banks supports the bill: he voted yes on final passage of BAAJA on November 19. Earlier, he also voted yes on the motion to proceed and on cloture, both procedural votes."
+  },
+  "B001300": {
+   "slug": "nanette-diaz-barragan",
+   "name": "Nanette Diaz BarragÃ¡n",
+   "chamber": "house",
+   "state": "CA",
+   "district": 44,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "B001301": {
+   "slug": "jack-bergman",
+   "name": "Jack Bergman",
+   "chamber": "house",
+   "state": "MI",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001302": {
+   "slug": "andy-biggs",
+   "name": "Andy Biggs",
+   "chamber": "house",
+   "state": "AZ",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001303": {
+   "slug": "lisa-blunt-rochester",
+   "name": "Lisa Blunt Rochester",
+   "chamber": "senate",
+   "state": "DE",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Blunt Rochester opposes BAAJA, voting no on passage on Nov. 19. She said the permitting package, which included two of her bills, \"still falls short,\" and she hopes to negotiate \"a more comprehensive package in the new Congress.\""
+  },
+  "B001305": {
+   "slug": "ted-budd",
+   "name": "Ted Budd",
+   "chamber": "senate",
+   "state": "NC",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Budd supports the bill. He voted yes on final passage and said he was \"proud to support the Bipartisan American Affordability and Jobs Act, which passed out of the Senate.\""
+  },
+  "B001306": {
+   "slug": "troy-balderson",
+   "name": "Troy Balderson",
+   "chamber": "house",
+   "state": "OH",
+   "district": 12,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001307": {
+   "slug": "james-r-baird",
+   "name": "James R. Baird",
+   "chamber": "house",
+   "state": "IN",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001309": {
+   "slug": "tim-burchett",
+   "name": "Tim Burchett",
+   "chamber": "house",
+   "state": "TN",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001313": {
+   "slug": "shontel-m-brown",
+   "name": "Shontel M. Brown",
+   "chamber": "house",
+   "state": "OH",
+   "district": 11,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "B001314": {
+   "slug": "aaron-bean",
+   "name": "Aaron Bean",
+   "chamber": "house",
+   "state": "FL",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001315": {
+   "slug": "nikki-budzinski",
+   "name": "Nikki Budzinski",
+   "chamber": "house",
+   "state": "IL",
+   "district": 13,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Budzinski supports BAAJA, saying she is \"excited about BAAJA\" and that it will lower constituents' utility bills. She wants to help get it through the House to the president's desk, while pressing to negotiate changes on environmental and Tribal concerns."
+  },
+  "B001316": {
+   "slug": "eric-burlison",
+   "name": "Eric Burlison",
+   "chamber": "house",
+   "state": "MO",
+   "district": 7,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Burlison has not committed on the bill. He sees \"a lot of good\" in it and calls House passage achievable, but he is concerned about eminent domain for transmission lines, citing Missouri farmers facing \"a 300-foot tower\" on their property for \"a pittance.\""
+  },
+  "B001317": {
+   "slug": "josh-brecheen",
+   "name": "Josh Brecheen",
+   "chamber": "house",
+   "state": "OK",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001318": {
+   "slug": "becca-balint",
+   "name": "Becca Balint",
+   "chamber": "house",
+   "state": "VT",
+   "district": 0,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Balint opposes BAAJA and urged House colleagues to reject it. She says the bill \"would roll back critical environmental protections, weaken historic preservation, undermine Tribal sovereignty, and put communities at risk,\" and she also criticized its oil and gas giveaways."
+  },
+  "B001319": {
+   "slug": "katie-boyd-britt",
+   "name": "Katie Boyd Britt",
+   "chamber": "senate",
+   "state": "AL",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Britt supports the bill and voted yes on final passage. She said it will lower Alabamians' costs by strengthening the grid and cutting permitting delays, and she urged the House to \"send this bill to the President's desk without delay.\""
+  },
+  "B001321": {
+   "slug": "tom-barrett",
+   "name": "Tom Barrett",
+   "chamber": "house",
+   "state": "MI",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001322": {
+   "slug": "michael-baumgartner",
+   "name": "Michael Baumgartner",
+   "chamber": "house",
+   "state": "WA",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001323": {
+   "slug": "nicholas-j-begich-iii",
+   "name": "Nicholas J. Begich III",
+   "chamber": "house",
+   "state": "AK",
+   "district": 0,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Begich supports the bipartisan permitting reform package, calling it \"a top priority for our state\" that will lower costs and give industry the stability to invest. He says the Senate \"must act swiftly\" when it returns in November."
+  },
+  "B001324": {
+   "slug": "wesley-bell",
+   "name": "Wesley Bell",
+   "chamber": "house",
+   "state": "MO",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "B001325": {
+   "slug": "sheri-biggs",
+   "name": "Sheri Biggs",
+   "chamber": "house",
+   "state": "SC",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001326": {
+   "slug": "janelle-s-bynum",
+   "name": "Janelle S. Bynum",
+   "chamber": "house",
+   "state": "OR",
+   "district": 5,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "B001327": {
+   "slug": "robert-p-bresnahan-jr",
+   "name": "Robert P. Bresnahan, Jr.",
+   "chamber": "house",
+   "state": "PA",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "B001328": {
+   "slug": "everton-blair-jr",
+   "name": "Everton Blair Jr.",
+   "chamber": "house",
+   "state": "GA",
+   "district": 13,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C000059": {
+   "slug": "ken-calvert",
+   "name": "Ken Calvert",
+   "chamber": "house",
+   "state": "CA",
+   "district": 41,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C000127": {
+   "slug": "maria-cantwell",
+   "name": "Maria Cantwell",
+   "chamber": "senate",
+   "state": "WA",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Cantwell opposes the bill, saying \"as it's currently drafted, is not the answer,\" and warning its provisions rewriting environmental laws are \"very dangerous.\" She voted no on passage on November 19."
+  },
+  "C000537": {
+   "slug": "james-e-clyburn",
+   "name": "James E. Clyburn",
+   "chamber": "house",
+   "state": "SC",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C000880": {
+   "slug": "mike-crapo",
+   "name": "Mike Crapo",
+   "chamber": "senate",
+   "state": "ID",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Crapo supports BAAJA, saying it \"would deliver long-overdue reforms to help expedite critical domestic energy and infrastructure projects and strengthen American supply chains.\" He voted yes on passage on November 19."
+  },
+  "C001035": {
+   "slug": "susan-m-collins",
+   "name": "Susan M. Collins",
+   "chamber": "senate",
+   "state": "ME",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Collins supports the Bipartisan American Affordability and Jobs Act. She voted yes on final passage on November 19, 2026, and, per the Sun Journal, her spokesperson said she remained in support. She also voted yes on earlier procedural votes."
+  },
+  "C001039": {
+   "slug": "kat-cammack",
+   "name": "Kat Cammack",
+   "chamber": "house",
+   "state": "FL",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001047": {
+   "slug": "shelley-moore-capito",
+   "name": "Shelley Moore Capito",
+   "chamber": "senate",
+   "state": "WV",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Capito supports the bill and is its lead sponsor, having introduced S. 5653 and voted yes on passage. After the Senate acted, she urged the House to \"expeditiously\" pass it to \"grow our economy, create jobs, and make American life more affordable.\""
+  },
+  "C001051": {
+   "slug": "john-r-carter",
+   "name": "John R. Carter",
+   "chamber": "house",
+   "state": "TX",
+   "district": 31,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001053": {
+   "slug": "tom-cole",
+   "name": "Tom Cole",
+   "chamber": "house",
+   "state": "OK",
+   "district": 4,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Cole has not committed on S. 5653. He told a reporter that tribal concerns about the bill are \"going to be an issue for me\" and said he will push for changes to its historic-preservation provisions."
+  },
+  "C001055": {
+   "slug": "ed-case",
+   "name": "Ed Case",
+   "chamber": "house",
+   "state": "HI",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001056": {
+   "slug": "john-cornyn",
+   "name": "John Cornyn",
+   "chamber": "senate",
+   "state": "TX",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Cornyn supports the bill, saying he was \"proud to vote for the Senate to consider\" it because it will \"cut red tape, streamline permitting, and accelerate critical energy infrastructure projects.\" He voted yes on cloture, though he did not vote on final passage."
+  },
+  "C001059": {
+   "slug": "jim-costa",
+   "name": "Jim Costa",
+   "chamber": "house",
+   "state": "CA",
+   "district": 21,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Costa supports the bill as a member of the Blue Dog Coalition, whose joint statement calls it \"America's best opportunity to pass a comprehensive permitting package\" and urges House and Senate leadership to hold a floor vote in November."
+  },
+  "C001061": {
+   "slug": "emanuel-cleaver",
+   "name": "Emanuel Cleaver",
+   "chamber": "house",
+   "state": "MO",
+   "district": 5,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001063": {
+   "slug": "henry-cuellar",
+   "name": "Henry Cuellar",
+   "chamber": "house",
+   "state": "TX",
+   "district": 28,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Cuellar supports the bill as a member of the Blue Dog Coalition, whose joint statement called it \"America's best opportunity to pass a comprehensive permitting package\" and urged House and Senate leadership to hold a floor vote in November."
+  },
+  "C001066": {
+   "slug": "kathy-castor",
+   "name": "Kathy Castor",
+   "chamber": "house",
+   "state": "FL",
+   "district": 14,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Castor has not committed on the bill. She told Reuters that \"There's a lot of work behind the scenes right now to improve it,\" saying House Democrats are working to revise its Clean Water Act and Endangered Species Act provisions while she praised its transmission, clean energy, community solar and data-center provisions."
+  },
+  "C001067": {
+   "slug": "yvette-d-clarke",
+   "name": "Yvette D. Clarke",
+   "chamber": "house",
+   "state": "NY",
+   "district": 9,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001068": {
+   "slug": "steve-cohen",
+   "name": "Steve Cohen",
+   "chamber": "house",
+   "state": "TN",
+   "district": 9,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001069": {
+   "slug": "joe-courtney",
+   "name": "Joe Courtney",
+   "chamber": "house",
+   "state": "CT",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001072": {
+   "slug": "andre-carson",
+   "name": "AndrÃ© Carson",
+   "chamber": "house",
+   "state": "IN",
+   "district": 7,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001075": {
+   "slug": "bill-cassidy",
+   "name": "Bill Cassidy",
+   "chamber": "senate",
+   "state": "LA",
+   "district": null,
+   "party": "Republican",
+   "position": "none",
+   "summary": "Senator Cassidy has not stated a position on BAAJA. On November 19, 2026, Cassidy did not vote on passage of BAAJA."
+  },
+  "C001080": {
+   "slug": "judy-chu",
+   "name": "Judy Chu",
+   "chamber": "house",
+   "state": "CA",
+   "district": 28,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001087": {
+   "slug": "eric-a-rick-crawford",
+   "name": "Eric A. \"Rick\" Crawford",
+   "chamber": "house",
+   "state": "AR",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001088": {
+   "slug": "christopher-a-coons",
+   "name": "Christopher A. Coons",
+   "chamber": "senate",
+   "state": "DE",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Coons supports the bill and voted yes on final passage. He called it \"an important step forward to substantially lower the cost of electricity,\" and while saying \"This bill is not perfect,\" he urged the House to pass it \"without delay.\""
+  },
+  "C001091": {
+   "slug": "joaquin-castro",
+   "name": "Joaquin Castro",
+   "chamber": "house",
+   "state": "TX",
+   "district": 20,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001095": {
+   "slug": "tom-cotton",
+   "name": "Tom Cotton",
+   "chamber": "senate",
+   "state": "AR",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Cotton supports the bill, saying he is \"proud to support\" it to \"lower costs and get our country building again.\" He argues that \"a nation that cannot build cannot remain a superpower,\" and he voted yes on passage on November 19."
+  },
+  "C001096": {
+   "slug": "kevin-cramer",
+   "name": "Kevin Cramer",
+   "chamber": "senate",
+   "state": "ND",
+   "district": null,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Senator Cramer supports the bill. He voted yes on Senate passage on Nov. 19, and he has since urged the House to pass it unchanged: \"Just pass the damn bill,\" \"you'll improve it right out of existence.\" Note: this summary doesn't match the \"Undecided\" label. Every statement from Nov. 15 onward is supportive, including a yes vote on passage, so calling him undecided would misstate the record. The label may need another look from the reviewers."
+  },
+  "C001098": {
+   "slug": "ted-cruz",
+   "name": "Ted Cruz",
+   "chamber": "senate",
+   "state": "TX",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Cruz supports the bill, voting yes on final passage and urging the House to \"swiftly advance this legislation to President Trump's desk.\" He describes it as a step toward expanding energy production and mineral development, lowering costs and creating jobs."
+  },
+  "C001101": {
+   "slug": "katherine-m-clark",
+   "name": "Katherine M. Clark",
+   "chamber": "house",
+   "state": "MA",
+   "district": 5,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001103": {
+   "slug": "earl-l-buddy-carter",
+   "name": "Earl L. \"Buddy\" Carter",
+   "chamber": "house",
+   "state": "GA",
+   "district": 1,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Carter has not committed on the bill. In a November 9 interview he said he hopes it \"will be able to pass\" the House, noting \"some minor differences\" that he is \"very confident\" can be worked out."
+  },
+  "C001108": {
+   "slug": "james-comer",
+   "name": "James Comer",
+   "chamber": "house",
+   "state": "KY",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001110": {
+   "slug": "j-luis-correa",
+   "name": "J. Luis Correa",
+   "chamber": "house",
+   "state": "CA",
+   "district": 46,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Correa supports the bill as a member of the Blue Dog Coalition, whose joint statement calls it \"America's best opportunity to pass a comprehensive permitting package\" and urges House and Senate leaders to hold a floor vote in November."
+  },
+  "C001112": {
+   "slug": "salud-o-carbajal",
+   "name": "Salud O. Carbajal",
+   "chamber": "house",
+   "state": "CA",
+   "district": 24,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Carbajal opposes BAAJA as currently written, saying \"I cannot support the Senate's energy permitting bill.\" He backs its clean-energy and transmission provisions but calls it \"a deeply flawed bill\" and says he will push for stronger environmental and Tribal protections."
+  },
+  "C001113": {
+   "slug": "catherine-cortez-masto",
+   "name": "Catherine Cortez Masto",
+   "chamber": "senate",
+   "state": "NV",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Cortez Masto opposes the bill, voting no on final passage because its National Historic Preservation Act changes \"ignore Tribal input.\" She said she is \"disappointed that Republicans wouldn't allow this section to be struck,\" though she backs permitting reform and her own provisions in it."
+  },
+  "C001114": {
+   "slug": "john-r-curtis",
+   "name": "John R. Curtis",
+   "chamber": "senate",
+   "state": "UT",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Curtis supports the bill, saying it \"will help us build faster, strengthen American energy independence, and create new opportunities\" in Utah and nationwide. He voted yes on Senate passage and said he was \"proud to see it passed.\""
+  },
+  "C001115": {
+   "slug": "michael-cloud",
+   "name": "Michael Cloud",
+   "chamber": "house",
+   "state": "TX",
+   "district": 27,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001116": {
+   "slug": "andrew-s-clyde",
+   "name": "Andrew S. Clyde",
+   "chamber": "house",
+   "state": "GA",
+   "district": 9,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001117": {
+   "slug": "sean-casten",
+   "name": "Sean Casten",
+   "chamber": "house",
+   "state": "IL",
+   "district": 6,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Casten opposes the bill, saying he \"cannot support the Senate's energy permitting reform bill in its current form\" and that the House must be able to improve it. He argues it \"weakens critical environmental laws that keep dirtier energy sources offline.\""
+  },
+  "C001118": {
+   "slug": "ben-cline",
+   "name": "Ben Cline",
+   "chamber": "house",
+   "state": "VA",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001119": {
+   "slug": "angie-craig",
+   "name": "Angie Craig",
+   "chamber": "house",
+   "state": "MN",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001120": {
+   "slug": "dan-crenshaw",
+   "name": "Dan Crenshaw",
+   "chamber": "house",
+   "state": "TX",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001121": {
+   "slug": "jason-crow",
+   "name": "Jason Crow",
+   "chamber": "house",
+   "state": "CO",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001123": {
+   "slug": "gilbert-ray-cisneros-jr",
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "chamber": "house",
+   "state": "CA",
+   "district": 31,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001125": {
+   "slug": "troy-a-carter",
+   "name": "Troy A. Carter",
+   "chamber": "house",
+   "state": "LA",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001126": {
+   "slug": "mike-carey",
+   "name": "Mike Carey",
+   "chamber": "house",
+   "state": "OH",
+   "district": 15,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001129": {
+   "slug": "mike-collins",
+   "name": "Mike Collins",
+   "chamber": "house",
+   "state": "GA",
+   "district": 10,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001130": {
+   "slug": "jasmine-crockett",
+   "name": "Jasmine Crockett",
+   "chamber": "house",
+   "state": "TX",
+   "district": 30,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001131": {
+   "slug": "greg-casar",
+   "name": "Greg Casar",
+   "chamber": "house",
+   "state": "TX",
+   "district": 35,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001132": {
+   "slug": "elijah-crane",
+   "name": "Elijah Crane",
+   "chamber": "house",
+   "state": "AZ",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001133": {
+   "slug": "juan-ciscomani",
+   "name": "Juan Ciscomani",
+   "chamber": "house",
+   "state": "AZ",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "C001136": {
+   "slug": "herbert-c-conaway-jr",
+   "name": "Herbert C. Conaway, Jr.",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "C001137": {
+   "slug": "jeff-crank",
+   "name": "Jeff Crank",
+   "chamber": "house",
+   "state": "CO",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "D000032": {
+   "slug": "byron-donalds",
+   "name": "Byron Donalds",
+   "chamber": "house",
+   "state": "FL",
+   "district": 19,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "D000096": {
+   "slug": "danny-k-davis",
+   "name": "Danny K. Davis",
+   "chamber": "house",
+   "state": "IL",
+   "district": 7,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000197": {
+   "slug": "diana-degette",
+   "name": "Diana DeGette",
+   "chamber": "house",
+   "state": "CO",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000216": {
+   "slug": "rosa-l-delauro",
+   "name": "Rosa L. DeLauro",
+   "chamber": "house",
+   "state": "CT",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000230": {
+   "slug": "donald-g-davis",
+   "name": "Donald G. Davis",
+   "chamber": "house",
+   "state": "NC",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000399": {
+   "slug": "lloyd-doggett",
+   "name": "Lloyd Doggett",
+   "chamber": "house",
+   "state": "TX",
+   "district": 37,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000530": {
+   "slug": "christopher-r-deluzio",
+   "name": "Christopher R. Deluzio",
+   "chamber": "house",
+   "state": "PA",
+   "district": 17,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000563": {
+   "slug": "richard-j-durbin",
+   "name": "Richard J. Durbin",
+   "chamber": "senate",
+   "state": "IL",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Durbin opposes the bill, voting no on final passage on November 19, 2026. He had also voted no on the motion to proceed and on cloture, procedural votes that came earlier in the process."
+  },
+  "D000594": {
+   "slug": "monica-de-la-cruz",
+   "name": "Monica De La Cruz",
+   "chamber": "house",
+   "state": "TX",
+   "district": 15,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "D000600": {
+   "slug": "mario-diaz-balart",
+   "name": "Mario Diaz-Balart",
+   "chamber": "house",
+   "state": "FL",
+   "district": 26,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "D000616": {
+   "slug": "scott-desjarlais",
+   "name": "Scott DesJarlais",
+   "chamber": "house",
+   "state": "TN",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "D000617": {
+   "slug": "suzan-k-delbene",
+   "name": "Suzan K. DelBene",
+   "chamber": "house",
+   "state": "WA",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000618": {
+   "slug": "steve-daines",
+   "name": "Steve Daines",
+   "chamber": "senate",
+   "state": "MT",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Daines supports the bill and voted yes on its passage. He says it will \"cut red tape, reduce frivolous litigation, and lower costs,\" and that its reforms will boost Montana jobs and \"made-in-Montana energy.\""
+  },
+  "D000622": {
+   "slug": "tammy-duckworth",
+   "name": "Tammy Duckworth",
+   "chamber": "senate",
+   "state": "IL",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Duckworth opposes the bill, calling it \"still a bad deal for Illinoisans, our environment and the entire nation.\" She voted no on passage and argued it limits community input and that she doesn't trust President Trump to carry it out faithfully."
+  },
+  "D000623": {
+   "slug": "mark-desaulnier",
+   "name": "Mark DeSaulnier",
+   "chamber": "house",
+   "state": "CA",
+   "district": 10,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000624": {
+   "slug": "debbie-dingell",
+   "name": "Debbie Dingell",
+   "chamber": "house",
+   "state": "MI",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000626": {
+   "slug": "warren-davidson",
+   "name": "Warren Davidson",
+   "chamber": "house",
+   "state": "OH",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "D000628": {
+   "slug": "neal-p-dunn",
+   "name": "Neal P. Dunn",
+   "chamber": "house",
+   "state": "FL",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "D000629": {
+   "slug": "sharice-davids",
+   "name": "Sharice Davids",
+   "chamber": "house",
+   "state": "KS",
+   "district": 3,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Davids has not committed to a position on the bill. She wants it passed without delay but says it \"cannot come at the expense of Tribal sovereignty and the federal trust responsibility,\" and she is working with leaders in both parties to fix those provisions."
+  },
+  "D000631": {
+   "slug": "madeleine-dean",
+   "name": "Madeleine Dean",
+   "chamber": "house",
+   "state": "PA",
+   "district": 4,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "D000634": {
+   "slug": "troy-downing",
+   "name": "Troy Downing",
+   "chamber": "house",
+   "state": "MT",
+   "district": 2,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Downing supports the bill. Telling Bloomberg he is \"very hopeful that we can get that through in the House this session,\" he later shared the interview, saying he backs passage of the Senate permitting bill."
+  },
+  "D000635": {
+   "slug": "maxine-dexter",
+   "name": "Maxine Dexter",
+   "chamber": "house",
+   "state": "OR",
+   "district": 3,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Dexter opposes the bill. She called it a \"disastrous permitting bill\" and said she will do all she can to stop a House vote, while urging a new bill that delivers permitting reform and transmission without gutting environmental protections or tribal consultation."
+  },
+  "E000071": {
+   "slug": "jake-ellzey",
+   "name": "Jake Ellzey",
+   "chamber": "house",
+   "state": "TX",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "E000235": {
+   "slug": "mike-ezell",
+   "name": "Mike Ezell",
+   "chamber": "house",
+   "state": "MS",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "E000246": {
+   "slug": "chuck-edwards",
+   "name": "Chuck Edwards",
+   "chamber": "house",
+   "state": "NC",
+   "district": 11,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "E000294": {
+   "slug": "tom-emmer",
+   "name": "Tom Emmer",
+   "chamber": "house",
+   "state": "MN",
+   "district": 6,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Emmer has not committed on S. 5653. On November 19, 2026, he met with members of SAFE's Energy Security Leadership Council and other House leaders, as the delegation urged passage of the bill. No statement from him is on record."
+  },
+  "E000295": {
+   "slug": "joni-ernst",
+   "name": "Joni Ernst",
+   "chamber": "senate",
+   "state": "IA",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Ernst supports the Bipartisan American Affordability and Jobs Act, having voted yes on final passage on November 19. She also voted yes on cloture on the bill the day before, and on cloture on the motion to proceed, though she did not vote on the motion to proceed itself."
+  },
+  "E000296": {
+   "slug": "dwight-evans",
+   "name": "Dwight Evans",
+   "chamber": "house",
+   "state": "PA",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "E000297": {
+   "slug": "adriano-espaillat",
+   "name": "Adriano Espaillat",
+   "chamber": "house",
+   "state": "NY",
+   "district": 13,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "E000298": {
+   "slug": "ron-estes",
+   "name": "Ron Estes",
+   "chamber": "house",
+   "state": "KS",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "E000299": {
+   "slug": "veronica-escobar",
+   "name": "Veronica Escobar",
+   "chamber": "house",
+   "state": "TX",
+   "district": 16,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Escobar opposes the bill. She joined colleagues in urging the Senate to \"vote no on BAAJA,\" saying permitting reform \"can't happen at the expense of tribal communities,\" and she told Reuters the legislation need not pass immediately."
+  },
+  "E000300": {
+   "slug": "gabe-evans",
+   "name": "Gabe Evans",
+   "chamber": "house",
+   "state": "CO",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "E000301": {
+   "slug": "sarah-elfreth",
+   "name": "Sarah Elfreth",
+   "chamber": "house",
+   "state": "MD",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "F000110": {
+   "slug": "cleo-fields",
+   "name": "Cleo Fields",
+   "chamber": "house",
+   "state": "LA",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "F000246": {
+   "slug": "pat-fallon",
+   "name": "Pat Fallon",
+   "chamber": "house",
+   "state": "TX",
+   "district": 4,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Fallon supports the bill, saying he is \"proud to back the Senate's bipartisan permitting reform bill to start more projects here at home.\" He frames it as part of American energy independence, which he says drives the economy and gives the U.S. leverage abroad."
+  },
+  "F000446": {
+   "slug": "randy-feenstra",
+   "name": "Randy Feenstra",
+   "chamber": "house",
+   "state": "IA",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000450": {
+   "slug": "virginia-foxx",
+   "name": "Virginia Foxx",
+   "chamber": "house",
+   "state": "NC",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000454": {
+   "slug": "bill-foster",
+   "name": "Bill Foster",
+   "chamber": "house",
+   "state": "IL",
+   "district": 11,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "F000459": {
+   "slug": "charles-j-chuck-fleischmann",
+   "name": "Charles J. \"Chuck\" Fleischmann",
+   "chamber": "house",
+   "state": "TN",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000462": {
+   "slug": "lois-frankel",
+   "name": "Lois Frankel",
+   "chamber": "house",
+   "state": "FL",
+   "district": 22,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "F000463": {
+   "slug": "deb-fischer",
+   "name": "Deb Fischer",
+   "chamber": "senate",
+   "state": "NE",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Fischer supports the Bipartisan American Affordability and Jobs Act, having voted yes on final passage on November 19. She also voted yes on the earlier procedural steps, including the motion to proceed and cloture."
+  },
+  "F000466": {
+   "slug": "brian-k-fitzpatrick",
+   "name": "Brian K. Fitzpatrick",
+   "chamber": "house",
+   "state": "PA",
+   "district": 1,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Fitzpatrick has not committed on the bill. He said the Problem Solvers Caucus is still reviewing it: \"We're deciding whether or not we're going to put it out for endorsement to the group.\" He also flagged possible member, district, tribal and environmental issues."
+  },
+  "F000468": {
+   "slug": "lizzie-fletcher",
+   "name": "Lizzie Fletcher",
+   "chamber": "house",
+   "state": "TX",
+   "district": 7,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Fletcher supports BAAJA, calling it \"the best opportunity we have had in years to take meaningful action on energy costs and to build the infrastructure we need,\" while acknowledging it \"is not perfect.\" She says Congress \"should not miss it.\""
+  },
+  "F000469": {
+   "slug": "russ-fulcher",
+   "name": "Russ Fulcher",
+   "chamber": "house",
+   "state": "ID",
+   "district": 1,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Fulcher supports the bill, noting that language from his CLEAN Act, which concerns geothermal energy, was included in the Senate permitting package. He says he looks forward to working with colleagues \"to deliver this legislation to President Trump's desk.\""
+  },
+  "F000470": {
+   "slug": "michelle-fischbach",
+   "name": "Michelle Fischbach",
+   "chamber": "house",
+   "state": "MN",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000471": {
+   "slug": "scott-fitzgerald",
+   "name": "Scott Fitzgerald",
+   "chamber": "house",
+   "state": "WI",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000472": {
+   "slug": "scott-franklin",
+   "name": "Scott Franklin",
+   "chamber": "house",
+   "state": "FL",
+   "district": 18,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000474": {
+   "slug": "mike-flood",
+   "name": "Mike Flood",
+   "chamber": "house",
+   "state": "NE",
+   "district": 1,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Flood supports the bill, calling it a \"landmark permitting reform bill\" and urging the House to \"act quickly\" after Thanksgiving. He says cutting red tape will \"unleash American energy\" and help lower costs for families."
+  },
+  "F000475": {
+   "slug": "brad-finstad",
+   "name": "Brad Finstad",
+   "chamber": "house",
+   "state": "MN",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000476": {
+   "slug": "maxwell-frost",
+   "name": "Maxwell Frost",
+   "chamber": "house",
+   "state": "FL",
+   "district": 10,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "F000477": {
+   "slug": "valerie-p-foushee",
+   "name": "Valerie P. Foushee",
+   "chamber": "house",
+   "state": "NC",
+   "district": 4,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "F000478": {
+   "slug": "russell-fry",
+   "name": "Russell Fry",
+   "chamber": "house",
+   "state": "SC",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000479": {
+   "slug": "john-fetterman",
+   "name": "John Fetterman",
+   "chamber": "senate",
+   "state": "PA",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Fetterman supports the Bipartisan American Affordability and Jobs Act, having voted yes on final passage on November 19, 2026. He also voted yes on the earlier procedural votes, including the motion to proceed and cloture."
+  },
+  "F000480": {
+   "slug": "vince-fong",
+   "name": "Vince Fong",
+   "chamber": "house",
+   "state": "CA",
+   "district": 20,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000481": {
+   "slug": "shomari-figures",
+   "name": "Shomari Figures",
+   "chamber": "house",
+   "state": "AL",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "F000482": {
+   "slug": "julie-fedorchak",
+   "name": "Julie Fedorchak",
+   "chamber": "house",
+   "state": "ND",
+   "district": 0,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Fedorchak supports the Bipartisan American Affordability and Jobs Act of 2026. She says she has \"been working hard to make it as strong as possible\" and that \"we need all hands on deck to get it across the finish line.\""
+  },
+  "F000483": {
+   "slug": "laura-friedman",
+   "name": "Laura Friedman",
+   "chamber": "house",
+   "state": "CA",
+   "district": 30,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "F000484": {
+   "slug": "randy-fine",
+   "name": "Randy Fine",
+   "chamber": "house",
+   "state": "FL",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "F000485": {
+   "slug": "clay-fuller",
+   "name": "Clay Fuller",
+   "chamber": "house",
+   "state": "GA",
+   "district": 14,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000386": {
+   "slug": "chuck-grassley",
+   "name": "Chuck Grassley",
+   "chamber": "senate",
+   "state": "IA",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Grassley supports the bill and voted yes on final passage on November 19. He said it \"will keep our country competitive for decades to come by strengthening our infrastructure, producing affordable energy and lowering costs for Iowans.\""
+  },
+  "G000546": {
+   "slug": "sam-graves",
+   "name": "Sam Graves",
+   "chamber": "house",
+   "state": "MO",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000553": {
+   "slug": "al-green",
+   "name": "Al Green",
+   "chamber": "house",
+   "state": "TX",
+   "district": 9,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "G000555": {
+   "slug": "kirsten-e-gillibrand",
+   "name": "Kirsten E. Gillibrand",
+   "chamber": "senate",
+   "state": "NY",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Gillibrand opposes the bill: she voted no on final passage on November 19. Earlier, she voted yes on the motion to proceed and on two cloture votes, which were procedural steps."
+  },
+  "G000558": {
+   "slug": "brett-guthrie",
+   "name": "Brett Guthrie",
+   "chamber": "house",
+   "state": "KY",
+   "district": 2,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Guthrie has not committed to S. 5653, saying he wants changes before he would support it, particularly to its transmission and grid-reliability provisions. He has said he is \"encouraged and optimistic,\" but that \"the details are still being worked out.\""
+  },
+  "G000559": {
+   "slug": "john-garamendi",
+   "name": "John Garamendi",
+   "chamber": "house",
+   "state": "CA",
+   "district": 8,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "G000565": {
+   "slug": "paul-a-gosar",
+   "name": "Paul A. Gosar",
+   "chamber": "house",
+   "state": "AZ",
+   "district": 9,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000568": {
+   "slug": "h-morgan-griffith",
+   "name": "H. Morgan Griffith",
+   "chamber": "house",
+   "state": "VA",
+   "district": 9,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000574": {
+   "slug": "ruben-gallego",
+   "name": "Ruben Gallego",
+   "chamber": "senate",
+   "state": "AZ",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Gallego supports the bill and voted yes on final passage on Nov. 19. He called it \"an important step forward\" while adding that \"there is still work to be done\" on Tribal concerns, and he hoped changes could come in the House."
+  },
+  "G000576": {
+   "slug": "glenn-grothman",
+   "name": "Glenn Grothman",
+   "chamber": "house",
+   "state": "WI",
+   "district": 6,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Grothman supports the Bipartisan American Affordability and Jobs Act, calling its Senate passage \"a major step toward fixing our broken permitting system.\" He said faster permitting means fewer delays for Wisconsin manufacturers expanding facilities, building energy infrastructure, and investing in new projects."
+  },
+  "G000581": {
+   "slug": "vicente-gonzalez",
+   "name": "Vicente Gonzalez",
+   "chamber": "house",
+   "state": "TX",
+   "district": 34,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Gonzalez supports the bill. He told The Hill that holding out for a better version is risky, warning that a better day may be hoped for and \"then that day never gets here.\" He belongs to the Blue Dog Coalition, which urged a November floor vote."
+  },
+  "G000583": {
+   "slug": "josh-gottheimer",
+   "name": "Josh Gottheimer",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 5,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Gottheimer supports the bill. The Blue Dog Coalition, of which he is a member, called it \"America's best opportunity to pass a comprehensive permitting package\" and urged House and Senate leadership to hold a November floor vote."
+  },
+  "G000585": {
+   "slug": "jimmy-gomez",
+   "name": "Jimmy Gomez",
+   "chamber": "house",
+   "state": "CA",
+   "district": 34,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "G000586": {
+   "slug": "jesus-g-chuy-garcia",
+   "name": "JesÃºs G. \"Chuy\" GarcÃ­a",
+   "chamber": "house",
+   "state": "IL",
+   "district": 4,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "G000587": {
+   "slug": "sylvia-r-garcia",
+   "name": "Sylvia R. Garcia",
+   "chamber": "house",
+   "state": "TX",
+   "district": 29,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "G000589": {
+   "slug": "lance-gooden",
+   "name": "Lance Gooden",
+   "chamber": "house",
+   "state": "TX",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000591": {
+   "slug": "michael-guest",
+   "name": "Michael Guest",
+   "chamber": "house",
+   "state": "MS",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000592": {
+   "slug": "jared-f-golden",
+   "name": "Jared F. Golden",
+   "chamber": "house",
+   "state": "ME",
+   "district": 2,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Golden supports the bill, saying \"The Senate should pass it\" and that it \"cuts red tape, increases production and lowers costs for ratepayers.\" He says it includes provisions from his SPEED Act and that he intends to work toward sending it to the president."
+  },
+  "G000593": {
+   "slug": "carlos-a-gimenez",
+   "name": "Carlos A. Gimenez",
+   "chamber": "house",
+   "state": "FL",
+   "district": 28,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000597": {
+   "slug": "andrew-r-garbarino",
+   "name": "Andrew R. Garbarino",
+   "chamber": "house",
+   "state": "NY",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000598": {
+   "slug": "robert-garcia",
+   "name": "Robert Garcia",
+   "chamber": "house",
+   "state": "CA",
+   "district": 42,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "G000599": {
+   "slug": "daniel-s-goldman",
+   "name": "Daniel S. Goldman",
+   "chamber": "house",
+   "state": "NY",
+   "district": 10,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "G000600": {
+   "slug": "marie-gluesenkamp-perez",
+   "name": "Marie Gluesenkamp Perez",
+   "chamber": "house",
+   "state": "WA",
+   "district": 3,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Gluesenkamp Perez supports the bill as a member of the Blue Dog Coalition, which backed it and urged leadership to \"move quickly and get this bill across the finish line.\" The coalition also called for a November floor vote on what it described as \"America's best opportunity\" for comprehensive permitting reform."
+  },
+  "G000601": {
+   "slug": "craig-a-goldman",
+   "name": "Craig A. Goldman",
+   "chamber": "house",
+   "state": "TX",
+   "district": 12,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Goldman has not committed to a position on the bill. He called the Senate's permitting package \"an opportunity to cut project delays, expand reliable power, and lower energy costs,\" and said he looks forward to working with House and Senate colleagues."
+  },
+  "G000602": {
+   "slug": "laura-gillen",
+   "name": "Laura Gillen",
+   "chamber": "house",
+   "state": "NY",
+   "district": 4,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "G000603": {
+   "slug": "brandon-gill",
+   "name": "Brandon Gill",
+   "chamber": "house",
+   "state": "TX",
+   "district": 26,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000604": {
+   "slug": "maggie-goodlander",
+   "name": "Maggie Goodlander",
+   "chamber": "house",
+   "state": "NH",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "G000605": {
+   "slug": "adam-gray",
+   "name": "Adam Gray",
+   "chamber": "house",
+   "state": "CA",
+   "district": 13,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Gray supports the bill, saying \"Congress needs to take this up immediately upon its return to Washington.\" He also notes that key provisions of his bipartisan CURRENT Act are included, bringing more certainty to the Clean Water Act Section 401 process."
+  },
+  "G000606": {
+   "slug": "adelita-s-grijalva",
+   "name": "Adelita S. Grijalva",
+   "chamber": "house",
+   "state": "AZ",
+   "district": 7,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Grijalva opposes BAAJA, declaring \"I am a hard NO on BAAJA.\" She says Congress \"should not be rushing to pass a bill\" and cites threats to tribal sovereignty, public lands from mining waste, and the expansion of immigrant detention."
+  },
+  "G000607": {
+   "slug": "james-gallagher",
+   "name": "James Gallagher",
+   "chamber": "house",
+   "state": "CA",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "G000608": {
+   "slug": "darline-graham",
+   "name": "Darline Graham",
+   "chamber": "senate",
+   "state": "SC",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Graham Nordone supports the Bipartisan American Affordability and Jobs Act of 2026, having voted yes on final passage on November 19. She had also voted yes on the earlier procedural steps: cloture and the motion to proceed."
+  },
+  "H000273": {
+   "slug": "john-w-hickenlooper",
+   "name": "John W. Hickenlooper",
+   "chamber": "senate",
+   "state": "CO",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Hickenlooper supports the bill and voted yes on passage. He called it \"progress toward delivering on our promise to bring down prices, hold Big Tech accountable, and stop the Trump administration's attacks on clean energy,\" while acknowledging it \"isn't perfection.\""
+  },
+  "H000601": {
+   "slug": "bill-hagerty",
+   "name": "Bill Hagerty",
+   "chamber": "senate",
+   "state": "TN",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Hagerty supports the bill: he voted yes on final passage on November 19. Earlier he voted yes on the motion to proceed and on cloture, and he said Republicans are prioritizing \"major permitting reform legislation that is moving now.\""
+  },
+  "H000874": {
+   "slug": "steny-h-hoyer",
+   "name": "Steny H. Hoyer",
+   "chamber": "house",
+   "state": "MD",
+   "district": 5,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "H001042": {
+   "slug": "mazie-k-hirono",
+   "name": "Mazie K. Hirono",
+   "chamber": "senate",
+   "state": "HI",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Hirono opposes BAAJA, saying \"I do not support the bill in its current form,\" and arguing it does not stop the administration from favoring fossil energy over renewable development. She voted no on final passage on November 19."
+  },
+  "H001046": {
+   "slug": "martin-heinrich",
+   "name": "Martin Heinrich",
+   "chamber": "senate",
+   "state": "NM",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Heinrich supports BAAJA. He is an original cosponsor of S. 5653 and voted yes on passage, saying \"Now let's get this bill across the finish line and signed into law.\""
+  },
+  "H001047": {
+   "slug": "james-a-himes",
+   "name": "James A. Himes",
+   "chamber": "house",
+   "state": "CT",
+   "district": 4,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Himes supports the Bipartisan American Affordability and Jobs Act. He signaled this by reposting Rep. Scott Peters's post on X, which laid out Peters's pitch to Democrats to back the bill."
+  },
+  "H001052": {
+   "slug": "andy-harris",
+   "name": "Andy Harris",
+   "chamber": "house",
+   "state": "MD",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001058": {
+   "slug": "bill-huizenga",
+   "name": "Bill Huizenga",
+   "chamber": "house",
+   "state": "MI",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001061": {
+   "slug": "john-hoeven",
+   "name": "John Hoeven",
+   "chamber": "senate",
+   "state": "ND",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Hoeven supports the bill and voted yes on its passage on Nov. 19. He says it will cut \"duplicative layers of federal bureaucracy and permitting reviews,\" and his office says he got his BLM Mineral Spacing and HEATS Acts included."
+  },
+  "H001066": {
+   "slug": "steven-horsford",
+   "name": "Steven Horsford",
+   "chamber": "house",
+   "state": "NV",
+   "district": 4,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Horsford has not committed to a position on the bill. He says his \"priority remains listening to the experts in my district to understand short- and long-term environmental and economic consequences,\" and plans to consult them if it reaches the House."
+  },
+  "H001067": {
+   "slug": "richard-hudson",
+   "name": "Richard Hudson",
+   "chamber": "house",
+   "state": "NC",
+   "district": 9,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001068": {
+   "slug": "jared-huffman",
+   "name": "Jared Huffman",
+   "chamber": "house",
+   "state": "CA",
+   "district": 2,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Huffman opposes the bill as drafted. He joined a letter urging House colleagues to vote no, saying BAAJA would \"fast-track data center development on federal lands and severely limit public input.\" He says he would back a version with fixes."
+  },
+  "H001072": {
+   "slug": "j-french-hill",
+   "name": "J. French Hill",
+   "chamber": "house",
+   "state": "AR",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001076": {
+   "slug": "margaret-wood-hassan",
+   "name": "Margaret Wood Hassan",
+   "chamber": "senate",
+   "state": "NH",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Hassan opposes the bill, having voted no on final passage on Nov. 19. Earlier, she said \"there is a lot of good in this bill\" but raised concerns about \"clean water protections for New Hampshire\" and hoped to amend it on the floor."
+  },
+  "H001077": {
+   "slug": "clay-higgins",
+   "name": "Clay Higgins",
+   "chamber": "house",
+   "state": "LA",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001079": {
+   "slug": "cindy-hyde-smith",
+   "name": "Cindy Hyde-Smith",
+   "chamber": "senate",
+   "state": "MS",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Hyde-Smith supports the bill: she voted yes on its final passage on November 19. She also voted yes on the earlier procedural steps, including the motion to proceed and cloture."
+  },
+  "H001081": {
+   "slug": "jahana-hayes",
+   "name": "Jahana Hayes",
+   "chamber": "house",
+   "state": "CT",
+   "district": 5,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "H001082": {
+   "slug": "kevin-hern",
+   "name": "Kevin Hern",
+   "chamber": "house",
+   "state": "OK",
+   "district": 1,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Hern supports the Bipartisan American Affordability and Jobs Act of 2026 (S. 5653). The Oklahoman reported that he endorsed the bill and was hopeful it would pass."
+  },
+  "H001085": {
+   "slug": "chrissy-houlahan",
+   "name": "Chrissy Houlahan",
+   "chamber": "house",
+   "state": "PA",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "H001086": {
+   "slug": "diana-harshbarger",
+   "name": "Diana Harshbarger",
+   "chamber": "house",
+   "state": "TN",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001089": {
+   "slug": "josh-hawley",
+   "name": "Josh Hawley",
+   "chamber": "senate",
+   "state": "MO",
+   "district": null,
+   "party": "Republican",
+   "position": "opposes",
+   "summary": "Senator Hawley opposes the bill. He voted no on passage, saying it \"is stuffed with giveaways to data centers and industry at the expense of farmers.\" He also said his amendments to protect farmers were \"denied even a vote.\""
+  },
+  "H001090": {
+   "slug": "josh-harder",
+   "name": "Josh Harder",
+   "chamber": "house",
+   "state": "CA",
+   "district": 9,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Harder supports BAAJA and has pressed for quick passage. On X he wrote that it \"is our first major opportunity to deliver\" on lowering costs, and he said the House should \"stand ready to send it to the President's desk.\""
+  },
+  "H001091": {
+   "slug": "ashley-hinson",
+   "name": "Ashley Hinson",
+   "chamber": "house",
+   "state": "IA",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001093": {
+   "slug": "erin-houchin",
+   "name": "Erin Houchin",
+   "chamber": "house",
+   "state": "IN",
+   "district": 9,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Houchin supports BAAJA. She wrote, \"America can't wait any longer for permitting reform,\" and said she stands with Speaker Johnson, the White House, and the Senate in backing it. She has also said she is ready to help in the House."
+  },
+  "H001094": {
+   "slug": "val-t-hoyle",
+   "name": "Val T. Hoyle",
+   "chamber": "house",
+   "state": "OR",
+   "district": 4,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "H001095": {
+   "slug": "wesley-hunt",
+   "name": "Wesley Hunt",
+   "chamber": "house",
+   "state": "TX",
+   "district": 38,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001096": {
+   "slug": "harriet-m-hageman",
+   "name": "Harriet M. Hageman",
+   "chamber": "house",
+   "state": "WY",
+   "district": 0,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Hageman supports BAAJA, calling it \"one of those compromise bills that benefits everyone\" and pointing to its 70-plus Senate votes. She also highlights her included provision extending tribal land leases from 25 to 99 years."
+  },
+  "H001098": {
+   "slug": "abraham-j-hamadeh",
+   "name": "Abraham J. Hamadeh",
+   "chamber": "house",
+   "state": "AZ",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001099": {
+   "slug": "mike-haridopolos",
+   "name": "Mike Haridopolos",
+   "chamber": "house",
+   "state": "FL",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001100": {
+   "slug": "jeff-hurd",
+   "name": "Jeff Hurd",
+   "chamber": "house",
+   "state": "CO",
+   "district": 3,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Hurd has not committed for or against the bill. In a statement co-written with Daniel Garza, he said they were encouraged (\"Nos alienta\") that a bipartisan group of senators had introduced it."
+  },
+  "H001101": {
+   "slug": "pat-harrigan",
+   "name": "Pat Harrigan",
+   "chamber": "house",
+   "state": "NC",
+   "district": 10,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001102": {
+   "slug": "mark-harris",
+   "name": "Mark Harris",
+   "chamber": "house",
+   "state": "NC",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "H001103": {
+   "slug": "pablo-jose-hernandez",
+   "name": "Pablo JosÃ© HernÃ¡ndez",
+   "chamber": "house",
+   "state": "PR",
+   "district": 0,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "H001104": {
+   "slug": "jon-husted",
+   "name": "Jon Husted",
+   "chamber": "senate",
+   "state": "OH",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Husted supports the bill and voted for its passage. He said he was \"glad to vote for\" it and that it includes language he secured to protect Ohio families, farmers and small businesses from data center energy costs."
+  },
+  "I000056": {
+   "slug": "darrell-issa",
+   "name": "Darrell Issa",
+   "chamber": "house",
+   "state": "CA",
+   "district": 48,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "I000058": {
+   "slug": "glenn-ivey",
+   "name": "Glenn Ivey",
+   "chamber": "house",
+   "state": "MD",
+   "district": 4,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "J000288": {
+   "slug": "henry-c-hank-johnson-jr",
+   "name": "Henry C. \"Hank\" Johnson, Jr.",
+   "chamber": "house",
+   "state": "GA",
+   "district": 4,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "J000289": {
+   "slug": "jim-jordan",
+   "name": "Jim Jordan",
+   "chamber": "house",
+   "state": "OH",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "J000293": {
+   "slug": "ron-johnson",
+   "name": "Ron Johnson",
+   "chamber": "senate",
+   "state": "WI",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Johnson supports the bill: he voted yes on final passage of BAAJA on November 19. He also voted yes on the motion to proceed and on cloture on that motion, but did not vote on cloture on the bill itself."
+  },
+  "J000294": {
+   "slug": "hakeem-s-jeffries",
+   "name": "Hakeem S. Jeffries",
+   "chamber": "house",
+   "state": "NY",
+   "district": 8,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Jeffries has not committed on the bill. He says he is \"supportive of the general need to do permitting reform\" but wants it done \"in a responsible fashion,\" and he says the House Democratic caucus will discuss the Senate-passed bill when it arrives."
+  },
+  "J000295": {
+   "slug": "david-p-joyce",
+   "name": "David P. Joyce",
+   "chamber": "house",
+   "state": "OH",
+   "district": 14,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "J000298": {
+   "slug": "pramila-jayapal",
+   "name": "Pramila Jayapal",
+   "chamber": "house",
+   "state": "WA",
+   "district": 7,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Jayapal opposes the bill, calling herself \"a strong NO\" on it in the House. She says it \"completely disregards Tribal sovereignty\" and argues permitting reform should be negotiated in the next Congress."
+  },
+  "J000299": {
+   "slug": "mike-johnson",
+   "name": "Mike Johnson",
+   "chamber": "house",
+   "state": "LA",
+   "district": 4,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Johnson supports the bipartisan permitting-reform bill, S. 5653. He called the Senate moving it toward cloture \"a big, important thing\" and said the House could take it up under suspension or by rule."
+  },
+  "J000301": {
+   "slug": "dusty-johnson",
+   "name": "Dusty Johnson",
+   "chamber": "house",
+   "state": "SD",
+   "district": 0,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Johnson supports BAAJA, calling it \"the most important affordability bill in decades.\" He says it contains consumer and landowner protections, and while it \"may not be perfect,\" he calls it \"a good step in the right direction.\""
+  },
+  "J000302": {
+   "slug": "john-joyce",
+   "name": "John Joyce",
+   "chamber": "house",
+   "state": "PA",
+   "district": 13,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "J000304": {
+   "slug": "ronny-jackson",
+   "name": "Ronny Jackson",
+   "chamber": "house",
+   "state": "TX",
+   "district": 13,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Jackson supports the bill. He calls the Senate's bipartisan permitting reform bill a way to get \"projects moving,\" strengthen the grid, and keep America competitive, and he urges that it's \"TIME to get America building.\""
+  },
+  "J000305": {
+   "slug": "sara-jacobs",
+   "name": "Sara Jacobs",
+   "chamber": "house",
+   "state": "CA",
+   "district": 51,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "J000307": {
+   "slug": "john-james",
+   "name": "John James",
+   "chamber": "house",
+   "state": "MI",
+   "district": 10,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "J000309": {
+   "slug": "jonathan-l-jackson",
+   "name": "Jonathan L. Jackson",
+   "chamber": "house",
+   "state": "IL",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "J000310": {
+   "slug": "julie-johnson",
+   "name": "Julie Johnson",
+   "chamber": "house",
+   "state": "TX",
+   "district": 32,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "J000311": {
+   "slug": "brian-jack",
+   "name": "Brian Jack",
+   "chamber": "house",
+   "state": "GA",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "J000312": {
+   "slug": "james-c-justice",
+   "name": "James C. Justice",
+   "chamber": "senate",
+   "state": "WV",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Justice supports the bill and voted yes on its passage on November 19. He said it means \"lower energy bills, more good-paying jobs, and getting back to building in America,\" and urged the Senate to \"get this across the finish line.\""
+  },
+  "K000009": {
+   "slug": "marcy-kaptur",
+   "name": "Marcy Kaptur",
+   "chamber": "house",
+   "state": "OH",
+   "district": 9,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "K000367": {
+   "slug": "amy-klobuchar",
+   "name": "Amy Klobuchar",
+   "chamber": "senate",
+   "state": "MN",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Klobuchar supports the bill. She voted yes on passage, saying she did so \"because I believe it will help address longstanding permitting challenges,\" while adding that \"there is more to do to ensure stronger protections\" for tribal and environmental interests."
+  },
+  "K000375": {
+   "slug": "william-r-keating",
+   "name": "William R. Keating",
+   "chamber": "house",
+   "state": "MA",
+   "district": 9,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "K000376": {
+   "slug": "mike-kelly",
+   "name": "Mike Kelly",
+   "chamber": "house",
+   "state": "PA",
+   "district": 16,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "K000377": {
+   "slug": "mark-kelly",
+   "name": "Mark Kelly",
+   "chamber": "senate",
+   "state": "AZ",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Kelly opposes the bill, voting no on final passage. He said Arizona tribes told him it would \"weaken their ability to protect their lands,\" while he backs permitting reform \"keeping our commitment to tribal sovereignty.\""
+  },
+  "K000383": {
+   "slug": "angus-s-king-jr",
+   "name": "Angus S. King, Jr.",
+   "chamber": "senate",
+   "state": "ME",
+   "district": null,
+   "party": "Independent",
+   "position": "supports",
+   "summary": "Senator King supports the bill and voted yes on final passage. He acknowledges reservations, saying \"it wasn't an easy choice,\" but argues \"on balance this bill is a lot better than the status quo,\" and expects it to lower electric prices."
+  },
+  "K000384": {
+   "slug": "tim-kaine",
+   "name": "Tim Kaine",
+   "chamber": "senate",
+   "state": "VA",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Kaine opposes the bill, voting no on final passage on Nov. 19. Earlier, he said he would \"seek to amend the bill to address my concerns,\" citing its historic-preservation changes, and that he \"could support it with appropriate changes.\""
+  },
+  "K000385": {
+   "slug": "robin-l-kelly",
+   "name": "Robin L. Kelly",
+   "chamber": "house",
+   "state": "IL",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "K000388": {
+   "slug": "trent-kelly",
+   "name": "Trent Kelly",
+   "chamber": "house",
+   "state": "MS",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "K000389": {
+   "slug": "ro-khanna",
+   "name": "Ro Khanna",
+   "chamber": "house",
+   "state": "CA",
+   "district": 17,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Khanna opposes S. 5653 as written. He said Congress would be \"tone deaf\" to make data centers easier to build right after an election marked by bipartisan anger over putting them in local communities, and he backs Jared Huffman's push for \"high environmental and climate standards.\""
+  },
+  "K000391": {
+   "slug": "raja-krishnamoorthi",
+   "name": "Raja Krishnamoorthi",
+   "chamber": "house",
+   "state": "IL",
+   "district": 8,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "K000392": {
+   "slug": "david-kustoff",
+   "name": "David Kustoff",
+   "chamber": "house",
+   "state": "TN",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "K000393": {
+   "slug": "john-kennedy",
+   "name": "John Kennedy",
+   "chamber": "senate",
+   "state": "LA",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Kennedy supports the Bipartisan American Affordability and Jobs Act of 2026, having voted yes on final passage on November 19. He also voted yes on the earlier procedural votes, including the motion to proceed and cloture."
+  },
+  "K000394": {
+   "slug": "andy-kim",
+   "name": "Andy Kim",
+   "chamber": "senate",
+   "state": "NJ",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Kim opposes the bill, saying he voted no on final passage because the improvements he sought weren't made and \"the potential consequences for New Jersey are unacceptable.\" He had earlier voted to take the bill up."
+  },
+  "K000397": {
+   "slug": "young-kim",
+   "name": "Young Kim",
+   "chamber": "house",
+   "state": "CA",
+   "district": 40,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "K000398": {
+   "slug": "thomas-h-kean-jr",
+   "name": "Thomas H. Kean, Jr.",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "K000399": {
+   "slug": "jennifer-a-kiggans",
+   "name": "Jennifer A. Kiggans",
+   "chamber": "house",
+   "state": "VA",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "K000400": {
+   "slug": "sydney-kamlager-dove",
+   "name": "Sydney Kamlager-Dove",
+   "chamber": "house",
+   "state": "CA",
+   "district": 37,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "K000401": {
+   "slug": "kevin-kiley",
+   "name": "Kevin Kiley",
+   "chamber": "house",
+   "state": "CA",
+   "district": 3,
+   "party": "Independent",
+   "position": "none",
+   "summary": ""
+  },
+  "K000402": {
+   "slug": "timothy-m-kennedy",
+   "name": "Timothy M. Kennedy",
+   "chamber": "house",
+   "state": "NY",
+   "district": 26,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "K000403": {
+   "slug": "mike-kennedy",
+   "name": "Mike Kennedy",
+   "chamber": "house",
+   "state": "UT",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "K000404": {
+   "slug": "kimberlyn-king-hinds",
+   "name": "Kimberlyn King-Hinds",
+   "chamber": "house",
+   "state": "MP",
+   "district": 0,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "K000405": {
+   "slug": "brad-knott",
+   "name": "Brad Knott",
+   "chamber": "house",
+   "state": "NC",
+   "district": 13,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000273": {
+   "slug": "teresa-leger-fernandez",
+   "name": "Teresa Leger Fernandez",
+   "chamber": "house",
+   "state": "NM",
+   "district": 3,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Leger Fernandez opposes BAAJA, saying she is \"against this bill\" because it would sell out Section 106 tribal consultation and environmental protections. She also signed a letter urging House colleagues to vote no on the bill as drafted."
+  },
+  "L000397": {
+   "slug": "zoe-lofgren",
+   "name": "Zoe Lofgren",
+   "chamber": "house",
+   "state": "CA",
+   "district": 18,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "L000491": {
+   "slug": "frank-d-lucas",
+   "name": "Frank D. Lucas",
+   "chamber": "house",
+   "state": "OK",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000557": {
+   "slug": "john-b-larson",
+   "name": "John B. Larson",
+   "chamber": "house",
+   "state": "CT",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "L000560": {
+   "slug": "rick-larsen",
+   "name": "Rick Larsen",
+   "chamber": "house",
+   "state": "WA",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "L000562": {
+   "slug": "stephen-f-lynch",
+   "name": "Stephen F. Lynch",
+   "chamber": "house",
+   "state": "MA",
+   "district": 8,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "L000566": {
+   "slug": "robert-e-latta",
+   "name": "Robert E. Latta",
+   "chamber": "house",
+   "state": "OH",
+   "district": 5,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Latta has not committed on BAAJA. He met with a delegation from SAFE's Energy Security Leadership Council that urged passage of the bill, but he has not said whether he supports or opposes it."
+  },
+  "L000570": {
+   "slug": "ben-ray-lujan",
+   "name": "Ben Ray LujÃ¡n",
+   "chamber": "senate",
+   "state": "NM",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator LujÃ¡n opposes the bill and voted no on final passage on November 19. He said he \"could not support legislation that fails to address the concerns of our Pueblo and environmental leaders,\" while remaining committed to responsible permitting reform."
+  },
+  "L000571": {
+   "slug": "cynthia-m-lummis",
+   "name": "Cynthia M. Lummis",
+   "chamber": "senate",
+   "state": "WY",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Lummis supports the bill, saying \"Wyoming is ready to power America-- this bill gets Washington out of the way\" and urging colleagues, \"Let's get this done!\" She also voted yes on final passage on November 19."
+  },
+  "L000575": {
+   "slug": "james-lankford",
+   "name": "James Lankford",
+   "chamber": "senate",
+   "state": "OK",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Lankford supports the bill and voted yes on its passage. He said it lets \"government get out of the way and let Americans build again at a lower cost,\" noting nearly $30 billion in Oklahoma projects are stuck waiting on federal permits."
+  },
+  "L000577": {
+   "slug": "mike-lee",
+   "name": "Mike Lee",
+   "chamber": "senate",
+   "state": "UT",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Lee supports BAAJA: he is an original cosponsor of S. 5653, one of its four Senate negotiators, and voted yes on passage. He calls it \"the most significant permitting-reform bill in U.S. history\" and urges the House to pass it immediately."
+  },
+  "L000582": {
+   "slug": "ted-lieu",
+   "name": "Ted Lieu",
+   "chamber": "house",
+   "state": "CA",
+   "district": 36,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "L000583": {
+   "slug": "barry-loudermilk",
+   "name": "Barry Loudermilk",
+   "chamber": "house",
+   "state": "GA",
+   "district": 11,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000585": {
+   "slug": "darin-lahood",
+   "name": "Darin LaHood",
+   "chamber": "house",
+   "state": "IL",
+   "district": 16,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000590": {
+   "slug": "susie-lee",
+   "name": "Susie Lee",
+   "chamber": "house",
+   "state": "NV",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "L000593": {
+   "slug": "mike-levin",
+   "name": "Mike Levin",
+   "chamber": "house",
+   "state": "CA",
+   "district": 49,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Levin opposes the bill as written, saying \"I can't support the energy permitting bill the Senate just sent to the House, at least not as it's written.\" He would vote yes if leaders negotiate sufficient changes, warning the current deal gives up protections \"we may never win back.\""
+  },
+  "L000595": {
+   "slug": "julia-letlow",
+   "name": "Julia Letlow",
+   "chamber": "house",
+   "state": "LA",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000596": {
+   "slug": "anna-paulina-luna",
+   "name": "Anna Paulina Luna",
+   "chamber": "house",
+   "state": "FL",
+   "district": 13,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000597": {
+   "slug": "laurel-m-lee",
+   "name": "Laurel M. Lee",
+   "chamber": "house",
+   "state": "FL",
+   "district": 15,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000598": {
+   "slug": "nick-lalota",
+   "name": "Nick LaLota",
+   "chamber": "house",
+   "state": "NY",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000599": {
+   "slug": "michael-lawler",
+   "name": "Michael Lawler",
+   "chamber": "house",
+   "state": "NY",
+   "district": 17,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000600": {
+   "slug": "nicholas-a-langworthy",
+   "name": "Nicholas A. Langworthy",
+   "chamber": "house",
+   "state": "NY",
+   "district": 23,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000601": {
+   "slug": "greg-landsman",
+   "name": "Greg Landsman",
+   "chamber": "house",
+   "state": "OH",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "L000602": {
+   "slug": "summer-l-lee",
+   "name": "Summer L. Lee",
+   "chamber": "house",
+   "state": "PA",
+   "district": 12,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Lee opposes the bill and says, \"When it comes to the House floor, I will be voting no.\" She argues it \"would line corporate pockets while weakening environmental protections,\" and the caucus she co-founded called it \"a gift to Big Oil and Big Tech.\""
+  },
+  "L000603": {
+   "slug": "morgan-luttrell",
+   "name": "Morgan Luttrell",
+   "chamber": "house",
+   "state": "TX",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "L000606": {
+   "slug": "george-latimer",
+   "name": "George Latimer",
+   "chamber": "house",
+   "state": "NY",
+   "district": 16,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "L000607": {
+   "slug": "sam-t-liccardo",
+   "name": "Sam T. Liccardo",
+   "chamber": "house",
+   "state": "CA",
+   "district": 16,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M000133": {
+   "slug": "edward-j-markey",
+   "name": "Edward J. Markey",
+   "chamber": "senate",
+   "state": "MA",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Markey opposes the bill. He voted no on passage, saying \"Americans deserve a better deal,\" and urged the House to block it so Congress can restart next year with a Democratic majority."
+  },
+  "M000194": {
+   "slug": "nancy-mace",
+   "name": "Nancy Mace",
+   "chamber": "house",
+   "state": "SC",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M000312": {
+   "slug": "james-p-mcgovern",
+   "name": "James P. McGovern",
+   "chamber": "house",
+   "state": "MA",
+   "district": 2,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative McGovern opposes the Bipartisan American Affordability and Jobs Act of 2026. He said, \"I'm a no. I'm urging others to vote no,\" and argued that \"a lot of good, important environmental protection laws are being undone.\""
+  },
+  "M000317": {
+   "slug": "nicole-malliotakis",
+   "name": "Nicole Malliotakis",
+   "chamber": "house",
+   "state": "NY",
+   "district": 11,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Malliotakis supports the Bipartisan American Affordability and Jobs Act. She welcomed the Senate's passage of the bipartisan permitting reform and said, \"I look forward to voting for this legislation in the House ASAP!\""
+  },
+  "M000355": {
+   "slug": "mitch-mcconnell",
+   "name": "Mitch McConnell",
+   "chamber": "senate",
+   "state": "KY",
+   "district": null,
+   "party": "Republican",
+   "position": "none",
+   "summary": "Senator McConnell has not stated a position on BAAJA. On November 19, 2026, McConnell did not vote on passage of BAAJA."
+  },
+  "M000687": {
+   "slug": "kweisi-mfume",
+   "name": "Kweisi Mfume",
+   "chamber": "house",
+   "state": "MD",
+   "district": 7,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M000871": {
+   "slug": "tracey-mann",
+   "name": "Tracey Mann",
+   "chamber": "house",
+   "state": "KS",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M000934": {
+   "slug": "jerry-moran",
+   "name": "Jerry Moran",
+   "chamber": "senate",
+   "state": "KS",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Moran supports BAAJA and voted yes on final passage on November 19. He said the bill \"remains focused on delivering affordable, reliable energy while protecting the interests of Kansans,\" though his landowner-protection amendment was not included."
+  },
+  "M001111": {
+   "slug": "patty-murray",
+   "name": "Patty Murray",
+   "chamber": "senate",
+   "state": "WA",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Murray opposes the bill. She voted no on final passage, and earlier said \"I take Tribal sovereignty very seriously and share many of their concerns about this legislation,\" asking for a chance to amend it first. She also voted no on earlier procedural votes."
+  },
+  "M001136": {
+   "slug": "lisa-c-mcclain",
+   "name": "Lisa C. McClain",
+   "chamber": "house",
+   "state": "MI",
+   "district": 9,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001137": {
+   "slug": "gregory-w-meeks",
+   "name": "Gregory W. Meeks",
+   "chamber": "house",
+   "state": "NY",
+   "district": 5,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001143": {
+   "slug": "betty-mccollum",
+   "name": "Betty McCollum",
+   "chamber": "house",
+   "state": "MN",
+   "district": 4,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative McCollum opposes the bill, saying \"I strongly oppose the Senate permitting bill in its current form\" because it would undercut Tribal sovereignty and land and water protections. She also vowed to fight to remove \"harmful provisions\" in the House."
+  },
+  "M001153": {
+   "slug": "lisa-murkowski",
+   "name": "Lisa Murkowski",
+   "chamber": "senate",
+   "state": "AK",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Murkowski supports BAAJA and voted yes on final passage, calling the Senate-passed package \"objectively good for our country.\" She also says it is \"not perfect\" and that she will keep pursuing negotiated changes on Tribal concerns."
+  },
+  "M001157": {
+   "slug": "michael-t-mccaul",
+   "name": "Michael T. McCaul",
+   "chamber": "house",
+   "state": "TX",
+   "district": 10,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001160": {
+   "slug": "gwen-moore",
+   "name": "Gwen Moore",
+   "chamber": "house",
+   "state": "WI",
+   "district": 4,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001163": {
+   "slug": "doris-o-matsui",
+   "name": "Doris O. Matsui",
+   "chamber": "house",
+   "state": "CA",
+   "district": 7,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Matsui has not committed on the bill. As a co-chair of the SEEC, she called its transmission policies important but said its \"environmental rollbacks are concerning,\" and urged the Senate to fix the remaining issues as it debates amendments."
+  },
+  "M001169": {
+   "slug": "christopher-murphy",
+   "name": "Christopher Murphy",
+   "chamber": "senate",
+   "state": "CT",
+   "district": null,
+   "party": "Democrat",
+   "position": "none",
+   "summary": "Senator Murphy has not stated a position on BAAJA. On November 19, 2026, Murphy did not vote on passage of BAAJA."
+  },
+  "M001176": {
+   "slug": "jeff-merkley",
+   "name": "Jeff Merkley",
+   "chamber": "senate",
+   "state": "OR",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Merkley opposes the bill, voting no on passage and calling it \"a bad deal.\" He backs its transmission-line reforms, but says \"Permitting reform is needed, but not at great cost to our environment.\""
+  },
+  "M001177": {
+   "slug": "tom-mcclintock",
+   "name": "Tom McClintock",
+   "chamber": "house",
+   "state": "CA",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001184": {
+   "slug": "thomas-massie",
+   "name": "Thomas Massie",
+   "chamber": "house",
+   "state": "KY",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001188": {
+   "slug": "grace-meng",
+   "name": "Grace Meng",
+   "chamber": "house",
+   "state": "NY",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001194": {
+   "slug": "john-r-moolenaar",
+   "name": "John R. Moolenaar",
+   "chamber": "house",
+   "state": "MI",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001196": {
+   "slug": "seth-moulton",
+   "name": "Seth Moulton",
+   "chamber": "house",
+   "state": "MA",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001198": {
+   "slug": "roger-marshall",
+   "name": "Roger Marshall",
+   "chamber": "senate",
+   "state": "KS",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Marshall supports the Bipartisan American Affordability and Jobs Act, having voted yes on final passage on November 19, 2026. He also voted yes on the earlier procedural steps: the motion to proceed and cloture."
+  },
+  "M001199": {
+   "slug": "brian-j-mast",
+   "name": "Brian J. Mast",
+   "chamber": "house",
+   "state": "FL",
+   "district": 21,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001204": {
+   "slug": "daniel-meuser",
+   "name": "Daniel Meuser",
+   "chamber": "house",
+   "state": "PA",
+   "district": 9,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Meuser supports the bill, writing that he \"look[s] forward to supporting this legislation in the House\" and working to get it signed into law. He says it would restructure NEPA reviews, speed energy projects, and especially benefit Pennsylvania."
+  },
+  "M001205": {
+   "slug": "carol-d-miller",
+   "name": "Carol D. Miller",
+   "chamber": "house",
+   "state": "WV",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001206": {
+   "slug": "joseph-d-morelle",
+   "name": "Joseph D. Morelle",
+   "chamber": "house",
+   "state": "NY",
+   "district": 25,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001208": {
+   "slug": "lucy-mcbath",
+   "name": "Lucy McBath",
+   "chamber": "house",
+   "state": "GA",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001210": {
+   "slug": "gregory-f-murphy",
+   "name": "Gregory F. Murphy",
+   "chamber": "house",
+   "state": "NC",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001211": {
+   "slug": "mary-e-miller",
+   "name": "Mary E. Miller",
+   "chamber": "house",
+   "state": "IL",
+   "district": 15,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001212": {
+   "slug": "barry-moore",
+   "name": "Barry Moore",
+   "chamber": "house",
+   "state": "AL",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001213": {
+   "slug": "blake-d-moore",
+   "name": "Blake D. Moore",
+   "chamber": "house",
+   "state": "UT",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001214": {
+   "slug": "frank-j-mrvan",
+   "name": "Frank J. Mrvan",
+   "chamber": "house",
+   "state": "IN",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001215": {
+   "slug": "mariannette-miller-meeks",
+   "name": "Mariannette Miller-Meeks",
+   "chamber": "house",
+   "state": "IA",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001216": {
+   "slug": "cory-mills",
+   "name": "Cory Mills",
+   "chamber": "house",
+   "state": "FL",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001217": {
+   "slug": "jared-moskowitz",
+   "name": "Jared Moskowitz",
+   "chamber": "house",
+   "state": "FL",
+   "district": 23,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001218": {
+   "slug": "richard-mccormick",
+   "name": "Richard McCormick",
+   "chamber": "house",
+   "state": "GA",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001219": {
+   "slug": "james-c-moylan",
+   "name": "James C. Moylan",
+   "chamber": "house",
+   "state": "GU",
+   "district": 0,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001220": {
+   "slug": "morgan-mcgarvey",
+   "name": "Morgan McGarvey",
+   "chamber": "house",
+   "state": "KY",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001222": {
+   "slug": "max-l-miller",
+   "name": "Max L. Miller",
+   "chamber": "house",
+   "state": "OH",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001223": {
+   "slug": "seth-magaziner",
+   "name": "Seth Magaziner",
+   "chamber": "house",
+   "state": "RI",
+   "district": 2,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Magaziner supports the bill. He called it something he \"strongly support[s],\" pointing to its requirement that data centers pay for their own energy, and said he hopes it gets a vote when Congress reconvenes in November."
+  },
+  "M001224": {
+   "slug": "nathaniel-moran",
+   "name": "Nathaniel Moran",
+   "chamber": "house",
+   "state": "TX",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001225": {
+   "slug": "kevin-mullin",
+   "name": "Kevin Mullin",
+   "chamber": "house",
+   "state": "CA",
+   "district": 15,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001226": {
+   "slug": "robert-menendez",
+   "name": "Robert Menendez",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 8,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001227": {
+   "slug": "jennifer-l-mcclellan",
+   "name": "Jennifer L. McClellan",
+   "chamber": "house",
+   "state": "VA",
+   "district": 4,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative McClellan has not committed on the bill, saying she is \"on the fence right now.\" She is \"not happy with those pieces of it\" tied to public input for tribal and environmental-justice communities, but sees \"a great opportunity to get more clean energy on the grid.\""
+  },
+  "M001228": {
+   "slug": "celeste-maloy",
+   "name": "Celeste Maloy",
+   "chamber": "house",
+   "state": "UT",
+   "district": 2,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Maloy supports the bill, calling it a \"bipartisan bill\" that \"cuts delays, gets transmission built.\" As Build America Caucus co-chair, she has urged Congress to make passage \"priority number one in November.\""
+  },
+  "M001229": {
+   "slug": "lamonica-mciver",
+   "name": "LaMonica McIver",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 10,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001230": {
+   "slug": "ryan-mackenzie",
+   "name": "Ryan Mackenzie",
+   "chamber": "house",
+   "state": "PA",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001231": {
+   "slug": "john-w-mannion",
+   "name": "John W. Mannion",
+   "chamber": "house",
+   "state": "NY",
+   "district": 22,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001232": {
+   "slug": "april-mcclain-delaney",
+   "name": "April McClain Delaney",
+   "chamber": "house",
+   "state": "MD",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001233": {
+   "slug": "mark-b-messmer",
+   "name": "Mark B. Messmer",
+   "chamber": "house",
+   "state": "IN",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001234": {
+   "slug": "kelly-morrison",
+   "name": "Kelly Morrison",
+   "chamber": "house",
+   "state": "MN",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001235": {
+   "slug": "riley-m-moore",
+   "name": "Riley M. Moore",
+   "chamber": "house",
+   "state": "WV",
+   "district": 2,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Moore supports the bill, saying it \"will allow us to truly unleash American energy and critical minerals dominance\" and calling it \"a huge win for West Virginia and for the nation.\" He has urged that it pass the House and reach the President's desk."
+  },
+  "M001236": {
+   "slug": "tim-moore",
+   "name": "Tim Moore",
+   "chamber": "house",
+   "state": "NC",
+   "district": 14,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001237": {
+   "slug": "kristen-mcdonald-rivet",
+   "name": "Kristen McDonald Rivet",
+   "chamber": "house",
+   "state": "MI",
+   "district": 8,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001238": {
+   "slug": "sarah-mcbride",
+   "name": "Sarah McBride",
+   "chamber": "house",
+   "state": "DE",
+   "district": 0,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001239": {
+   "slug": "john-j-mcguire-iii",
+   "name": "John J. McGuire III",
+   "chamber": "house",
+   "state": "VA",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001240": {
+   "slug": "addison-p-mcdowell",
+   "name": "Addison P. McDowell",
+   "chamber": "house",
+   "state": "NC",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "M001241": {
+   "slug": "dave-min",
+   "name": "Dave Min",
+   "chamber": "house",
+   "state": "CA",
+   "district": 47,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001242": {
+   "slug": "bernie-moreno",
+   "name": "Bernie Moreno",
+   "chamber": "senate",
+   "state": "OH",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Moreno supports the bill, having voted yes on final passage on November 19. He backed its data-center provision, posting that \"Big Tech's data centers should pay for their own power, not your family.\""
+  },
+  "M001243": {
+   "slug": "david-mccormick",
+   "name": "David McCormick",
+   "chamber": "senate",
+   "state": "PA",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator McCormick supports the bill and voted yes on its Senate passage. He calls it \"a major step toward fulfilling that promise and unleashing American energy dominance\" and is urging the House to act: \"Now we need the House to act so we can get this bill to the President's desk.\""
+  },
+  "M001244": {
+   "slug": "ashley-moody",
+   "name": "Ashley Moody",
+   "chamber": "senate",
+   "state": "FL",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Moody supports the bill. She voted yes on final passage and said, \"I helped pass the Bipartisan American Affordability and Jobs Act,\" adding that it will \"slash bureaucratic red tape to cut costs and lower energy bills for Americans.\""
+  },
+  "M001245": {
+   "slug": "christian-d-menefee",
+   "name": "Christian D. Menefee",
+   "chamber": "house",
+   "state": "TX",
+   "district": 18,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "M001246": {
+   "slug": "analilia-mejia",
+   "name": "Analilia Mejia",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 11,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "N000002": {
+   "slug": "jerrold-nadler",
+   "name": "Jerrold Nadler",
+   "chamber": "house",
+   "state": "NY",
+   "district": 12,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "N000015": {
+   "slug": "richard-e-neal",
+   "name": "Richard E. Neal",
+   "chamber": "house",
+   "state": "MA",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "N000026": {
+   "slug": "troy-e-nehls",
+   "name": "Troy E. Nehls",
+   "chamber": "house",
+   "state": "TX",
+   "district": 22,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "N000147": {
+   "slug": "eleanor-holmes-norton",
+   "name": "Eleanor Holmes Norton",
+   "chamber": "house",
+   "state": "DC",
+   "district": 0,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "N000188": {
+   "slug": "donald-norcross",
+   "name": "Donald Norcross",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "N000189": {
+   "slug": "dan-newhouse",
+   "name": "Dan Newhouse",
+   "chamber": "house",
+   "state": "WA",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "N000190": {
+   "slug": "ralph-norman",
+   "name": "Ralph Norman",
+   "chamber": "house",
+   "state": "SC",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "N000191": {
+   "slug": "joe-neguse",
+   "name": "Joe Neguse",
+   "chamber": "house",
+   "state": "CO",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "N000193": {
+   "slug": "zachary-nunn",
+   "name": "Zachary Nunn",
+   "chamber": "house",
+   "state": "IA",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "O000019": {
+   "slug": "jay-obernolte",
+   "name": "Jay Obernolte",
+   "chamber": "house",
+   "state": "CA",
+   "district": 23,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "O000086": {
+   "slug": "burgess-owens",
+   "name": "Burgess Owens",
+   "chamber": "house",
+   "state": "UT",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "O000172": {
+   "slug": "alexandria-ocasio-cortez",
+   "name": "Alexandria Ocasio-Cortez",
+   "chamber": "house",
+   "state": "NY",
+   "district": 14,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Ocasio-Cortez opposes the bill, saying \"a bill that is negotiated under a Republican trifecta is inferior.\" She argues Democrats could negotiate more favorable terms with both chambers under their control, and she rejects the claim that this is the only chance for a deal."
+  },
+  "O000173": {
+   "slug": "ilhan-omar",
+   "name": "Ilhan Omar",
+   "chamber": "house",
+   "state": "MN",
+   "district": 5,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "O000174": {
+   "slug": "jon-ossoff",
+   "name": "Jon Ossoff",
+   "chamber": "senate",
+   "state": "GA",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Ossoff opposes the bill: he voted no on passage on November 19, and Politico reported he is a No. Earlier he said it \"merits Senate debate\" but reserved judgment on passage, and he voted yes to take the bill up."
+  },
+  "O000175": {
+   "slug": "andrew-ogles",
+   "name": "Andrew Ogles",
+   "chamber": "house",
+   "state": "TN",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "O000176": {
+   "slug": "johnny-olszewski-jr",
+   "name": "Johnny Olszewski, Jr.",
+   "chamber": "house",
+   "state": "MD",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "O000177": {
+   "slug": "robert-f-onder-jr",
+   "name": "Robert F. Onder, Jr.",
+   "chamber": "house",
+   "state": "MO",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "P000034": {
+   "slug": "frank-pallone-jr",
+   "name": "Frank Pallone, Jr.",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 6,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Pallone has not committed to a position on the bill. His spokesperson said he is reviewing the latest changes to it and meeting with members to hear their feedback."
+  },
+  "P000048": {
+   "slug": "august-pfluger",
+   "name": "August Pfluger",
+   "chamber": "house",
+   "state": "TX",
+   "district": 11,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "P000145": {
+   "slug": "alex-padilla",
+   "name": "Alex Padilla",
+   "chamber": "senate",
+   "state": "CA",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Padilla opposes BAAJA, voting no on passage on Nov. 19. He said \"I must oppose this bill in its current form,\" citing tribal sovereignty and California's environment, while backing some provisions he helped write, including on transmission."
+  },
+  "P000197": {
+   "slug": "nancy-pelosi",
+   "name": "Nancy Pelosi",
+   "chamber": "house",
+   "state": "CA",
+   "district": 11,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "P000595": {
+   "slug": "gary-c-peters",
+   "name": "Gary C. Peters",
+   "chamber": "senate",
+   "state": "MI",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Peters supports the bill, voting yes on final passage on November 19. His earlier procedural votes were split: he voted yes on cloture on the motion to proceed and no on cloture on the bill itself."
+  },
+  "P000597": {
+   "slug": "chellie-pingree",
+   "name": "Chellie Pingree",
+   "chamber": "house",
+   "state": "ME",
+   "district": 1,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Pingree opposes the bill, having joined a letter from House Democratic ranking members urging a no vote on what they called the \"fatally flawed\" BAAJA. She has also said the Senate deal lacked sufficient House consultation and that \"a lot of problems\" could be repaired."
+  },
+  "P000603": {
+   "slug": "rand-paul",
+   "name": "Rand Paul",
+   "chamber": "senate",
+   "state": "KY",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Paul supports the Bipartisan American Affordability and Jobs Act of 2026, having voted yes on final passage on November 19. He also voted yes on the earlier procedural steps: the motion to proceed and cloture."
+  },
+  "P000605": {
+   "slug": "scott-perry",
+   "name": "Scott Perry",
+   "chamber": "house",
+   "state": "PA",
+   "district": 10,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "P000607": {
+   "slug": "mark-pocan",
+   "name": "Mark Pocan",
+   "chamber": "house",
+   "state": "WI",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "P000608": {
+   "slug": "scott-h-peters",
+   "name": "Scott H. Peters",
+   "chamber": "house",
+   "state": "CA",
+   "district": 50,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Peters supports BAAJA and has urged passage before the year ends. He says \"BAAJA lowers costs and lowers emissions\" and that the Senate bill is \"a really good bill,\" while seeking adjustments on Tribal consultation."
+  },
+  "P000609": {
+   "slug": "gary-j-palmer",
+   "name": "Gary J. Palmer",
+   "chamber": "house",
+   "state": "AL",
+   "district": 6,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Palmer supports the Bipartisan American Affordability and Jobs Act of 2026. He told Punchbowl News, \"We've got a very narrow window to act in a bipartisan fashion,\" urging lawmakers to move the bill together across party lines."
+  },
+  "P000610": {
+   "slug": "stacey-e-plaskett",
+   "name": "Stacey E. Plaskett",
+   "chamber": "house",
+   "state": "VI",
+   "district": 0,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "P000613": {
+   "slug": "jimmy-panetta",
+   "name": "Jimmy Panetta",
+   "chamber": "house",
+   "state": "CA",
+   "district": 19,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "P000614": {
+   "slug": "chris-pappas",
+   "name": "Chris Pappas",
+   "chamber": "house",
+   "state": "NH",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "P000617": {
+   "slug": "ayanna-pressley",
+   "name": "Ayanna Pressley",
+   "chamber": "house",
+   "state": "MA",
+   "district": 7,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "P000620": {
+   "slug": "brittany-pettersen",
+   "name": "Brittany Pettersen",
+   "chamber": "house",
+   "state": "CO",
+   "district": 7,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "P000621": {
+   "slug": "nellie-pou",
+   "name": "Nellie Pou",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 9,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "P000622": {
+   "slug": "jimmy-patronis",
+   "name": "Jimmy Patronis",
+   "chamber": "house",
+   "state": "FL",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "Q000023": {
+   "slug": "mike-quigley",
+   "name": "Mike Quigley",
+   "chamber": "house",
+   "state": "IL",
+   "district": 5,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Quigley has not committed on the bill. Along with other SEEC leaders, he praised \"important policies to reform our transmission system\" but cited \"environmental rollbacks that are concerning to us\" and said \"there are still areas of the bill that need improvement.\""
+  },
+  "R000122": {
+   "slug": "jack-reed",
+   "name": "Jack Reed",
+   "chamber": "senate",
+   "state": "RI",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Reed supports the Bipartisan American Affordability and Jobs Act, having voted yes on final passage on November 19. He also voted yes on the earlier procedural steps: the motion to proceed and cloture."
+  },
+  "R000305": {
+   "slug": "deborah-k-ross",
+   "name": "Deborah K. Ross",
+   "chamber": "house",
+   "state": "NC",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "R000395": {
+   "slug": "harold-rogers",
+   "name": "Harold Rogers",
+   "chamber": "house",
+   "state": "KY",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "R000575": {
+   "slug": "mike-rogers",
+   "name": "Mike Rogers",
+   "chamber": "house",
+   "state": "AL",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "R000579": {
+   "slug": "patrick-ryan",
+   "name": "Patrick Ryan",
+   "chamber": "house",
+   "state": "NY",
+   "district": 18,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "R000584": {
+   "slug": "james-e-risch",
+   "name": "James E. Risch",
+   "chamber": "senate",
+   "state": "ID",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Risch supports the bill and voted yes on its passage on November 19. He said he was \"proud to vote for\" it and that it \"will lower costs for hardworking Idahoans\" through permitting reform that protects Idaho's lands and resources."
+  },
+  "R000599": {
+   "slug": "raul-ruiz",
+   "name": "Raul Ruiz",
+   "chamber": "house",
+   "state": "CA",
+   "district": 25,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "R000600": {
+   "slug": "aumua-amata-coleman-radewagen",
+   "name": "Aumua Amata Coleman Radewagen",
+   "chamber": "house",
+   "state": "AS",
+   "district": 0,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "R000603": {
+   "slug": "david-rouzer",
+   "name": "David Rouzer",
+   "chamber": "house",
+   "state": "NC",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "R000605": {
+   "slug": "mike-rounds",
+   "name": "Mike Rounds",
+   "chamber": "senate",
+   "state": "SD",
+   "district": null,
+   "party": "Republican",
+   "position": "opposes",
+   "summary": "Senator Rounds opposes the bill, objecting that it \"would transfer contested cases to the Federal Energy Regulatory Commission if not resolved within 12 months, giving a weighted advantage to the developer.\" He wants South Dakota landowners to negotiate at the state and local level, and he voted no on passage."
+  },
+  "R000606": {
+   "slug": "jamie-raskin",
+   "name": "Jamie Raskin",
+   "chamber": "house",
+   "state": "MD",
+   "district": 8,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "R000608": {
+   "slug": "jacky-rosen",
+   "name": "Jacky Rosen",
+   "chamber": "senate",
+   "state": "NV",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Rosen supports the Bipartisan American Affordability and Jobs Act, voting yes on passage. She said she \"believed we couldn't squander this opportunity to lower energy costs for hardworking Nevada families,\" though Republicans had refused her changes."
+  },
+  "R000609": {
+   "slug": "john-h-rutherford",
+   "name": "John H. Rutherford",
+   "chamber": "house",
+   "state": "FL",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "R000610": {
+   "slug": "guy-reschenthaler",
+   "name": "Guy Reschenthaler",
+   "chamber": "house",
+   "state": "PA",
+   "district": 14,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "R000612": {
+   "slug": "john-w-rose",
+   "name": "John W. Rose",
+   "chamber": "house",
+   "state": "TN",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "R000614": {
+   "slug": "chip-roy",
+   "name": "Chip Roy",
+   "chamber": "house",
+   "state": "TX",
+   "district": 21,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Roy supports the Bipartisan American Affordability and Jobs Act, calling it a \"no-brainer for energy freedom,\" according to a Tilt report. He has urged its passage during the lame-duck session."
+  },
+  "R000617": {
+   "slug": "delia-c-ramirez",
+   "name": "Delia C. Ramirez",
+   "chamber": "house",
+   "state": "IL",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "R000618": {
+   "slug": "pete-ricketts",
+   "name": "Pete Ricketts",
+   "chamber": "senate",
+   "state": "NE",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Ricketts supports the bill, voting yes on Senate passage and urging the House to \"pass this bill as soon as possible.\" He says it \"cuts through the red tape\" and called Senate passage \"a win for Nebraskans and their pocketbooks.\""
+  },
+  "R000619": {
+   "slug": "michael-a-rulli",
+   "name": "Michael A. Rulli",
+   "chamber": "house",
+   "state": "OH",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "R000620": {
+   "slug": "luz-m-rivas",
+   "name": "Luz M. Rivas",
+   "chamber": "house",
+   "state": "CA",
+   "district": 29,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "R000621": {
+   "slug": "emily-randall",
+   "name": "Emily Randall",
+   "chamber": "house",
+   "state": "WA",
+   "district": 6,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Randall opposes the bill, saying \"I don't support BAAJA as currently written.\" She argues it \"abandons our obligation to Tribal nations\" and violates Tribal sovereignty, and she wants it strengthened through \"meaningful Tribal consultation.\""
+  },
+  "R000622": {
+   "slug": "josh-riley",
+   "name": "Josh Riley",
+   "chamber": "house",
+   "state": "NY",
+   "district": 19,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S000033": {
+   "slug": "bernard-sanders",
+   "name": "Bernard Sanders",
+   "chamber": "senate",
+   "state": "VT",
+   "district": null,
+   "party": "Independent",
+   "position": "opposes",
+   "summary": "Senator Sanders opposes the bill, calling it \"a bill that fast tracks data center construction and gives more handouts to the fossil fuel industry\" and saying \"NO to their permitting bill.\" He also voted no on final passage on November 19."
+  },
+  "S000148": {
+   "slug": "charles-e-schumer",
+   "name": "Charles E. Schumer",
+   "chamber": "senate",
+   "state": "NY",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Schumer supports the bill: he voted yes on final passage on Nov. 19. Earlier, he voted to advance it while saying he had \"outstanding concerns\" he would try to address through amendments."
+  },
+  "S000168": {
+   "slug": "maria-elvira-salazar",
+   "name": "Maria Elvira Salazar",
+   "chamber": "house",
+   "state": "FL",
+   "district": 27,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S000185": {
+   "slug": "robert-c-bobby-scott",
+   "name": "Robert C. \"Bobby\" Scott",
+   "chamber": "house",
+   "state": "VA",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S000250": {
+   "slug": "pete-sessions",
+   "name": "Pete Sessions",
+   "chamber": "house",
+   "state": "TX",
+   "district": 17,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S000344": {
+   "slug": "brad-sherman",
+   "name": "Brad Sherman",
+   "chamber": "house",
+   "state": "CA",
+   "district": 32,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S000510": {
+   "slug": "adam-smith",
+   "name": "Adam Smith",
+   "chamber": "house",
+   "state": "WA",
+   "district": 9,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S000522": {
+   "slug": "christopher-h-smith",
+   "name": "Christopher H. Smith",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 4,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S000929": {
+   "slug": "victoria-spartz",
+   "name": "Victoria Spartz",
+   "chamber": "house",
+   "state": "IN",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001145": {
+   "slug": "janice-d-schakowsky",
+   "name": "Janice D. Schakowsky",
+   "chamber": "house",
+   "state": "IL",
+   "district": 9,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001148": {
+   "slug": "michael-k-simpson",
+   "name": "Michael K. Simpson",
+   "chamber": "house",
+   "state": "ID",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001150": {
+   "slug": "adam-b-schiff",
+   "name": "Adam B. Schiff",
+   "chamber": "senate",
+   "state": "CA",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Schiff opposes the bill; he voted no on passage on November 19. He said it \"falls short\" on priorities such as tribal sovereignty and protecting clean water and wildlife, and he hopes a Democratic majority can pass \"a more balanced work product\" in the new Congress."
+  },
+  "S001156": {
+   "slug": "linda-t-sanchez",
+   "name": "Linda T. SÃ¡nchez",
+   "chamber": "house",
+   "state": "CA",
+   "district": 38,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001159": {
+   "slug": "marilyn-strickland",
+   "name": "Marilyn Strickland",
+   "chamber": "house",
+   "state": "WA",
+   "district": 10,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001172": {
+   "slug": "adrian-smith",
+   "name": "Adrian Smith",
+   "chamber": "house",
+   "state": "NE",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001176": {
+   "slug": "steve-scalise",
+   "name": "Steve Scalise",
+   "chamber": "house",
+   "state": "LA",
+   "district": 1,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Scalise supports the bill, saying the Senate's passage of permitting reform \"will cut red tape, create jobs, and lower costs for families.\" He urged the House to \"finish the job\" by sending it to the President."
+  },
+  "S001181": {
+   "slug": "jeanne-shaheen",
+   "name": "Jeanne Shaheen",
+   "chamber": "senate",
+   "state": "NH",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Shaheen opposes the bill. She voted no on passage and said, \"Absent changes to ensure that states and tribes will be able to maintain their authority, I am unable to support this legislation,\" citing concern that it would weaken New Hampshire's role in protecting its waterways."
+  },
+  "S001183": {
+   "slug": "david-schweikert",
+   "name": "David Schweikert",
+   "chamber": "house",
+   "state": "AZ",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001184": {
+   "slug": "tim-scott",
+   "name": "Tim Scott",
+   "chamber": "senate",
+   "state": "SC",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Scott supports the bill and voted yes on its passage on November 19. He said \"this legislation will help lower energy costs, create jobs, and unlock economic growth in South Carolina and across the country.\""
+  },
+  "S001185": {
+   "slug": "terri-a-sewell",
+   "name": "Terri A. Sewell",
+   "chamber": "house",
+   "state": "AL",
+   "district": 7,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001188": {
+   "slug": "marlin-a-stutzman",
+   "name": "Marlin A. Stutzman",
+   "chamber": "house",
+   "state": "IN",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001189": {
+   "slug": "austin-scott",
+   "name": "Austin Scott",
+   "chamber": "house",
+   "state": "GA",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001190": {
+   "slug": "bradley-scott-schneider",
+   "name": "Bradley Scott Schneider",
+   "chamber": "house",
+   "state": "IL",
+   "district": 10,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Schneider supports the bill, saying it \"makes progress on each of those goals\" and urging the House to \"act before the end of the year.\" He also voiced disappointment that his amendments were left out and seeks changes addressing environmental and Tribal concerns."
+  },
+  "S001194": {
+   "slug": "brian-schatz",
+   "name": "Brian Schatz",
+   "chamber": "senate",
+   "state": "HI",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Schatz supports the bill and voted yes on passage, calling it an imperfect compromise. He says he secured changes to its historic-preservation provisions, and of the final amendment he said, \"it does make things better.\""
+  },
+  "S001195": {
+   "slug": "jason-smith",
+   "name": "Jason Smith",
+   "chamber": "house",
+   "state": "MO",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001196": {
+   "slug": "elise-m-stefanik",
+   "name": "Elise M. Stefanik",
+   "chamber": "house",
+   "state": "NY",
+   "district": 21,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001198": {
+   "slug": "dan-sullivan",
+   "name": "Dan Sullivan",
+   "chamber": "senate",
+   "state": "AK",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Sullivan supports the bill, calling it \"a big win for our state and for our country\" and saying \"No state stands to benefit more than Alaska.\" He voted yes on final passage on November 19 and urged getting it \"to the President's desk.\""
+  },
+  "S001199": {
+   "slug": "lloyd-smucker",
+   "name": "Lloyd Smucker",
+   "chamber": "house",
+   "state": "PA",
+   "district": 11,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001200": {
+   "slug": "darren-soto",
+   "name": "Darren Soto",
+   "chamber": "house",
+   "state": "FL",
+   "district": 9,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Soto has not committed on the bill. He told Punchbowl News he was \"feeling better\" about the Senate permitting bill and said that \"if we're going to have the clean energy revolution, we're going to have to have rules of the road.\""
+  },
+  "S001201": {
+   "slug": "thomas-r-suozzi",
+   "name": "Thomas R. Suozzi",
+   "chamber": "house",
+   "state": "NY",
+   "district": 3,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Suozzi has not committed on the bill. He told Punchbowl News it's \"very likely if this passes the Senate with bipartisan support it's going to pass the House as well,\" and he attended a Problem Solvers Caucus briefing by the four Senate negotiators."
+  },
+  "S001203": {
+   "slug": "tina-smith",
+   "name": "Tina Smith",
+   "chamber": "senate",
+   "state": "MN",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Smith opposes the bill and voted no on passage. She said she \"cannot support this bill in its current form\" and urged colleagues to vote no, citing risks to the Boundary Waters from copper-sulfide mining and to Tribal sacred sites and sovereignty."
+  },
+  "S001205": {
+   "slug": "mary-gay-scanlon",
+   "name": "Mary Gay Scanlon",
+   "chamber": "house",
+   "state": "PA",
+   "district": 5,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001208": {
+   "slug": "elissa-slotkin",
+   "name": "Elissa Slotkin",
+   "chamber": "senate",
+   "state": "MI",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Slotkin supports the bill and voted yes on final passage, saying it will \"decrease monthly utility costs for Michiganders\" by cutting red tape on new energy projects. She also credits its first federal guardrails on data centers, while saying she will keep pursuing her Clean Water Act and tribal sovereignty concerns."
+  },
+  "S001211": {
+   "slug": "greg-stanton",
+   "name": "Greg Stanton",
+   "chamber": "house",
+   "state": "AZ",
+   "district": 4,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001212": {
+   "slug": "pete-stauber",
+   "name": "Pete Stauber",
+   "chamber": "house",
+   "state": "MN",
+   "district": 8,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Stauber supports the bill, calling it \"the most significant permitting-reform package in U.S. history\" and saying he looks forward to \"voting YES!\" once it reaches the House. He has also urged House passage during the lame-duck session."
+  },
+  "S001213": {
+   "slug": "bryan-steil",
+   "name": "Bryan Steil",
+   "chamber": "house",
+   "state": "WI",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001214": {
+   "slug": "w-gregory-steube",
+   "name": "W. Gregory Steube",
+   "chamber": "house",
+   "state": "FL",
+   "district": 17,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001215": {
+   "slug": "haley-m-stevens",
+   "name": "Haley M. Stevens",
+   "chamber": "house",
+   "state": "MI",
+   "district": 11,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001216": {
+   "slug": "kim-schrier",
+   "name": "Kim Schrier",
+   "chamber": "house",
+   "state": "WA",
+   "district": 8,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Schrier has not committed to a position on the bill. She told Punchbowl News, \"There's trade-offs,\" adding that \"it's important to get a permitting bill done, and it's also important to respect tribal rights.\""
+  },
+  "S001217": {
+   "slug": "rick-scott",
+   "name": "Rick Scott",
+   "chamber": "senate",
+   "state": "FL",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Scott supports the bill, saying the Senate passed \"a major permitting reform bill to CUT red tape, create MORE jobs, and lower energy costs for American families.\" He voted yes on passage on November 19."
+  },
+  "S001218": {
+   "slug": "melanie-a-stansbury",
+   "name": "Melanie A. Stansbury",
+   "chamber": "house",
+   "state": "NM",
+   "district": 1,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Stansbury opposes the bill. She has called it \"a bad bill at a bad time that does bad things,\" saying it undermines Tribal sovereignty and consultation, and urged colleagues to wait until the next Congress for a better permitting deal."
+  },
+  "S001220": {
+   "slug": "dale-w-strong",
+   "name": "Dale W. Strong",
+   "chamber": "house",
+   "state": "AL",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001221": {
+   "slug": "hillary-j-scholten",
+   "name": "Hillary J. Scholten",
+   "chamber": "house",
+   "state": "MI",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001223": {
+   "slug": "emilia-strong-sykes",
+   "name": "Emilia Strong Sykes",
+   "chamber": "house",
+   "state": "OH",
+   "district": 13,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001224": {
+   "slug": "keith-self",
+   "name": "Keith Self",
+   "chamber": "house",
+   "state": "TX",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001225": {
+   "slug": "eric-sorensen",
+   "name": "Eric Sorensen",
+   "chamber": "house",
+   "state": "IL",
+   "district": 17,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001226": {
+   "slug": "andrea-salinas",
+   "name": "Andrea Salinas",
+   "chamber": "house",
+   "state": "OR",
+   "district": 6,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001227": {
+   "slug": "eric-schmitt",
+   "name": "Eric Schmitt",
+   "chamber": "senate",
+   "state": "MO",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Schmitt supports the bill, calling it \"landmark legislation on permitting reform that, for the first time forces data centers to pay their own way.\" He voted yes on final passage on November 19, after earlier yes votes on procedural steps."
+  },
+  "S001228": {
+   "slug": "derek-schmidt",
+   "name": "Derek Schmidt",
+   "chamber": "house",
+   "state": "KS",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001229": {
+   "slug": "jefferson-shreve",
+   "name": "Jefferson Shreve",
+   "chamber": "house",
+   "state": "IN",
+   "district": 6,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "S001230": {
+   "slug": "suhas-subramanyam",
+   "name": "Suhas Subramanyam",
+   "chamber": "house",
+   "state": "VA",
+   "district": 10,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001231": {
+   "slug": "lateefah-simon",
+   "name": "Lateefah Simon",
+   "chamber": "house",
+   "state": "CA",
+   "district": 12,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "S001232": {
+   "slug": "tim-sheehy",
+   "name": "Tim Sheehy",
+   "chamber": "senate",
+   "state": "MT",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Sheehy supports the bill. He voted yes on final passage and said he was \"proud to see\" it pass, citing \"faster permitting for the infrastructure we need, lower electric bills for Montana families.\""
+  },
+  "T000165": {
+   "slug": "thomas-p-tiffany",
+   "name": "Thomas P. Tiffany",
+   "chamber": "house",
+   "state": "WI",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "T000193": {
+   "slug": "bennie-g-thompson",
+   "name": "Bennie G. Thompson",
+   "chamber": "house",
+   "state": "MS",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "T000250": {
+   "slug": "john-thune",
+   "name": "John Thune",
+   "chamber": "senate",
+   "state": "SD",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Thune supports the bill, voted yes on Senate passage on Nov. 19, and said he was \"proud that the Senate passed\" it. He argues it \"cuts through decades of red tape\" and adds protections for landowners and ratepayers."
+  },
+  "T000278": {
+   "slug": "tommy-tuberville",
+   "name": "Tommy Tuberville",
+   "chamber": "senate",
+   "state": "AL",
+   "district": null,
+   "party": "Republican",
+   "position": "none",
+   "summary": "Senator Tuberville has not stated a position on BAAJA. On November 19, 2026, Tuberville did not vote on passage of BAAJA."
+  },
+  "T000460": {
+   "slug": "mike-thompson",
+   "name": "Mike Thompson",
+   "chamber": "house",
+   "state": "CA",
+   "district": 4,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Thompson supports the bill as a member of the Blue Dog Coalition, whose collective statement calls it \"America's best opportunity to pass a comprehensive permitting package\" and urges House and Senate leaders to hold a floor vote in November."
+  },
+  "T000463": {
+   "slug": "michael-r-turner",
+   "name": "Michael R. Turner",
+   "chamber": "house",
+   "state": "OH",
+   "district": 10,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "T000467": {
+   "slug": "glenn-thompson",
+   "name": "Glenn Thompson",
+   "chamber": "house",
+   "state": "PA",
+   "district": 15,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "T000468": {
+   "slug": "dina-titus",
+   "name": "Dina Titus",
+   "chamber": "house",
+   "state": "NV",
+   "district": 1,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "T000469": {
+   "slug": "paul-tonko",
+   "name": "Paul Tonko",
+   "chamber": "house",
+   "state": "NY",
+   "district": 20,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Tonko opposes the bill, his office confirmed to Hill Heat. He has said he is \"concerned about the Clean Water Act and the impact on tribal communities,\" and with other SEEC leaders he urged the Senate to fix remaining problems despite some useful transmission reforms."
+  },
+  "T000472": {
+   "slug": "mark-takano",
+   "name": "Mark Takano",
+   "chamber": "house",
+   "state": "CA",
+   "district": 39,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "T000474": {
+   "slug": "norma-j-torres",
+   "name": "Norma J. Torres",
+   "chamber": "house",
+   "state": "CA",
+   "district": 35,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "T000476": {
+   "slug": "thom-tillis",
+   "name": "Thom Tillis",
+   "chamber": "senate",
+   "state": "NC",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Tillis supports the bill. He voted yes on final passage on November 19, and he also voted yes on the earlier procedural votes, including the motion to proceed and cloture."
+  },
+  "T000478": {
+   "slug": "claudia-tenney",
+   "name": "Claudia Tenney",
+   "chamber": "house",
+   "state": "NY",
+   "district": 24,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "T000480": {
+   "slug": "william-r-timmons-iv",
+   "name": "William R. Timmons IV",
+   "chamber": "house",
+   "state": "SC",
+   "district": 4,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Representative Timmons supports the bill, calling it \"a once-in-a-generation opportunity to cut red tape, lower energy costs, and get America building again.\" He has urged that Congress \"get this bill to President Trump's desk.\""
+  },
+  "T000481": {
+   "slug": "rashida-tlaib",
+   "name": "Rashida Tlaib",
+   "chamber": "house",
+   "state": "MI",
+   "district": 12,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Tlaib opposes BAAJA, declaring \"I'm a HELL NO on BAAJA.\" She calls it a \"dirty deal\" that would speed up data centers and fossil fuel pipelines, and she says the House \"must vote NO.\""
+  },
+  "T000482": {
+   "slug": "lori-trahan",
+   "name": "Lori Trahan",
+   "chamber": "house",
+   "state": "MA",
+   "district": 3,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "T000486": {
+   "slug": "ritchie-torres",
+   "name": "Ritchie Torres",
+   "chamber": "house",
+   "state": "NY",
+   "district": 15,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Torres supports BAAJA, saying the bill \"ends the free ride.\" He argues that \"if Big Tech needs more electricity, Big Tech should pay for it.\""
+  },
+  "T000487": {
+   "slug": "jill-n-tokuda",
+   "name": "Jill N. Tokuda",
+   "chamber": "house",
+   "state": "HI",
+   "district": 2,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "T000488": {
+   "slug": "shri-thanedar",
+   "name": "Shri Thanedar",
+   "chamber": "house",
+   "state": "MI",
+   "district": 13,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "T000490": {
+   "slug": "david-j-taylor",
+   "name": "David J. Taylor",
+   "chamber": "house",
+   "state": "OH",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "T000491": {
+   "slug": "derek-tran",
+   "name": "Derek Tran",
+   "chamber": "house",
+   "state": "CA",
+   "district": 45,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "U000040": {
+   "slug": "lauren-underwood",
+   "name": "Lauren Underwood",
+   "chamber": "house",
+   "state": "IL",
+   "district": 14,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "V000081": {
+   "slug": "nydia-m-velazquez",
+   "name": "Nydia M. VelÃ¡zquez",
+   "chamber": "house",
+   "state": "NY",
+   "district": 7,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "V000128": {
+   "slug": "chris-van-hollen",
+   "name": "Chris Van Hollen",
+   "chamber": "senate",
+   "state": "MD",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Van Hollen opposes BAAJA, saying \"I cannot support it in its current form.\" He argues it doesn't fully address efforts to block Maryland's pending offshore wind project and would weaken protections for the Chesapeake Bay. He voted no on final passage."
+  },
+  "V000129": {
+   "slug": "david-g-valadao",
+   "name": "David G. Valadao",
+   "chamber": "house",
+   "state": "CA",
+   "district": 22,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "V000130": {
+   "slug": "juan-vargas",
+   "name": "Juan Vargas",
+   "chamber": "house",
+   "state": "CA",
+   "district": 52,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "V000131": {
+   "slug": "marc-a-veasey",
+   "name": "Marc A. Veasey",
+   "chamber": "house",
+   "state": "TX",
+   "district": 33,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Representative Veasey supports the bill and has repeatedly urged its passage. He called it \"amazing legislation that will save consumers money&clean-up the environment!\" and told Punchbowl News it is \"not the bill that makes everybody happy, but it's such a huge improvement.\""
+  },
+  "V000133": {
+   "slug": "jefferson-van-drew",
+   "name": "Jefferson Van Drew",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "V000134": {
+   "slug": "beth-van-duyne",
+   "name": "Beth Van Duyne",
+   "chamber": "house",
+   "state": "TX",
+   "district": 24,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "V000135": {
+   "slug": "derrick-van-orden",
+   "name": "Derrick Van Orden",
+   "chamber": "house",
+   "state": "WI",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "V000136": {
+   "slug": "gabe-vasquez",
+   "name": "Gabe Vasquez",
+   "chamber": "house",
+   "state": "NM",
+   "district": 2,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Representative Vasquez opposes the bill. He joined a letter from House Democratic ranking members urging a no vote on BAAJA, which the letter calls \"fatally flawed,\" according to Punchbowl News."
+  },
+  "V000138": {
+   "slug": "eugene-simon-vindman",
+   "name": "Eugene Simon Vindman",
+   "chamber": "house",
+   "state": "VA",
+   "district": 7,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "V000139": {
+   "slug": "matt-van-epps",
+   "name": "Matt Van Epps",
+   "chamber": "house",
+   "state": "TN",
+   "district": 7,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000187": {
+   "slug": "maxine-waters",
+   "name": "Maxine Waters",
+   "chamber": "house",
+   "state": "CA",
+   "district": 43,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Waters has not committed to a position on S. 5653. She said, \"I cannot support this bill if it comes before the House of Representatives without significant improvements,\" making her support conditional on changes to the bill."
+  },
+  "W000437": {
+   "slug": "roger-f-wicker",
+   "name": "Roger F. Wicker",
+   "chamber": "senate",
+   "state": "MS",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Wicker supports the bill, voting yes on Senate passage and calling the vote \"a step in the right direction.\" He urged House colleagues to take up the legislation immediately, saying it would modernize an outdated permitting system and lower energy costs."
+  },
+  "W000779": {
+   "slug": "ron-wyden",
+   "name": "Ron Wyden",
+   "chamber": "senate",
+   "state": "OR",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Wyden opposes the bill; he voted no on passage and called it a giveaway of \"your public lands to tech giants.\" He said he \"cannot support a deal that strips Oregonians and tribes of the most important tools they have to hold Trump and his cronies accountable.\""
+  },
+  "W000788": {
+   "slug": "nikema-williams",
+   "name": "Nikema Williams",
+   "chamber": "house",
+   "state": "GA",
+   "district": 5,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "W000790": {
+   "slug": "raphael-g-warnock",
+   "name": "Raphael G. Warnock",
+   "chamber": "senate",
+   "state": "GA",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Warnock opposes the bill, voting no on passage. He said that without an amendment process \"I am voting no,\" adding, \"I believe we can get a better bill when a new Congress is sworn in this January.\" He had earlier voted yes on procedural motions."
+  },
+  "W000795": {
+   "slug": "joe-wilson",
+   "name": "Joe Wilson",
+   "chamber": "house",
+   "state": "SC",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000797": {
+   "slug": "debbie-wasserman-schultz",
+   "name": "Debbie Wasserman Schultz",
+   "chamber": "house",
+   "state": "FL",
+   "district": 25,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "W000798": {
+   "slug": "tim-walberg",
+   "name": "Tim Walberg",
+   "chamber": "house",
+   "state": "MI",
+   "district": 5,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000800": {
+   "slug": "peter-welch",
+   "name": "Peter Welch",
+   "chamber": "senate",
+   "state": "VT",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Welch opposes the bill and voted no on passage, saying it contains \"provisions that could open the government up to unprecedented financial liability and changes that undercut states' ability to protect their clean water resources.\" He said none of his proposed amendments were adopted."
+  },
+  "W000802": {
+   "slug": "sheldon-whitehouse",
+   "name": "Sheldon Whitehouse",
+   "chamber": "senate",
+   "state": "RI",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Whitehouse supports the bill; he is an original cosponsor of S. 5653 and voted yes on passage. He says it will \"lower electricity costs, expand clean energy, and add jobs across America\" while making data centers pay their fair share."
+  },
+  "W000804": {
+   "slug": "robert-j-wittman",
+   "name": "Robert J. Wittman",
+   "chamber": "house",
+   "state": "VA",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000805": {
+   "slug": "mark-r-warner",
+   "name": "Mark R. Warner",
+   "chamber": "senate",
+   "state": "VA",
+   "district": null,
+   "party": "Democrat",
+   "position": "supports",
+   "summary": "Senator Warner supports the bill: he voted yes on final passage on November 19. He also voted yes on cloture on the bill and on the motion to proceed, though he did not vote on the motion to proceed itself."
+  },
+  "W000806": {
+   "slug": "daniel-webster",
+   "name": "Daniel Webster",
+   "chamber": "house",
+   "state": "FL",
+   "district": 11,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000808": {
+   "slug": "frederica-s-wilson",
+   "name": "Frederica S. Wilson",
+   "chamber": "house",
+   "state": "FL",
+   "district": 24,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "W000809": {
+   "slug": "steve-womack",
+   "name": "Steve Womack",
+   "chamber": "house",
+   "state": "AR",
+   "district": 3,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000812": {
+   "slug": "ann-wagner",
+   "name": "Ann Wagner",
+   "chamber": "house",
+   "state": "MO",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000814": {
+   "slug": "randy-k-weber-sr",
+   "name": "Randy K. Weber, Sr.",
+   "chamber": "house",
+   "state": "TX",
+   "district": 14,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000816": {
+   "slug": "roger-williams",
+   "name": "Roger Williams",
+   "chamber": "house",
+   "state": "TX",
+   "district": 25,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000817": {
+   "slug": "elizabeth-warren",
+   "name": "Elizabeth Warren",
+   "chamber": "senate",
+   "state": "MA",
+   "district": null,
+   "party": "Democrat",
+   "position": "opposes",
+   "summary": "Senator Warren opposes the bill. She voted no on final passage of BAAJA on November 19, after also voting no on cloture on the bill the day before."
+  },
+  "W000821": {
+   "slug": "bruce-westerman",
+   "name": "Bruce Westerman",
+   "chamber": "house",
+   "state": "AR",
+   "district": 4,
+   "party": "Republican",
+   "position": "undecided",
+   "summary": "Representative Westerman has not committed on the bill. He called the Senate announcement \"an encouraging step\" and said, \"If the Senate gets it done, then I think that's what we'll have to pass in the House.\""
+  },
+  "W000822": {
+   "slug": "bonnie-watson-coleman",
+   "name": "Bonnie Watson Coleman",
+   "chamber": "house",
+   "state": "NJ",
+   "district": 12,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "W000829": {
+   "slug": "tony-wied",
+   "name": "Tony Wied",
+   "chamber": "house",
+   "state": "WI",
+   "district": 8,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "W000830": {
+   "slug": "george-whitesides",
+   "name": "George Whitesides",
+   "chamber": "house",
+   "state": "CA",
+   "district": 27,
+   "party": "Democrat",
+   "position": "undecided",
+   "summary": "Representative Whitesides has not committed on the bill. He describes the central concern about the permitting deal as \"can we trust this administration with anything,\" while saying he trusts Senators Whitehouse and Heinrich on climate and permitting."
+  },
+  "W000831": {
+   "slug": "james-r-walkinshaw",
+   "name": "James R. Walkinshaw",
+   "chamber": "house",
+   "state": "VA",
+   "district": 11,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "W000832": {
+   "slug": "aisha-wahab",
+   "name": "Aisha Wahab",
+   "chamber": "house",
+   "state": "CA",
+   "district": 14,
+   "party": "Democrat",
+   "position": "none",
+   "summary": ""
+  },
+  "Y000064": {
+   "slug": "todd-young",
+   "name": "Todd Young",
+   "chamber": "senate",
+   "state": "IN",
+   "district": null,
+   "party": "Republican",
+   "position": "supports",
+   "summary": "Senator Young supports the bill, saying \"It's long past time to modernize our permitting process\" and noting that Indiana has billions in potential investment tied up in federal permitting. He voted yes on Senate passage and said he is \"pleased the Senate passed this bipartisan bill.\""
+  },
+  "Y000067": {
+   "slug": "rudy-yakym-iii",
+   "name": "Rudy Yakym III",
+   "chamber": "house",
+   "state": "IN",
+   "district": 2,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  },
+  "Z000018": {
+   "slug": "ryan-k-zinke",
+   "name": "Ryan K. Zinke",
+   "chamber": "house",
+   "state": "MT",
+   "district": 1,
+   "party": "Republican",
+   "position": "none",
+   "summary": ""
+  }
+ }
+}

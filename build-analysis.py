@@ -206,6 +206,8 @@ def c_arms(C):
         m = re.search(r'\((c\d)', e['entity'])
         k = {'c3': 'c3', 'c4': 'c4'}.get(m.group(1) if m else '', 'other')
         tot[e['side']][k] += e['revenue']; n[e['side']][k] += 1
+    for t in json.load(open('research/intra-family-transfers.json'))['transfers']:
+        tot[t['side']]['c4'] -= t['amount']
     mx = max(sum(t.values()) for t in tot.values())
     b = []
     for sd, cls, word in (('Opposes', 'o', 'Groups against the bill'), ('Supports', 's', 'Groups for the bill')):
@@ -217,7 +219,9 @@ def c_arms(C):
     return card('Charity money and political money', 'How much flows to the arms that can lobby and campaign, compared with the tax-deductible arms?',
                 legend([('n', 'Charity arm, 501(c)(3): gifts are tax-deductible'), ('oh', 'Advocacy arm, 501(c)(4): can lobby without limit (striped)'), ('n2', 'Other or not marked')])
                 + '<div class="bars">%s</div>' % ''.join(b),
-                'One year of revenue per legal entity, from each entity\'s latest tax filing. "Other or not marked" covers single-entity groups whose type the site has not marked, '
+                'One year of revenue per legal entity, from each entity\'s latest tax filing. Money a charity arm granted to its own advocacy arm is counted once, in the charity arm '
+                '(on 2024 filings: Sierra Club Foundation to Sierra Club, LCV Education Fund to LCV, Greenpeace Fund to Greenpeace, Third Way Institute to Third Way). '
+                '"Other or not marked" covers single-entity groups whose type the site has not marked, '
                 'and the AFL-CIO, a labor federation. Funders\' grants are not split this way: most grant records do not say which arm received the money.')
 
 
@@ -346,6 +350,12 @@ def c_boards_shared(d):
         return None
     # Publish only ties a second source confirms; a bare name match can be two different people.
     ov = [o for o in allov if o.get('status') == 'confirmed' and not o.get('affiliated_entities')]
+    # A "funder" seat counts only if that organization still has grants counted on the site (unions whose only
+    # gift was a payment to the AFL-CIO no longer do); a tie needs two counted organizations to be shown.
+    nm = lambda s: re.sub(r'[^a-z0-9]+', ' ', re.sub(r'\(.*?\)', '', s or '').lower().replace('&', 'and')).strip()
+    fund = {nm(f['name']) for f in json.load(open('research/analysis-rollup.json')) if (f.get('sided') or 0) > 0}
+    counted = lambda org: nm(org) in fund or any(len(k) > 6 and (nm(org).startswith(k) or k.startswith(nm(org))) for k in fund)
+    ov = [o for o in ov if sum(1 for s in o.get('seats') or [] if s.get('role') != 'funder' or counted(s.get('org'))) >= 2]
     # The public copy of the data has these rows removed and carries only their count.
     left = d.get('name_only_left_out', sum(1 for o in allov if o.get('status') != 'confirmed'))
     both = lambda o: o.get('tie_type') == 'group-group' and o.get('crosses_sides')

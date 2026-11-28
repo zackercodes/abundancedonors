@@ -12,7 +12,7 @@
     : m.pos ? {...m} : {...m, pos: "Don't know", nr: true, basis: 'The House has not voted on the bill. No public statement by this member was found in a first pass; House members outside California have not been researched one by one.', src: ''}));
   const stName = (st) => ST_NAMES[st] || st;
   const seat = (m) => (m.d === 'S' ? 'Senate, ' + stName(m.st) : m.st + '-' + (+m.d === 0 ? 'AL' : String(m.d).padStart(2, '0')));
-  const state = {view: 'ca', all: false};
+  const state = {view: 'ca', all: false, unk: false};
   const q0 = new URLSearchParams(location.hash.startsWith('#congress') ? (location.hash.split('?')[1] || '') : '');
   if (['senate', 'house'].includes(q0.get('view'))) state.view = q0.get('view'); else if (ST_NAMES[(q0.get('state') || '').toUpperCase()]) state.view = 'st:' + q0.get('state').toUpperCase();
   if (state.view === 'st:CA') state.view = 'ca';
@@ -43,9 +43,9 @@
     det.append(pic, box); POP.show(det, node);
   };
   // Seats for n faces on a half circle: the largest face that fits, rows filled in proportion to their length.
-  const hemicycle = (n, cx, cy, maxR) => {
+  const hemicycle = (n, cx, cy, maxR, Rmax = 20) => {
     if (n === 52) { const rows = [10, 12, 14, 16], radii = [150, 200, 250, 300], seats = []; rows.forEach((k, ri) => { for (let i = 0; i < k; i++) { const t = Math.PI - (i + 0.5) * (Math.PI / k); seats.push({t, x: cx + radii[ri] * Math.cos(t), y: cy - radii[ri] * Math.sin(t)}); } }); return {R: 20, rOut: 300, seats: seats.sort((a, b) => b.t - a.t)}; }
-    for (let R = 20; R >= 4; R -= 0.5) {
+    for (let R = Rmax; R >= 4; R -= 0.5) {
       const pitch = 2 * R + (R >= 14 ? 10 : R >= 9 ? 5 : 3), r0 = Math.max(90, 7.5 * R), radii = [];
       for (let r = r0; r <= maxR + 0.01; r += pitch) radii.push(r);
       // take the fewest inner rows that hold everyone, so a small delegation is not stretched along the outer edge
@@ -64,6 +64,9 @@
       // The threshold to pass the House: a majority of the members who can vote. Delegates from DC and the territories cannot; vacant seats are not in the list.
       voters = v === 'house' ? set.filter((m) => !NOVOTE.has(m.st)) : [], voting = voters.length, need = Math.floor(voting / 2) + 1, nr = set.filter((m) => m.nr).length, dk = (k) => v === 'senate' ? k + ' did not vote' : k + " don't know" + (nr ? ' (' + nr + ' not yet researched)' : '');
     for (const b of filt.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.v === v));
+    // Full House shows only the members for and against; one button adds the members with no known position.
+    const nUnk = v === 'house' ? set.filter((m) => m.pos === "Don't know").length : 0;
+    unkB.hidden = !nUnk || PHONE(); unkB.textContent = state.unk ? 'Hide the ' + nUnk + ' unknown' : 'Show the ' + nUnk + ' unknown'; unkB.setAttribute('aria-pressed', String(state.unk));
     sel.value = st || ''; sel.parentNode.classList.toggle('on', !!st);
     titleEl.textContent = v === 'senate' ? 'The full Senate' : v === 'house' ? 'The full House' : stName(st) + "'s congressional delegation";
     verdictEl.textContent = v === 'ca' ? 'One face per California member, grouped by position, with the two senators first and tagged. A position counts only if the member cast a recorded vote or said it publicly. As of November 27, 2026. Click a face for the evidence behind the call.'
@@ -111,10 +114,12 @@
       VH = L.h;
     } else {
       // The arc is as wide as the chart allows, and the chart is only as tall as the rows it used: no dead space above a small chamber.
-      const maxR = 440, cx = 480, h0 = hemicycle(arc.length, cx, 0, maxR), cy = h0.rOut + h0.R + 22; VW = 960; VH = cy + 70;
-      const h = hemicycle(arc.length, cx, cy, maxR); R = h.R;
-      if (voting) { bar = {x0: cx - h.rOut - R, x1: cx + h.rOut + R, y: cy + R + 40}; VH = bar.y + 52; }
-      pts = arc.map((m, i) => ({...m, x: h.seats[i].x, y: h.seats[i].y})).concat(mid.map((m, i) => ({...m, R: 20, x: cx - 28 * (mid.length - 1) + i * 56, y: cy - 30})));
+      // Full House with the unknowns left out: a short arc of the members on record, with larger faces.
+      const hideUnk = v === 'house' && !state.unk, arcS = hideUnk ? arc.filter((m) => m.pos !== "Don't know") : arc, Rmax = hideUnk ? 30 : 20;
+      const maxR = 440, cx = 480, h0 = hemicycle(arcS.length, cx, 0, maxR, Rmax), cy = h0.rOut + h0.R + 6; VW = 960; VH = cy + 70;
+      const h = hemicycle(arcS.length, cx, cy, maxR, Rmax); R = h.R;
+      if (voting) { bar = {x0: Math.min(60, cx - h.rOut - R), x1: Math.max(900, cx + h.rOut + R), y: cy + R + 40}; VH = bar.y + 52; }
+      pts = arcS.map((m, i) => ({...m, x: h.seats[i].x, y: h.seats[i].y})).concat(mid.map((m, i) => ({...m, R: 20, x: cx - 28 * (mid.length - 1) + i * 56, y: cy - 30})));
       labels = [['Opposes', bar ? bar.x0 : 150, 'start', 'against BAAJA'], ["Don't know", 480, 'middle', "don't know"], ['Supports', bar ? bar.x1 : 810, 'end', 'for BAAJA']].map(([p, x, a, word]) => ({x, y: VH - 16, a, p, t: p === "Don't know" ? dk(n(p)) : n(p) + ' ' + word}));
       if (mid.length) svg.append('text').attr('class', 'sub').attr('x', 480).attr('y', cy - 64).attr('text-anchor', 'middle').text(mid.length === 1 ? 'Senator' : 'Senators');
     }
@@ -178,6 +183,8 @@
     }
     for (const l of labels) svg.append('text').attr('class', 'zone').attr('x', l.x).attr('y', l.y).attr('text-anchor', l.a).style('fill', COLOR[l.p]).text(l.t);
   };
+  const unkB = document.createElement('button'); unkB.type = 'button'; unkB.className = 'btn d-unk'; unkB.id = 'd-unk'; unkB.hidden = true;
+  filt.after(unkB); unkB.addEventListener('click', () => { state.unk = !state.unk; drawD(); });
   let picked = q0.has('view') || q0.has('state');
   const go = (v) => { picked = true; state.view = v; state.all = false; drawD(); el.textContent = 'Hover a face to read it; click one and the evidence opens beside it.'; if (!document.getElementById('opt-d').hidden) history.replaceState(null, '', window.CONGRESS_HASH() || location.pathname + location.search); };
   for (const b of filt.querySelectorAll('button')) b.addEventListener('click', () => go(b.dataset.v));

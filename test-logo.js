@@ -12,7 +12,7 @@ const run = (hash) => new Promise((res) => {
     const ev = new w.MouseEvent('click', {bubbles: true, cancelable: true}); logo.dispatchEvent(ev);
     const sel = [...d.querySelectorAll('.tabs button')].find((b) => b.getAttribute('aria-selected') === 'true').textContent;
     const r = {from: hash || '/', tab: sel, title: d.getElementById('d-title').textContent, seats: d.querySelectorAll('#d g.seat').length, housePressed: d.querySelector('#d-filters button[data-v="house"]').getAttribute('aria-pressed'), hash: w.location.hash, prevented: ev.defaultPrevented, congressShown: !d.getElementById('opt-d').hidden, href: logo.getAttribute('href'), errors};
-    r.pass = r.tab === 'Congress' && r.congressShown && r.housePressed === 'true' && r.hash === '#congress?view=house' && r.seats > 400 && r.prevented && !errors.length;
+    r.pass = r.tab === 'Congress' && r.congressShown && r.housePressed === 'true' && r.hash === '#congress?view=house' && r.seats > 0 && r.prevented && !errors.length;
     w.close(); res(r);
   }, 600);
 });

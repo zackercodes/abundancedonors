@@ -1220,10 +1220,10 @@
  },
  {
   "family": "Citizens for Responsible Energy Solutions",
-  "entity": "Citizens for Responsible Energy Solutions",
+  "entity": "CRES Forum (c3)",
   "side": "Supports",
   "kind": "Conservative clean energy group",
-  "role": "Endorsed the bill in an Oct 9, 2026 letter to the four Senate sponsors, then co-led an Oct 30 coalition letter and signed the Oct 27 and Nov 9 letters.",
+  "role": "Research arm of Citizens for Responsible Energy Solutions, counted with it under the family rule; the endorsement came from the advocacy arm.",
   "fiscal_year": "2024",
   "revenue": 4665597,
   "expenses": 5125291,
@@ -1234,6 +1234,24 @@
   "state": "DC",
   "employees": null,
   "employees_year": null
+ },
+ {
+  "family": "Citizens for Responsible Energy Solutions",
+  "entity": "Citizens for Responsible Energy Solutions (c4)",
+  "side": "Supports",
+  "kind": "Conservative clean energy group",
+  "role": "Advocacy arm; endorsed the bill in an Oct 9, 2026 letter to the four Senate sponsors and co-led an Oct 30 coalition letter.",
+  "fiscal_year": "2024",
+  "revenue": 3949377,
+  "expenses": 4312865,
+  "net_assets": 2302808,
+  "ein": "46-0558330",
+  "evidence_url": "https://cresenergy.com/press-releases/cres-endorses-bipartisan-american-affordability-and-jobs-act-urges-swift-passage/",
+  "city": "Washington",
+  "state": "DC",
+  "employees": null,
+  "employees_year": null,
+  "filing_url": "https://projects.propublica.org/nonprofits/organizations/460558330"
  },
  {
   "family": "Americans for a Clean Energy Grid",

@@ -57,7 +57,7 @@ ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
 .tl{width:100%;height:auto;display:block;background:#11161c;box-shadow:inset 0 0 0 1px #232b35}.tl text{font:11px Inter,sans-serif;fill:#9aa6b4}.tl .ax{stroke:#3a4553}.tl .ms{stroke:#d9b84a;stroke-dasharray:3 3}.tl .mt{fill:#f0dfa6}
 .by{color:var(--muted);font-size:14px;margin-top:10px}
 /*END-AN-STYLE*/
-/*PHONE-AX*/.acc-h{cursor:pointer;display:flex;align-items:center;gap:10px}.acc-h::before{content:"+";flex:none;display:inline-flex;width:24px;height:24px;align-items:center;justify-content:center;border:1px solid var(--line);font:500 16px Inter,system-ui,sans-serif;color:var(--muted)}.acc-h.open::before{content:"\2212"}.acc-hide{display:none!important}.row-more{font:600 13px Inter,system-ui,sans-serif;color:var(--sup);background:none;border:0;padding:4px 0;cursor:pointer;align-self:flex-start}@media(max-width:700px){h2{font-size:19px;margin-top:22px;padding-top:18px}.pairb{grid-column:1 / -1;order:3}.card{padding:14px}.seg{top:6px}}/*END-PHONE-AX*/</style></head><body><main>
+/*PHONE-AX*/.acc-h{cursor:pointer;display:flex;align-items:center;gap:10px}.acc-h::before{content:"+";flex:none;display:inline-flex;width:24px;height:24px;align-items:center;justify-content:center;border:1px solid var(--line);font:500 16px Inter,system-ui,sans-serif;color:var(--muted)}.acc-h.open::before{content:"\2212"}.acc-hide{display:none!important}.row-more{font:600 13px Inter,system-ui,sans-serif;color:var(--sup);background:none;border:0;padding:4px 0;cursor:pointer;align-self:flex-start}.grid>.card:last-child{grid-column-end:-1}@media(max-width:700px){h2{font-size:19px;margin-top:22px;padding-top:18px}.pairb{grid-column:1 / -1;order:3}.card{padding:14px}.seg{top:6px}}/*END-PHONE-AX*/</style></head><body><main>
 <h1>Analysis: who funds each side</h1>
 <p class="lede">This report was compiled for California donors planning end-of-year gifts to policymaking organizations. How the numbers were made, and a form to report an error, are on the <a href="/#analysis">methodology page</a>.</p>
 <nav><a href="#split">For and against</a><a href="#place">Location</a><a href="#people">The principals</a><a href="#web">Public records</a><a href="#other">Other cuts</a><a href="/">Back to the site</a></nav>
@@ -91,7 +91,8 @@ ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
     if(cur&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=Math.max(0,cur.offsetLeft-nav.offsetLeft-16);};
   var tick=false;window.addEventListener('scroll',function(){if(tick)return;tick=true;requestAnimationFrame(function(){tick=false;spy();});},{passive:true});
   window.addEventListener('resize',spy);spy();
-  if(window.innerWidth<700){
+  // Sections fold on every screen size, first one open, so the page is five headings rather than 18,000px of cards.
+  {
     var hs=[].slice.call(root.querySelectorAll('h2'));
     var body=function(h){var out=[],e=h.nextElementSibling;while(e&&e.tagName!=='H2'&&!(e.classList&&(e.classList.contains('by')||e.classList.contains('an')))&&e.tagName!=='SCRIPT'&&e.tagName!=='DETAILS'){out.push(e);e=e.nextElementSibling;}return out;};
     var setOpen=function(h,o){h.classList.toggle('open',o);h.setAttribute('aria-expanded',String(o));body(h).forEach(function(e){e.classList.toggle('acc-hide',!o);});};
@@ -99,7 +100,7 @@ ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
       h.addEventListener('click',function(){setOpen(h,!h.classList.contains('open'));});
       h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();h.click();}});});
     root.addEventListener('click',function(e){var a=e.target.closest('[data-jump],nav a[href^="#"]');if(!a)return;var id=a.dataset.jump||a.getAttribute('href').slice(1),t=document.getElementById(id);if(t&&t.classList.contains('acc-h'))setOpen(t,true);},true);
-    root.querySelectorAll('.card').forEach(function(c){var rs=[].slice.call(c.querySelectorAll('.row'));if(rs.length<=7)return;var extra=rs.slice(5);extra.forEach(function(r){r.classList.add('acc-hide');});
+    if(window.innerWidth<700)root.querySelectorAll('.card').forEach(function(c){var rs=[].slice.call(c.querySelectorAll('.row'));if(rs.length<=7)return;var extra=rs.slice(5);extra.forEach(function(r){r.classList.add('acc-hide');});
       var b=document.createElement('button');b.type='button';b.className='row-more';b.textContent='Show all '+rs.length;b.addEventListener('click',function(){var hid=extra[0].classList.contains('acc-hide');extra.forEach(function(r){r.classList.toggle('acc-hide',!hid);});b.textContent=hid?'Show fewer':'Show all '+rs.length;});
       extra[extra.length-1].parentNode.insertBefore(b,extra[extra.length-1].nextSibling);});
   }

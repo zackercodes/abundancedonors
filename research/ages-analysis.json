@@ -1,26 +1,4 @@
 {
- "groups_leader_age": {
-  "n_against": 18,
-  "n_for": 13,
-  "median_against": 59.0,
-  "median_for": 53.0,
-  "mean_against": 60.833333333333336,
-  "mean_for": 53.84615384615385,
-  "diff": -6.987179487179489,
-  "r": -0.2954155620768781,
-  "p": 0.1063946802659867
- },
- "groups_leader_age_stated_only": {
-  "n_against": 10,
-  "n_for": 4,
-  "median_against": 61.5,
-  "median_for": 65.0,
-  "mean_against": 64.7,
-  "mean_for": 65.0,
-  "diff": 0.29999999999999716,
-  "r": 0.015413523850232511,
-  "p": 0.975501224938753
- },
  "groups_org_age": {
   "n_against": 32,
   "n_for": 25,
@@ -32,1462 +10,357 @@
   "r": -0.5817927486607016,
   "p": 4.999750012499375e-05
  },
- "leader_vs_org_age_rho": 0.182240653614011,
- "unions": {
-  "n": 9,
-  "median": 58.0
- },
- "groups_plus_unions": {
-  "n_against": 18,
-  "n_for": 22,
-  "median_against": 59.0,
-  "median_for": 54.5,
-  "mean_against": 60.833333333333336,
-  "mean_for": 54.40909090909091,
-  "diff": -6.424242424242429,
-  "r": -0.2946423031645096,
-  "p": 0.06619669016549172
- },
- "funders_living": {
-  "n": 39,
-  "rho": -0.27745034572672805,
-  "p": 0.09064546772661367,
-  "lean": {
-   "n_against": 26,
-   "n_for": 13,
-   "median_against": 71.0,
-   "median_for": 65.0,
-   "mean_against": 73.7948717948718,
-   "mean_for": 67.42307692307692,
-   "diff": -6.371794871794876,
-   "r": -0.21130818688047648,
-   "p": 0.1984900754962252
-  }
- },
- "funders_legacy": {
-  "n": 11,
-  "rho": -0.4019897638591519,
-  "p": 0.21178941052947353,
-  "lean": {
-   "n_against": 5,
-   "n_for": 6,
-   "median_against": 64.0,
-   "median_for": 54.0,
-   "mean_against": 63.2,
-   "mean_for": 58.333333333333336,
-   "diff": -4.866666666666667,
-   "r": -0.26929203663198065,
-   "p": 0.41672916354182293
-  }
- },
- "funders_foundation_age": {
-  "n": 50,
-  "rho": -0.14804258663801514
- },
  "groups": [
   {
    "org": "Sierra Club",
    "leader": "Loren Blackford",
-   "birth": 1970,
-   "method": "other",
    "founded": 1892,
    "kind": "group",
    "side": "against",
    "rev": 191581360,
    "org_kind": "Environmental group",
-   "age": 56.0,
    "org_age": 134
   },
   {
    "org": "Earthjustice",
    "leader": "Abigail Dillen",
-   "birth": 1975,
-   "method": "jd-year",
    "founded": 1971,
    "kind": "group",
    "side": "against",
    "rev": 141843569,
    "org_kind": "Environmental law group",
-   "age": 51.0,
    "org_age": 55
   },
   {
    "org": "Center for Biological Diversity",
    "leader": "Kieran Suckling",
-   "birth": 1964,
-   "method": "stated",
    "founded": 1989,
    "kind": "group",
    "side": "against",
    "rev": 45735714,
    "org_kind": "Environmental group",
-   "age": 62.0,
    "org_age": 37
   },
   {
    "org": "Union of Concerned Scientists",
    "leader": "Gretchen Goldman",
-   "birth": 1984,
-   "method": "ba-year",
    "founded": 1969,
    "kind": "group",
    "side": "against",
    "rev": 41916878,
    "org_kind": "Science advocacy group",
-   "age": 42.0,
    "org_age": 57
   },
   {
    "org": "NAACP",
    "leader": "Derrick Johnson",
-   "birth": 1968,
-   "method": "age-in-article",
    "founded": 1909,
    "kind": "group",
    "side": "against",
    "rev": 60637077,
    "org_kind": "Civil rights group",
-   "age": 58.0,
    "org_age": 117
   },
   {
    "org": "Defenders of Wildlife",
    "leader": "Andrew Bowman",
-   "birth": 1970,
-   "method": "jd-year",
    "founded": 1947,
    "kind": "group",
    "side": "against",
    "rev": 36052170,
    "org_kind": "Conservation group",
-   "age": 56.0,
    "org_age": 79
   },
   {
    "org": "The Wilderness Society",
    "leader": "Tracy Stone-Manning",
-   "birth": 1965,
-   "method": "stated",
    "founded": 1935,
    "kind": "group",
    "side": "against",
    "rev": 42032659,
    "org_kind": "Conservation group",
-   "age": 61.0,
    "org_age": 91
   },
   {
    "org": "Oceana",
    "leader": "James (Jim) Simon",
-   "birth": 1958,
-   "method": "jd-year",
    "founded": 2001,
    "kind": "group",
    "side": "against",
    "rev": 34668686,
    "org_kind": "Ocean conservation group",
-   "age": 68.0,
    "org_age": 25
   },
   {
    "org": "Friends of the Earth (US)",
    "leader": "Erich Pica",
-   "birth": 1975,
-   "method": "age-in-article",
    "founded": 1969,
    "kind": "group",
    "side": "against",
    "rev": 18505120,
    "org_kind": "Environmental group",
-   "age": 51.0,
    "org_age": 57
   },
   {
    "org": "GreenLatinos",
    "leader": "Mark Magana",
-   "birth": 1969,
-   "method": "age-in-article",
    "founded": 2008,
    "kind": "group",
    "side": "against",
    "rev": 8681276,
    "org_kind": "Environmental justice group",
-   "age": 57.0,
    "org_age": 18
   },
   {
    "org": "Food & Water Watch",
    "leader": "Wenonah Hauter",
-   "birth": 1954,
-   "method": "stated",
    "founded": 2005,
    "kind": "group",
    "side": "against",
    "rev": 20732357,
    "org_kind": "Environmental group",
-   "age": 72.0,
    "org_age": 21
   },
   {
    "org": "Native American Rights Fund",
    "leader": "John Echohawk",
-   "birth": 1945,
-   "method": "stated",
    "founded": 1970,
    "kind": "group",
    "side": "against",
    "rev": 24586140,
    "org_kind": "Tribal legal group",
-   "age": 81.0,
    "org_age": 56
+  },
+  {
+   "org": "National Congress of American Indians",
+   "leader": "Larry Wright Jr.",
+   "founded": 1944,
+   "kind": "group",
+   "side": "against",
+   "rev": 17419751,
+   "org_kind": "Tribal organization",
+   "org_age": 82
   },
   {
    "org": "WE ACT for Environmental Justice",
    "leader": "Peggy Shepard",
-   "birth": 1946,
-   "method": "stated",
    "founded": 1988,
    "kind": "group",
    "side": "against",
    "rev": 10361502,
    "org_kind": "Environmental justice group",
-   "age": 80.0,
    "org_age": 38
   },
   {
    "org": "National Wildlife Federation",
    "leader": "Collin O'Mara",
-   "birth": 1979,
-   "method": "ba-year",
    "founded": 1936,
    "kind": "group",
    "side": "against",
    "rev": 156404607,
    "org_kind": "Conservation group",
-   "age": 47.0,
    "org_age": 90
   },
   {
    "org": "Conservation Law Foundation",
    "leader": "Bradley Campbell",
-   "birth": 1961,
-   "method": "stated",
    "founded": 1966,
    "kind": "group",
    "side": "against",
    "rev": 41597517,
    "org_kind": "Environmental law group",
-   "age": 65.0,
    "org_age": 60
   },
   {
    "org": "Public Citizen",
    "leader": "Robert Weissman",
-   "birth": 1966,
-   "method": "age-in-article",
    "founded": 1971,
    "kind": "group",
    "side": "against",
    "rev": 14844863,
    "org_kind": "Consumer advocacy group",
-   "age": 60.0,
    "org_age": 55
   },
   {
    "org": "Surfrider Foundation",
    "leader": "Chad Nelsen",
-   "birth": 1970,
-   "method": "ba-year",
    "founded": 1984,
    "kind": "group",
    "side": "against",
    "rev": 14490016,
    "org_kind": "Ocean conservation group",
-   "age": 56.0,
    "org_age": 42
   },
   {
    "org": "Environmental Law & Policy Center",
    "leader": "Howard Learner",
-   "birth": 1954,
-   "method": "ba-year",
    "founded": 1993,
    "kind": "group",
    "side": "against",
    "rev": 10939803,
    "org_kind": "Environmental law group",
-   "age": 72.0,
    "org_age": 33
   },
   {
    "org": "Environmental Defense Fund",
    "leader": "Fred Krupp",
-   "birth": 1953,
-   "method": "ba-year",
    "founded": 1967,
    "kind": "group",
    "side": "neutral",
    "rev": 298689286,
    "org_kind": "Environmental group",
-   "age": 73.0,
    "org_age": 59
   },
   {
    "org": "Clean Air Task Force",
    "leader": "Armond Cohen",
-   "birth": 1957,
-   "method": "jd-year",
    "founded": 1996,
    "kind": "group",
    "side": "neutral",
    "rev": 50064607,
    "org_kind": "Climate policy group",
-   "age": 69.0,
    "org_age": 30
   },
   {
    "org": "Center for American Progress",
    "leader": "Neera Tanden",
-   "birth": 1970,
-   "method": "stated",
    "founded": 2003,
    "kind": "group",
    "side": "neutral",
    "rev": 37377429,
    "org_kind": "Progressive think tank",
-   "age": 56.0,
    "org_age": 23
   },
   {
    "org": "AFL-CIO",
    "leader": "Liz Shuler",
-   "birth": 1970,
-   "method": "stated",
    "founded": 1955,
    "kind": "group",
    "side": "for",
    "rev": 131239964,
    "org_kind": "Labor federation",
-   "age": 56.0,
    "org_age": 71
   },
   {
    "org": "Third Way",
    "leader": "Jonathan Cowan",
-   "birth": 1965,
-   "method": "stated",
    "founded": 2005,
    "kind": "group",
    "side": "for",
    "rev": 29075787,
    "org_kind": "Center-left think tank",
-   "age": 61.0,
    "org_age": 21
   },
   {
    "org": "Progressive Policy Institute",
    "leader": "Will Marshall",
-   "birth": 1952,
-   "method": "stated",
    "founded": 1989,
    "kind": "group",
    "side": "for",
    "rev": 11097849,
    "org_kind": "Center-left think tank",
-   "age": 74.0,
    "org_age": 37
   },
   {
    "org": "Evergreen Action",
    "leader": "Lena Moffitt",
-   "birth": 1983,
-   "method": "other",
    "founded": 2020,
    "kind": "group",
    "side": "for",
    "rev": 9886999,
    "org_kind": "Climate policy group",
-   "age": 43.0,
    "org_age": 6
   },
   {
    "org": "Ceres",
    "leader": "Mindy Lubber",
-   "birth": 1953,
-   "method": "other",
    "founded": 1989,
    "kind": "group",
    "side": "for",
    "rev": 40920450,
    "org_kind": "Sustainable investment group",
-   "age": 73.0,
    "org_age": 37
   },
   {
    "org": "Breakthrough Institute",
    "leader": "Alex Trembath",
-   "birth": 1988,
-   "method": "other",
    "founded": 2007,
    "kind": "group",
    "side": "for",
    "rev": 7537340,
    "org_kind": "Energy think tank",
-   "age": 38.0,
    "org_age": 19
   },
   {
    "org": "Institute for Progress",
    "leader": "Alec Stapp",
-   "birth": 1991,
-   "method": "ba-year",
    "founded": 2022,
    "kind": "group",
    "side": "for",
    "rev": 1075917,
    "org_kind": "Think tank",
-   "age": 35.0,
    "org_age": 4
   },
   {
    "org": "Searchlight Institute",
    "leader": "Adam Jentleson",
-   "birth": 1981,
-   "method": "ba-year",
    "founded": 2025,
    "kind": "group",
    "side": "for",
    "rev": 0,
    "org_kind": "Center-left think tank",
-   "age": 45.0,
    "org_age": 1
   },
   {
    "org": "Bipartisan Policy Center",
    "leader": "Margaret Spellings",
-   "birth": 1957,
-   "method": "stated",
    "founded": 2007,
    "kind": "group",
    "side": "for",
    "rev": 42756735,
    "org_kind": "Think tank",
-   "age": 69.0,
    "org_age": 19
   },
   {
    "org": "Center for Climate and Energy Solutions",
    "leader": "Nathaniel Keohane",
-   "birth": 1971,
-   "method": "ba-year",
    "founded": 1998,
    "kind": "group",
    "side": "for",
    "rev": 15258264,
    "org_kind": "Climate policy think tank",
-   "age": 55.0,
    "org_age": 28
   },
   {
    "org": "Up for Growth",
    "leader": "Mike Kingsella",
-   "birth": 1980,
-   "method": "other",
    "founded": 2018,
    "kind": "group",
    "side": "for",
    "rev": 2019226,
    "org_kind": "Pro-housing group",
-   "age": 46.0,
    "org_age": 8
   },
   {
    "org": "Citizens for Responsible Energy Solutions",
    "leader": "Heather Reams",
-   "birth": 1973,
-   "method": "ba-year",
    "founded": 2013,
    "kind": "group",
    "side": "for",
    "rev": 8614974,
    "org_kind": "Conservative clean energy group",
-   "age": 53.0,
    "org_age": 13
   },
   {
    "org": "Pacific Legal Foundation",
    "leader": "Steven D. Anderson",
-   "birth": 1974,
-   "method": "ba-year",
    "founded": 1973,
    "kind": "group",
    "side": "for",
    "rev": 47934509,
    "org_kind": "Libertarian public-interest law firm",
-   "age": 52.0,
    "org_age": 53
   }
  ],
- "unions_rows": [
-  {
-   "org": "International Brotherhood of Electrical Workers",
-   "leader": "Kenneth W. Cooper",
-   "birth": 1961,
-   "method": "stated",
-   "founded": 1891,
-   "kind": "union",
-   "side": "for",
-   "age": 65.0,
-   "org_age": 135
-  },
-  {
-   "org": "International Brotherhood of Teamsters",
-   "leader": "Sean O'Brien",
-   "birth": 1972,
-   "method": "stated",
-   "founded": 1903,
-   "kind": "union",
-   "side": "for",
-   "age": 54.0,
-   "org_age": 123
-  },
-  {
-   "org": "Laborers' International Union",
-   "leader": "Brent Booker",
-   "birth": 1975,
-   "method": "stated",
-   "founded": 1903,
-   "kind": "union",
-   "side": "for",
-   "age": 51.0,
-   "org_age": 123
-  },
-  {
-   "org": "International Union of Operating Engineers",
-   "leader": "John L. Downey",
-   "birth": 1983,
-   "method": "other",
-   "founded": 1896,
-   "kind": "union",
-   "side": "for",
-   "age": 43.0,
-   "org_age": 130
-  },
-  {
-   "org": "United Association",
-   "leader": "Mark McManus",
-   "birth": 1964,
-   "method": "other",
-   "founded": 1889,
-   "kind": "union",
-   "side": "for",
-   "age": 62.0,
-   "org_age": 137
-  },
-  {
-   "org": "SMART",
-   "leader": "Michael Coleman",
-   "birth": 1966,
-   "method": "age-in-article",
-   "founded": 2011,
-   "kind": "union",
-   "side": "for",
-   "age": 60.0,
-   "org_age": 15
-  },
-  {
-   "org": "Iron Workers",
-   "leader": "Kevin Bryenton",
-   "birth": 1968,
-   "method": "other",
-   "founded": 1896,
-   "kind": "union",
-   "side": "for",
-   "age": 58.0,
-   "org_age": 130
-  },
-  {
-   "org": "Boilermakers",
-   "leader": "Timothy Simmons",
-   "birth": 1980,
-   "method": "other",
-   "founded": 1880,
-   "kind": "union",
-   "side": "for",
-   "age": 46.0,
-   "org_age": 146
-  },
-  {
-   "org": "Utility Workers Union of America",
-   "leader": "James Slevin",
-   "birth": 1968,
-   "method": "other",
-   "founded": 1945,
-   "kind": "union",
-   "side": "for",
-   "age": 58.0,
-   "org_age": 81
-  }
- ],
- "funders": [
-  {
-   "funder": "Bezos Earth Fund",
-   "part": "living",
-   "people": [
-    "Jeff Bezos"
-   ],
-   "age": 62.0,
-   "eldest": 62,
-   "against": 110750000,
-   "for_": 3000000,
-   "share_for": 0.026373626373626374,
-   "total": 113750000,
-   "founded": 2020,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Bloomberg Philanthropies",
-   "part": "living",
-   "people": [
-    "Michael Bloomberg"
-   ],
-   "age": 84.0,
-   "eldest": 84,
-   "against": 59477500,
-   "for_": 3330000,
-   "share_for": 0.053019145802650956,
-   "total": 62807500,
-   "founded": 2006,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Breakthrough Energy",
-   "part": "living",
-   "people": [
-    "Bill Gates"
-   ],
-   "age": 71.0,
-   "eldest": 71,
-   "against": 20372089,
-   "for_": 20337569,
-   "share_for": 0.49957602198475853,
-   "total": 40709658,
-   "founded": 2015,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Arcadia",
-   "part": "living",
-   "people": [
-    "Lisbet Rausing",
-    "Peter Baldwin"
-   ],
-   "age": 68.0,
-   "eldest": 70,
-   "against": 14000000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 14000000,
-   "founded": 2002,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Heising-Simons Foundation",
-   "part": "living",
-   "people": [
-    "Liz Simons"
-   ],
-   "age": 66.0,
-   "eldest": 66,
-   "against": 11535000,
-   "for_": 4150000,
-   "share_for": 0.2645839974497928,
-   "total": 15685000,
-   "founded": 2007,
-   "methods": [
-    "other"
-   ]
-  },
-  {
-   "funder": "Open Philanthropy / Good Ventures",
-   "part": "living",
-   "people": [
-    "Dustin Moskovitz",
-    "Cari Tuna"
-   ],
-   "age": 41.5,
-   "eldest": 42,
-   "against": 0,
-   "for_": 12327660,
-   "share_for": 1.0,
-   "total": 12327660,
-   "founded": 2011,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Sergey Brin Family Foundation",
-   "part": "living",
-   "people": [
-    "Sergey Brin"
-   ],
-   "age": 53.0,
-   "eldest": 53,
-   "against": 10196403,
-   "for_": 6027360,
-   "share_for": 0.3715143028161839,
-   "total": 16223763,
-   "founded": 2014,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Schmidt Family Foundation",
-   "part": "living",
-   "people": [
-    "Eric Schmidt",
-    "Wendy Schmidt"
-   ],
-   "age": 71.0,
-   "eldest": 71,
-   "against": 7870000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 7870000,
-   "founded": 2006,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Sea Change Foundation",
-   "part": "living",
-   "people": [
-    "Nat Simons"
-   ],
-   "age": 60.0,
-   "eldest": 60,
-   "against": 5650000,
-   "for_": 562500,
-   "share_for": 0.09054325955734406,
-   "total": 6212500,
-   "founded": 2006,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Crankstart Foundation",
-   "part": "living",
-   "people": [
-    "Michael Moritz"
-   ],
-   "age": 72.0,
-   "eldest": 72,
-   "against": 5625000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 5625000,
-   "founded": 2000,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Skyline Foundation",
-   "part": "living",
-   "people": [
-    "David Filo"
-   ],
-   "age": 60.0,
-   "eldest": 60,
-   "against": 4000000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 4000000,
-   "founded": 2000,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Pivotal Philanthropies",
-   "part": "living",
-   "people": [
-    "Melinda French Gates"
-   ],
-   "age": 62.0,
-   "eldest": 62,
-   "against": 0,
-   "for_": 4000000,
-   "share_for": 1.0,
-   "total": 4000000,
-   "founded": 2015,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Arnold Ventures and Action Now Initiative",
-   "part": "living",
-   "people": [
-    "John D. Arnold",
-    "Laura Arnold"
-   ],
-   "age": 52.5,
-   "eldest": 53,
-   "against": 220000,
-   "for_": 5477857,
-   "share_for": 0.9613889923878398,
-   "total": 5697857,
-   "founded": 2008,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Open Society Foundations",
-   "part": "living",
-   "people": [
-    "George Soros"
-   ],
-   "age": 96.0,
-   "eldest": 96,
-   "against": 2100000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 2100000,
-   "founded": 1979,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Sue & Edgar Wachenheim Foundation",
-   "part": "living",
-   "people": [
-    "Edgar Wachenheim III"
-   ],
-   "age": 89.0,
-   "eldest": 89,
-   "against": 2000000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 2000000,
-   "founded": 1968,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Waverley Street Foundation",
-   "part": "living",
-   "people": [
-    "Laurene Powell Jobs"
-   ],
-   "age": 63.0,
-   "eldest": 63,
-   "against": 2000000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 2000000,
-   "founded": 2016,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Gates Foundation",
-   "part": "living",
-   "people": [
-    "Bill Gates"
-   ],
-   "age": 71.0,
-   "eldest": 71,
-   "against": 0,
-   "for_": 1999898,
-   "share_for": 1.0,
-   "total": 1999898,
-   "founded": 2000,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "The Merlin Foundation",
-   "part": "living",
-   "people": [
-    "T. A. Barron"
-   ],
-   "age": 74.0,
-   "eldest": 74,
-   "against": 1550000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 1550000,
-   "founded": 1993,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Oak Foundation",
-   "part": "living",
-   "people": [
-    "Alan M. Parker"
-   ],
-   "age": 87.0,
-   "eldest": 87,
-   "against": 1500000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 1500000,
-   "founded": 1983,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "The Kendeda Fund",
-   "part": "living",
-   "people": [
-    "Diana Blank"
-   ],
-   "age": 84.0,
-   "eldest": 84,
-   "against": 1350000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 1350000,
-   "founded": 1993,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Hopper-Dean Foundation",
-   "part": "living",
-   "people": [
-    "Jeff Dean"
-   ],
-   "age": 58.0,
-   "eldest": 58,
-   "against": 1290561,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 1290561,
-   "founded": 2011,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Wyss Foundation",
-   "part": "living",
-   "people": [
-    "Hansj\u00f6rg Wyss"
-   ],
-   "age": 91.0,
-   "eldest": 91,
-   "against": 1000000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 1000000,
-   "founded": 1998,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Arcus Foundation",
-   "part": "living",
-   "people": [
-    "Jon Stryker"
-   ],
-   "age": 68.0,
-   "eldest": 68,
-   "against": 1000000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 1000000,
-   "founded": 2000,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Quadrivium Foundation",
-   "part": "living",
-   "people": [
-    "James Murdoch",
-    "Kathryn Murdoch"
-   ],
-   "age": 54.5,
-   "eldest": 55,
-   "against": 0,
-   "for_": 1000000,
-   "share_for": 1.0,
-   "total": 1000000,
-   "founded": 2014,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Stand Together and the Charles Koch Foundation/Institute",
-   "part": "living",
-   "people": [
-    "Charles Koch"
-   ],
-   "age": 91.0,
-   "eldest": 91,
-   "against": 0,
-   "for_": 210783000,
-   "share_for": 1.0,
-   "total": 210783000,
-   "founded": 1980,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Jeremy and Hannelore Grantham Environmental Trust",
-   "part": "living",
-   "people": [
-    "Jeremy Grantham"
-   ],
-   "age": 88.0,
-   "eldest": 88,
-   "against": 3507139,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 3507139,
-   "founded": 1997,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Barr Foundation",
-   "part": "living",
-   "people": [
-    "Amos Hostetter"
-   ],
-   "age": 89.0,
-   "eldest": 89,
-   "against": 2650000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 2650000,
-   "founded": 1987,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Bobolink Foundation",
-   "part": "living",
-   "people": [
-    "Henry \"Hank\" Paulson",
-    "Wendy Paulson",
-    "Merritt Paulson"
-   ],
-   "age": 70.66666666666667,
-   "eldest": 80,
-   "against": 2125000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 2125000,
-   "founded": 1985,
-   "methods": [
-    "other",
-    "stated"
-   ]
-  },
-  {
-   "funder": "The Marcus Foundation",
-   "part": "living",
-   "people": [
-    "Bernie Marcus"
-   ],
-   "age": 97.0,
-   "eldest": 97,
-   "against": 0,
-   "for_": 1050000,
-   "share_for": 1.0,
-   "total": 1050000,
-   "founded": 1989,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "2040 Foundation",
-   "part": "living",
-   "people": [
-    "Jay Faison"
-   ],
-   "age": 59.0,
-   "eldest": 59,
-   "against": 0,
-   "for_": 8765592,
-   "share_for": 1.0,
-   "total": 8765592,
-   "founded": 2014,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Climate Imperative Foundation",
-   "part": "living",
-   "people": [
-    "John Doerr",
-    "Laurene Powell Jobs"
-   ],
-   "age": 69.0,
-   "eldest": 75,
-   "against": 42455399,
-   "for_": 10477000,
-   "share_for": 0.19793170530585624,
-   "total": 52932399,
-   "founded": 2020,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Cabin Road Foundation",
-   "part": "living",
-   "people": [
-    "Anne Grousbeck Matta"
-   ],
-   "age": 60.0,
-   "eldest": 60,
-   "against": 10000000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 10000000,
-   "founded": 2011,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Fernwood Group Fund",
-   "part": "living",
-   "people": [
-    "Michael Bloomberg"
-   ],
-   "age": 84.0,
-   "eldest": 84,
-   "against": 6065000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 6065000,
-   "founded": 2017,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Sarah Ketterer Family Foundation",
-   "part": "living",
-   "people": [
-    "Sarah Ketterer"
-   ],
-   "age": 65.0,
-   "eldest": 65,
-   "against": 0,
-   "for_": 700000,
-   "share_for": 1.0,
-   "total": 700000,
-   "founded": 2022,
-   "methods": [
-    "age-in-article"
-   ]
-  },
-  {
-   "funder": "Benificus Foundation",
-   "part": "living",
-   "people": [
-    "John Doerr"
-   ],
-   "age": 75.0,
-   "eldest": 75,
-   "against": 0,
-   "for_": 762663,
-   "share_for": 1.0,
-   "total": 762663,
-   "founded": 1997,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Buntrock Foundation for Leadership",
-   "part": "living",
-   "people": [
-    "Dean Buntrock"
-   ],
-   "age": 95.0,
-   "eldest": 95,
-   "against": 0,
-   "for_": 500000,
-   "share_for": 1.0,
-   "total": 500000,
-   "founded": 2017,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "The Libra Foundation",
-   "part": "living",
-   "people": [
-    "Nicholas J. Pritzker"
-   ],
-   "age": 81.0,
-   "eldest": 81,
-   "against": 500000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 500000,
-   "founded": 2002,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "128 Collective Foundation",
-   "part": "living",
-   "people": [
-    "Tom Preston-Werner"
-   ],
-   "age": 47.0,
-   "eldest": 47,
-   "against": 0,
-   "for_": 200000,
-   "share_for": 1.0,
-   "total": 200000,
-   "founded": 2019,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "LL Green from Garbage",
-   "part": "living",
-   "people": [
-    "Chris Larsen"
-   ],
-   "age": 66.0,
-   "eldest": 66,
-   "against": 0,
-   "for_": 900000,
-   "share_for": 1.0,
-   "total": 900000,
-   "founded": 2023,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "William and Flora Hewlett Foundation",
-   "part": "legacy",
-   "people": [
-    "Amber D. Miller"
-   ],
-   "age": 55.0,
-   "eldest": 55,
-   "against": 13050000,
-   "for_": 18550327,
-   "share_for": 0.5870295899153195,
-   "total": 31600327,
-   "founded": 1966,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "MacArthur Foundation",
-   "part": "legacy",
-   "people": [
-    "John Palfrey"
-   ],
-   "age": 54.0,
-   "eldest": 54,
-   "against": 20700000,
-   "for_": 7775000,
-   "share_for": 0.2730465320456541,
-   "total": 28475000,
-   "founded": 1970,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Annenberg Foundation",
-   "part": "legacy",
-   "people": [
-    "Lauren Bon"
-   ],
-   "age": 64.0,
-   "eldest": 64,
-   "against": 25000000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 25000000,
-   "founded": 1989,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Ford Foundation",
-   "part": "legacy",
-   "people": [
-    "Heather Gerken"
-   ],
-   "age": 57.0,
-   "eldest": 57,
-   "against": 13430000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 13430000,
-   "founded": 1936,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Robert Wood Johnson Foundation",
-   "part": "legacy",
-   "people": [
-    "Richard E. Besser"
-   ],
-   "age": 67.0,
-   "eldest": 67,
-   "against": 11436000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 11436000,
-   "founded": 1936,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "The Pew Charitable Trusts",
-   "part": "legacy",
-   "people": [
-    "Susan K. Urahn"
-   ],
-   "age": 73.0,
-   "eldest": 73,
-   "against": 0,
-   "for_": 9403589,
-   "share_for": 1.0,
-   "total": 9403589,
-   "founded": 1948,
-   "methods": [
-    "age-in-article"
-   ]
-  },
-  {
-   "funder": "Kresge Foundation",
-   "part": "legacy",
-   "people": [
-    "Rip Rapson"
-   ],
-   "age": 74.0,
-   "eldest": 74,
-   "against": 3340000,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 3340000,
-   "founded": 1924,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "John S. and James L. Knight Foundation",
-   "part": "legacy",
-   "people": [
-    "Maribel P\u00e9rez Wadsworth"
-   ],
-   "age": 53.0,
-   "eldest": 53,
-   "against": 0,
-   "for_": 1800000,
-   "share_for": 1.0,
-   "total": 1800000,
-   "founded": 1950,
-   "methods": [
-    "age-in-article"
-   ]
-  },
-  {
-   "funder": "Lynde and Harry Bradley Foundation",
-   "part": "legacy",
-   "people": [
-    "Richard W. Graber"
-   ],
-   "age": 70.0,
-   "eldest": 70,
-   "against": 0,
-   "for_": 1095000,
-   "share_for": 1.0,
-   "total": 1095000,
-   "founded": 1942,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "The Rockefeller Foundation",
-   "part": "legacy",
-   "people": [
-    "Rajiv Shah"
-   ],
-   "age": 53.0,
-   "eldest": 53,
-   "against": 0,
-   "for_": 1000000,
-   "share_for": 1.0,
-   "total": 1000000,
-   "founded": 1913,
-   "methods": [
-    "stated"
-   ]
-  },
-  {
-   "funder": "Charles Stewart Mott Foundation",
-   "part": "legacy",
-   "people": [
-    "Ridgway White"
-   ],
-   "age": 46.0,
-   "eldest": 46,
-   "against": 0,
-   "for_": 360000,
-   "share_for": 1.0,
-   "total": 360000,
-   "founded": 1926,
-   "methods": [
-    "ba-year"
-   ]
-  }
- ]
+ "scrubbed": "Statistics on the ages of named people are removed from the public copy."
 }

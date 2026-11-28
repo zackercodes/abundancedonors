@@ -46,6 +46,8 @@ def main():
     for f in sorted(glob.glob('research/baaja-tracker-*.json')):
         t = json.load(open(f))
         for b, x in t['members'].items():
+            # Left out: the tracker places them only by caucus membership or a repost, not a statement of their own (Zack, 2026-11-28).
+            if b in ('B000490', 'G000583', 'C001063', 'H001047'): continue
             if x['chamber'] != 'house' or x['state'] == 'CA' or x['position'] not in ('supports', 'opposes'): continue
             TRK[b] = dict(x, url=t['source'] + '/' + x['slug'], fetched=t['fetched'])
     both = set(FOR) & set(AGAINST)

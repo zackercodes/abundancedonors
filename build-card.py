@@ -12,8 +12,8 @@ im = Image.new('RGB', (W, H), '#0f1318'); d = ImageDraw.Draw(im)
 head = 'Thank you for the hard work on BAAJA'; sz = 64
 while d.textlength(head, font=font(sz, B)) > W - 128 * S: sz -= 1
 d.text((64 * S, 54 * S), head, font=font(sz, B), fill='#ffffff')
-F = [('H001090', 'Josh Harder'), ('G000605', 'Adam Gray'), ('W000830', 'George Whitesides'), ('P000608', 'Scott Peters')]
-D = 210 * S; gap = (W - 2 * 64 * S - 4 * D) // 3; y = 190 * S
+F = [('H001090', 'Josh Harder'), ('G000605', 'Adam Gray'), ('P000608', 'Scott Peters')]
+D = 210 * S; gap = min((W - 2 * 64 * S - len(F) * D) // max(1, len(F) - 1), 90 * S); y = 190 * S
 for i, (bid, nm) in enumerate(F):
     x = 64 * S + i * (D + gap)
     f = Image.open('public/faces/%s.jpg' % bid).convert('RGB'); w, h = f.size; f = f.crop((0, 0, w, w)).resize((D, D), Image.LANCZOS)

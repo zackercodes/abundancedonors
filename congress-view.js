@@ -156,9 +156,11 @@
     senG.append('text').attr('class', 'lab').attr('text-anchor', 'middle').attr('y', (d) => rOf(d) + 3).style('fill', 'var(--fg)').style('font-size', '10px').text('Sen');
     verdictEl.hidden = !verdictEl.textContent;
     // Mousing over a small face enlarges it, in full colour and from the full-size portrait, with the name under it.
-    const ZMAX = 26, unzoom = () => svg.selectAll('g.zoom').remove();
+    let zd = null; const ZMAX = 26, unzoom = () => { zd = null; svg.selectAll('g.zoom').remove(); };
     const zoom = (d) => {
-      unzoom(); const r = rOf(d); if (phone || r >= ZMAX) return;
+      // Already showing this face: leave it, so the grow animation does not restart.
+      if (zd === d && !svg.select('g.zoom').empty()) return;
+      unzoom(); const r = rOf(d); if (phone || r >= ZMAX) return; zd = d;
       const Z = Math.min(40, Math.max(30, r * 2.4)), x = Math.max(Z + 4, Math.min(VW - Z - 4, d.x)), y = Math.max(Z + 4, Math.min(VH - Z - 4, d.y)), under = y + Z + 34 <= VH;
       const z = svg.append('g').attr('class', 'zoom').attr('transform', 'translate(' + x + ',' + y + ')'), zi = z.append('g').attr('class', 'zin');
       zi.append('clipPath').attr('id', 'face-clip-zoom').append('circle').attr('r', Z);
@@ -169,9 +171,13 @@
       z.append('text').attr('text-anchor', 'middle').attr('x', tx).attr('y', under ? Z + 17 : -Z - 22).text(d.name);
       z.append('text').attr('class', 'zs').attr('text-anchor', 'middle').attr('x', tx).attr('y', under ? Z + 31 : -Z - 8).text(seat(d) + ' · ' + POS[d.pos]);
     };
-    g.on('pointerenter focus', (ev, d) => { hover(d); if (ev.pointerType !== 'touch') zoom(d); })
-     .on('pointerleave blur', unzoom)
-     .on('click', function (ev, d) { unzoom(); hover(d); open(d, this); })
+    // A click also focuses the face; only keyboard focus (focus-visible) should enlarge it, or the zoom flickers off and on.
+    const kb = (el) => { try { return el.matches(':focus-visible'); } catch (e) { return false; } };
+    g.on('pointerenter', (ev, d) => { hover(d); if (ev.pointerType !== 'touch') zoom(d); })
+     .on('focus', function (ev, d) { hover(d); if (kb(this)) zoom(d); })
+     .on('pointerleave', unzoom)
+     .on('blur', function (ev, d) { if (zd === d && !this.matches(':hover')) unzoom(); })
+     .on('click', function (ev, d) { hover(d); open(d, this); })
      .on('keydown', function (ev, d) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(d, this); } });
     if (more) { const mg = svg.append('g').attr('class', 'd-more').attr('tabindex', 0).attr('role', 'button').style('cursor', 'pointer').on('click', () => { state.all = true; drawD(); }).on('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); state.all = true; drawD(); } }); mg.append('rect').attr('x', 1).attr('y', more.y).attr('width', VW - 2).attr('height', 30).attr('rx', 15).attr('fill', 'none').attr('stroke', 'var(--line)'); mg.append('text').attr('x', VW / 2).attr('y', more.y + 20).attr('text-anchor', 'middle').style('font-size', '13px').style('font-weight', 600).text('Show all ' + more.n); }
     // House only: one bar of every member who can vote, against from the left and for from the right, with the line a side must reach.

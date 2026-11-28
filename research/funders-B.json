@@ -1,0 +1,461 @@
+{
+  "funders": {
+    "Open Philanthropy": {
+      "about": "Open Philanthropy is a grant advising and funding organization that was renamed Coefficient Giving in November 2025. Its main funder is Good Ventures, the foundation of Dustin Moskovitz and Cari Tuna, and it is based in San Francisco.",
+      "size": "It directed over $650 million in grants in 2024 and more than $4 billion in total as of June 2025, according to its Wikipedia entry.",
+      "hq": "San Francisco, CA",
+      "programs": [
+        {
+          "name": "Abundance & Growth Fund",
+          "focus": "Launched in 2025 with $120 million over three years to speed up economic growth and scientific and technological progress, mainly in the United States, including housing reform, innovation policy and energy abundance.",
+          "url": "https://coefficientgiving.org/funds/abundance-and-growth/"
+        }
+      ],
+      "people": [
+        {
+          "name": "Alexander Berger",
+          "title": "Chief Executive Officer",
+          "url": "https://en.wikipedia.org/wiki/Coefficient_Giving"
+        },
+        {
+          "name": "Matt Clancy",
+          "title": "Program Director, Abundance and Growth Fund",
+          "url": "https://www.longtermwiki.com/resources/sid_DHUYimX3Ro"
+        },
+        {
+          "name": "Alex Armlovich",
+          "title": "Program Officer, Abundance and Growth Fund",
+          "url": "https://www.longtermwiki.com/resources/sid_DHUYimX3Ro"
+        }
+      ],
+      "stance": "The Abundance and Growth Fund lists energy abundance as a focus area and says it supports policy ideas that make it easier to build the infrastructure underlying abundant clean energy. No statement on the BAAJA bill was found.",
+      "stance_source": "https://www.longtermwiki.com/resources/sid_DHUYimX3Ro",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Coefficient_Giving",
+        "https://www.longtermwiki.com/resources/sid_DHUYimX3Ro",
+        "https://www.goodventures.org/our-portfolio/grantmaking-approach/"
+      ]
+    },
+    "Arnold Ventures": {
+      "about": "Arnold Ventures is the philanthropy of Laura and John Arnold, who are its co-founders and co-chairs. It is headquartered in Houston with offices in New York and Washington, D.C.",
+      "size": "The Laura and John Arnold Foundation reported total assets of $4.77 billion and charitable disbursements of $194 million for 2024 (Form 990-PF data on ProPublica).",
+      "hq": "Houston, TX",
+      "programs": [
+        {
+          "name": "Infrastructure",
+          "focus": "Covers housing, transportation and energy, with the aim of helping the country build infrastructure faster and at lower cost; it includes a dedicated energy and permitting portfolio.",
+          "url": "https://www.arnoldventures.org/work/infrastructure"
+        }
+      ],
+      "people": [
+        {
+          "name": "Laura and John Arnold",
+          "title": "Co-Founders and Co-Chairs",
+          "url": "https://www.arnoldventures.org/people"
+        },
+        {
+          "name": "Kelli Rhee",
+          "title": "President & CEO",
+          "url": "https://www.arnoldventures.org/people"
+        },
+        {
+          "name": "Charlie Anderson",
+          "title": "Executive Vice President for Infrastructure",
+          "url": "https://www.arnoldventures.org/people/charlie-anderson"
+        },
+        {
+          "name": "Daniel Schory",
+          "title": "Vice President of Infrastructure, Energy and Permitting",
+          "url": "https://www.arnoldventures.org/people/daniel-schory"
+        }
+      ],
+      "stance": "Arnold Ventures publicly supports the BAAJA bill. On September 30, 2026 John Arnold called it \"the most important affordability legislation in a generation\", and on November 19, 2026 he welcomed its Senate passage and urged the House to pass it.",
+      "stance_source": "https://www.arnoldventures.org/newsroom/arnold-ventures-statement-on-senate-passage-of-the-bipartisan-american-affordability-and-jobs-act",
+      "sources": [
+        "https://www.arnoldventures.org/work/infrastructure",
+        "https://www.arnoldventures.org/about",
+        "https://www.arnoldventures.org/people",
+        "https://www.arnoldventures.org/people/daniel-schory",
+        "https://www.arnoldventures.org/people/charlie-anderson",
+        "https://www.arnoldventures.org/newsroom",
+        "https://www.arnoldventures.org/newsroom/arnold-ventures-statement-on-the-senate-bipartisan-american-affordability-and-jobs-act",
+        "https://www.arnoldventures.org/newsroom/pass-baaja-the-landmark-affordability-legislation",
+        "https://www.arnoldventures.org/newsroom/arnold-ventures-statement-on-senate-passage-of-the-bipartisan-american-affordability-and-jobs-act",
+        "https://arnoldventures.org/newsroom/arnold-ventures-america-needs-bipartisan-energy-permitting-reform-now",
+        "https://projects.propublica.org/nonprofits/organizations/263241764"
+      ]
+    },
+    "Gates Foundation": {
+      "about": "The Gates Foundation is a private foundation based in Seattle, funded mainly by Bill Gates, Melinda French Gates and Warren Buffett. Breakthrough Energy is a separate group of organizations that Bill Gates founded in 2015 and that is based in Kirkland, Washington; the foundation's own fact sheet does not list it as a foundation program.",
+      "size": "The foundation trust endowment was $89 billion as of December 31, 2025, and total 2025 charitable support was $8.47 billion, per the foundation's fact sheet.",
+      "hq": "Seattle, WA",
+      "programs": [
+        {
+          "name": "Agricultural Development",
+          "focus": "Supports farmers and governments in sub-Saharan Africa and South Asia, including work to help farming adapt to climate change.",
+          "url": "https://www.gatesfoundation.org/our-work/programs/global-growth-and-opportunity/agricultural-development"
+        }
+      ],
+      "people": [
+        {
+          "name": "Bill Gates",
+          "title": "Governing Board Chair",
+          "url": "https://www.gatesfoundation.org/about/foundation-fact-sheet"
+        },
+        {
+          "name": "Mark Suzman",
+          "title": "Chief Executive Officer",
+          "url": "https://www.gatesfoundation.org/about/foundation-fact-sheet"
+        },
+        {
+          "name": "Hari Menon",
+          "title": "President, Global Growth & Opportunity",
+          "url": "https://www.gatesfoundation.org/about/foundation-fact-sheet"
+        },
+        {
+          "name": "Martien Van Nieuwkoop",
+          "title": "Director, Agricultural Development",
+          "url": "https://www.gatesfoundation.org/our-work/programs/global-growth-and-opportunity/agricultural-development"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.gatesfoundation.org/about/foundation-fact-sheet",
+        "https://www.gatesfoundation.org/our-work/programs/global-growth-and-opportunity/agricultural-development",
+        "https://www.gatesfoundation.org/ideas/media-center/press-releases/2025/05/25th-anniversary-announcement",
+        "https://en.wikipedia.org/wiki/Gates_Foundation",
+        "https://en.wikipedia.org/wiki/Breakthrough_Energy"
+      ]
+    },
+    "Breakthrough Energy Action": {
+      "about": "Breakthrough Energy Action Inc is a nonprofit registered in Kirkland, Washington, and is part of Breakthrough Energy, the group of clean energy organizations Bill Gates founded in 2015. It is a separate legal entity from Breakthrough Energy Foundation but its tax filings list the same officers.",
+      "size": "It reported revenue of $4.7 million, expenses of $32.2 million and total assets of $24.5 million for 2024 (Form 990 data on ProPublica).",
+      "hq": "Kirkland, WA",
+      "programs": [],
+      "people": [
+        {
+          "name": "Bill Gates",
+          "title": "Founder, Breakthrough Energy",
+          "url": "https://www.breakthroughenergy.org/"
+        },
+        {
+          "name": "Rodi Guidero",
+          "title": "Managing Director (2024 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/853694865"
+        },
+        {
+          "name": "Michael Boots",
+          "title": "EVP (2024 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/853694865"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://projects.propublica.org/nonprofits/organizations/853694865",
+        "https://www.breakthroughenergy.org/",
+        "https://www.breakthroughenergy.org/who-we-are/",
+        "https://en.wikipedia.org/wiki/Breakthrough_Energy",
+        "https://www.geekwire.com/2025/report-bill-gates-breakthrough-energy-cuts-climate-policy-team-and-partnership-support/"
+      ]
+    },
+    "Breakthrough Energy Foundation": {
+      "about": "Breakthrough Energy Foundation is a nonprofit registered in Kirkland, Washington, and is the grantmaking charity within Breakthrough Energy, which Bill Gates founded in 2015. In March 2025 Breakthrough Energy cut its U.S. and European climate policy teams and said it would focus on its venture, Catalyst and Fellows programs.",
+      "size": "It reported revenue of $32.5 million, expenses of $109.3 million and total assets of $75.2 million for 2024 (Form 990 data on ProPublica).",
+      "hq": "Kirkland, WA",
+      "programs": [],
+      "people": [
+        {
+          "name": "Bill Gates",
+          "title": "Founder, Breakthrough Energy",
+          "url": "https://www.breakthroughenergy.org/"
+        },
+        {
+          "name": "Rodi Guidero",
+          "title": "Managing Director (2024 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/853672460"
+        },
+        {
+          "name": "Michael Boots",
+          "title": "EVP (2024 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/853672460"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://projects.propublica.org/nonprofits/organizations/853672460",
+        "https://www.breakthroughenergy.org/",
+        "https://www.breakthroughenergy.org/who-we-are/",
+        "https://en.wikipedia.org/wiki/Breakthrough_Energy",
+        "https://www.geekwire.com/2025/report-bill-gates-breakthrough-energy-cuts-climate-policy-team-and-partnership-support/"
+      ]
+    },
+    "Sixteen Thirty Fund": {
+      "about": "Sixteen Thirty Fund is a 501(c)(4) nonprofit in Washington, DC that hosts advocacy projects as a fiscal sponsor and makes grants. It passes along money from donors who are mostly not named, and it has been administered by the consulting firm Arabella Advisors, which was rebranded as Sunflower Services in November 2025.",
+      "size": "It reported revenue of $282 million, expenses of $311 million and total assets of $107 million for 2024 (Form 990 data on ProPublica).",
+      "hq": "Washington, DC",
+      "programs": [],
+      "people": [
+        {
+          "name": "Amy Kurtz",
+          "title": "President (2024 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/264486735"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://projects.propublica.org/nonprofits/organizations/264486735",
+        "https://en.wikipedia.org/wiki/Sixteen_Thirty_Fund",
+        "https://en.wikipedia.org/wiki/Arabella_Advisors",
+        "https://www.influencewatch.org/non-profit/sixteen-thirty-fund/"
+      ]
+    },
+    "New Venture Fund": {
+      "about": "New Venture Fund is a 501(c)(3) nonprofit in Washington, DC that houses other groups' projects as a fiscal sponsor, so it is legally the grantee for money given to those projects. It passes along money from donors who are mostly not named on its site, and it has been affiliated with Arabella Advisors, now Sunflower Services, for management.",
+      "size": "It reported revenue of $662 million, expenses of $723 million and total assets of $625 million for 2024 (Form 990 data on ProPublica); its own report says it made nearly $600 million in grants in 2023.",
+      "hq": "Washington, DC",
+      "programs": [
+        {
+          "name": "Environment projects",
+          "focus": "Hosted projects on conservation, climate and energy in the U.S. and abroad, including alternative energy and reducing fossil fuel use.",
+          "url": "https://newventurefund.org/sample-projects/environment/"
+        }
+      ],
+      "people": [
+        {
+          "name": "Lee Bodner",
+          "title": "President",
+          "url": "https://newventurefund.org/who-we-are/leadership-team/"
+        },
+        {
+          "name": "Janna Freed",
+          "title": "General Counsel",
+          "url": "https://newventurefund.org/who-we-are/leadership-team/"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://newventurefund.org/",
+        "https://newventurefund.org/who-we-are/leadership-team/",
+        "https://newventurefund.org/who-we-are/faq/",
+        "https://newventurefund.org/how-we-work/reports/",
+        "https://newventurefund.org/sample-projects/environment/",
+        "https://projects.propublica.org/nonprofits/organizations/205806345",
+        "https://en.wikipedia.org/wiki/Arabella_Advisors",
+        "https://www.influencewatch.org/non-profit/sixteen-thirty-fund/"
+      ]
+    },
+    "Fund for a Better Future": {
+      "about": "Fund for a Better Future is a 501(c)(4) social welfare nonprofit in Sacramento, created in 2016, that makes grants to advocacy groups on behalf of donors. It passes along money from donors who are mostly not named, and it works with Resources Legacy Fund, a 501(c)(3) charity that InfluenceWatch reports provides its staff and office space.",
+      "size": "It reported revenue of $7.7 million, expenses of $14.2 million and total assets of $14.1 million for 2024, down from revenue of $41.7 million in 2023 (Form 990 data on ProPublica and InfluenceWatch).",
+      "hq": "Sacramento, CA",
+      "programs": [
+        {
+          "name": "Climate Action",
+          "focus": "One of the focus areas listed on its site; past grants went to climate advocacy groups such as Climate Power and the League of Conservation Voters.",
+          "url": "https://www.fundforabetterfuture.org/"
+        },
+        {
+          "name": "Environmental Protection",
+          "focus": "One of the focus areas listed on its site, alongside election integrity, healthcare and other issues.",
+          "url": "https://www.fundforabetterfuture.org/"
+        }
+      ],
+      "people": [
+        {
+          "name": "Matthew Armsby",
+          "title": "Vice President & Interim President from October 2024 (2024 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/812319758"
+        },
+        {
+          "name": "Jason Burnett",
+          "title": "Board Chair (2024 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/812319758"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.fundforabetterfuture.org/",
+        "https://projects.propublica.org/nonprofits/organizations/812319758",
+        "https://www.influencewatch.org/non-profit/fund-for-a-better-future/"
+      ]
+    },
+    "Crankstart Foundation": {
+      "about": "Crankstart is the family foundation of venture capitalist Michael Moritz and Harriet Heyman, who are listed as its officers. Its site describes it as based in San Francisco, and its tax filings list San Jose.",
+      "size": "It reported total assets of $4.39 billion and charitable disbursements of $206 million for 2024 (Form 990-PF data on ProPublica).",
+      "hq": "San Francisco, CA (tax filings list San Jose, CA)",
+      "programs": [
+        {
+          "name": "Environment",
+          "focus": "Supports work that speeds the shift to clean energy and that restores and protects ecosystems.",
+          "url": "https://crankstart.org/programs"
+        }
+      ],
+      "people": [
+        {
+          "name": "Michael Moritz",
+          "title": "Officer and founder (2024 tax filing lists him as Chief Executive Officer)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/943377099"
+        },
+        {
+          "name": "Melissa Narula",
+          "title": "CEO (2024 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/943377099"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://crankstart.org/",
+        "https://crankstart.org/programs",
+        "https://projects.propublica.org/nonprofits/organizations/943377099"
+      ]
+    },
+    "Sandler Foundation": {
+      "about": "The Sandler Foundation was formed in 1991 by Herb and Marion Sandler, the former co-CEOs of Golden West Financial, and is based in San Francisco. It describes itself as a spend-down foundation in its final years.",
+      "size": "For the fiscal year ending June 2025 it reported expenses of $356 million and total assets of $252 million (Form 990 data on ProPublica).",
+      "hq": "San Francisco, CA",
+      "programs": [
+        {
+          "name": "Environment",
+          "focus": "One of six focus areas on its site; it says it has funded efforts to preserve clean air and water and create clean energy jobs.",
+          "url": "https://www.sandlerfoundation.org/"
+        }
+      ],
+      "people": [
+        {
+          "name": "Steve Daetz",
+          "title": "President (fiscal 2025 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/943147856"
+        },
+        {
+          "name": "Sergio Knaebel",
+          "title": "Grants Director (fiscal 2025 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/943147856"
+        },
+        {
+          "name": "James Sandler",
+          "title": "Board Chair (fiscal 2025 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/943147856"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.sandlerfoundation.org/",
+        "https://projects.propublica.org/nonprofits/organizations/943147856",
+        "https://en.wikipedia.org/wiki/Sandler_Foundation"
+      ]
+    },
+    "Skyline Foundation": {
+      "about": "Skyline Foundation was created in 2000 by Angela and David Filo with wealth from the internet company Yahoo, and was known as Yellow Chair Foundation before June 2023. Its tax filings list Palo Alto, California.",
+      "size": "It says it funded $101 million to 207 grantees in 2025, and it reported total assets of $1.26 billion for 2024 (its own site; Form 990-PF data on ProPublica).",
+      "hq": "Palo Alto, CA",
+      "programs": [
+        {
+          "name": "Climate Solutions",
+          "focus": "Funds work to defend and pass policies toward 100% clean energy, back new climate technologies, protect clean air and water, and build organized power in affected communities.",
+          "url": "https://skylinefoundation.org/programs/#climate-solutions"
+        }
+      ],
+      "people": [
+        {
+          "name": "Angie Chen",
+          "title": "Executive Director",
+          "url": "https://skylinefoundation.org/about/"
+        },
+        {
+          "name": "Shereen D'Souza",
+          "title": "Senior Program Officer, Climate Solutions",
+          "url": "https://skylinefoundation.org/about/"
+        },
+        {
+          "name": "Raquel Donoso",
+          "title": "Senior Program Officer, Equity in Education & Director of Programs",
+          "url": "https://skylinefoundation.org/about/"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.skylinefoundation.org/",
+        "https://skylinefoundation.org/about/",
+        "https://skylinefoundation.org/programs/",
+        "https://projects.propublica.org/nonprofits/organizations/943380194"
+      ]
+    },
+    "Schmidt Family Foundation": {
+      "about": "The Schmidt Family Foundation was started in 2006 by Eric Schmidt, the former Google CEO, and Wendy Schmidt, who is its president. Its tax filings list Palo Alto, California, and The 11th Hour Project is its main grantmaking program.",
+      "size": "It reported total assets of $1.99 billion and charitable disbursements of $201 million for 2024 (Form 990-PF data on ProPublica).",
+      "hq": "Palo Alto, CA",
+      "programs": [
+        {
+          "name": "The 11th Hour Project: Energy",
+          "focus": "Funds U.S. groups that resist oil and gas development and that work toward a clean and equitable energy system.",
+          "url": "https://11thhourproject.org/energy/"
+        },
+        {
+          "name": "The 11th Hour Project: Minerals + Materials",
+          "focus": "Works to protect communities and ecosystems from transition mineral mining, plastic production and waste.",
+          "url": "https://11thhourproject.org/minerals-and-materials/"
+        }
+      ],
+      "people": [
+        {
+          "name": "Wendy Schmidt",
+          "title": "President",
+          "url": "https://tsffoundation.org/about/"
+        },
+        {
+          "name": "Joseph Sciortino",
+          "title": "Executive Director (2024 tax filing)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/204170342"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://tsffoundation.org/",
+        "https://tsffoundation.org/about/",
+        "https://11thhourproject.org/",
+        "https://11thhourproject.org/about/",
+        "https://11thhourproject.org/energy/",
+        "https://projects.propublica.org/nonprofits/organizations/204170342"
+      ]
+    },
+    "Freedom Together Foundation": {
+      "about": "Freedom Together Foundation is a private foundation in New York that began as The JPB Foundation, founded in 2012 by Barbara Picower, and took its current name in 2024. Its site now lists five program areas focused on democracy and organizing, and none of them is an environment program, though its 2024 tax filing still listed a senior vice president for environment.",
+      "size": "It reported total assets of $3.36 billion and charitable disbursements of $495 million for 2024 (Form 990-PF data on ProPublica).",
+      "hq": "New York, NY",
+      "programs": [],
+      "people": [
+        {
+          "name": "Deepak Bhargava",
+          "title": "President",
+          "url": "https://www.freedomtogether.org/who-we-are/"
+        },
+        {
+          "name": "Dana Bourland",
+          "title": "SVP, Environment (2024 tax filing; not confirmed as current)",
+          "url": "https://projects.propublica.org/nonprofits/organizations/900747216"
+        }
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.freedomtogether.org/",
+        "https://www.freedomtogether.org/who-we-are/",
+        "https://www.freedomtogether.org/what-we-do/",
+        "https://www.freedomtogether.org/community-and-worker-power/",
+        "https://www.freedomtogether.org/movement-infrastructure-and-explorations/",
+        "https://projects.propublica.org/nonprofits/organizations/900747216",
+        "https://www.influencewatch.org/non-profit/freedom-together-foundation/"
+      ]
+    }
+  }
+}

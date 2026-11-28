@@ -1,0 +1,586 @@
+{
+  "funders": {
+    "Oak Foundation": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "Alan M. Parker",
+          "made": "Early shareholder in the duty-free retailer DFS Group",
+          "status": "living"
+        },
+        {
+          "name": "Jette Parker",
+          "made": "Wife of Alan Parker",
+          "status": "not checked"
+        }
+      ],
+      "where": "Geneva, Switzerland (as of 2014)",
+      "note": "Founded in 1983 by Alan Parker, who made his fortune as a major shareholder in DFS duty-free shops; Wikipedia lists him as living, born 1939.",
+      "source": "https://en.wikipedia.org/wiki/Alan_Parker_(businessman)"
+    },
+    "Sally Mead Hands Foundation": {
+      "category": "unknown",
+      "donors": [
+        {
+          "name": "Sally Mead Hands",
+          "made": "Not stated in the filing",
+          "status": "unknown"
+        }
+      ],
+      "where": null,
+      "note": "A family foundation run by members of the Hands family (John L. Hands Jr. is president); the public filing does not say who gave the money or whether Sally Mead Hands is alive.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/320263007"
+    },
+    "The Kendeda Fund": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "Diana Blank",
+          "made": "Former wife of Home Depot co-founder Arthur Blank; the fund was built largely on Home Depot stock",
+          "status": "living"
+        }
+      ],
+      "where": null,
+      "note": "Diana Blank's fund gave away more than $1 billion and closed at the end of 2023, so it no longer makes grants.",
+      "source": "https://en.wikipedia.org/wiki/Diana_Blank"
+    },
+    "Hopper-Dean Foundation": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "Jeff Dean",
+          "made": "Longtime Google engineer and AI chief, at Google since 1999",
+          "status": "living"
+        },
+        {
+          "name": "Heidi Hopper",
+          "made": "Wife of Jeff Dean; listed as the foundation's CEO in its 2024 filing",
+          "status": "living"
+        }
+      ],
+      "where": null,
+      "note": "The family foundation of Google engineer Jeff Dean and his wife Heidi Hopper, who run it themselves; the foundation is in Menlo Park, California, but no source opened states where the couple live.",
+      "source": "https://en.wikipedia.org/wiki/Jeff_Dean"
+    },
+    "W.K. Kellogg Foundation": {
+      "category": "legacy",
+      "donors": [
+        {
+          "name": "W. K. Kellogg",
+          "made": "Founder of the Kellogg cereal company",
+          "status": "died 1951"
+        }
+      ],
+      "where": null,
+      "note": "Set up in 1930 by the cereal maker, who died in 1951; a board and staff decide the giving.",
+      "source": "https://en.wikipedia.org/wiki/W._K._Kellogg"
+    },
+    "Global Village Charitable Trust": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "Daniel R. Lewis",
+          "made": "Brother of the late Progressive Insurance chief Peter B. Lewis; how he made his own money is not stated",
+          "status": "living"
+        }
+      ],
+      "where": null,
+      "note": "A private foundation whose trustee is Daniel R. Lewis; he is listed as trustee in the filing made in May 2026, and the trust is in Coral Gables, Florida.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/341757652"
+    },
+    "Big Tent Project Fund": {
+      "category": "pass-through",
+      "donors": [],
+      "where": null,
+      "note": "A political nonprofit that took in $12.2 million in 2020 and does not name its donors; its only listed officer is Jonathan Kott.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/844700775"
+    },
+    "Advocacy Action Fund": {
+      "category": "pass-through",
+      "donors": [
+        {
+          "name": "Atlantic Philanthropies",
+          "made": "Foundation that provided the founding money",
+          "status": "organization"
+        },
+        {
+          "name": "Eric and Wendy Schmidt",
+          "made": "Former Google chief executive and his wife; reported $500,000 gift",
+          "status": "not checked"
+        }
+      ],
+      "where": null,
+      "note": "A grantmaking political nonprofit formed in 2014 with money from Atlantic Philanthropies; most of its other donors are not broken out.",
+      "source": "https://www.influencewatch.org/non-profit/advocacy-action-fund/"
+    },
+    "Park Foundation": {
+      "category": "legacy",
+      "donors": [
+        {
+          "name": "Roy H. Park",
+          "made": "Duncan Hines packaged foods, then radio, television and newspapers",
+          "status": "died 1993"
+        }
+      ],
+      "where": null,
+      "note": "Roy Park died in 1993; his daughter Adelaide Park Gomer chairs the board, so it is a family foundation run by descendants.",
+      "source": "https://en.wikipedia.org/wiki/Roy_H._Park"
+    },
+    "Arcus Foundation": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "Jon Stryker",
+          "made": "Heir to the Stryker medical equipment fortune",
+          "status": "living"
+        }
+      ],
+      "where": "New York, NY",
+      "note": "Founded and led by Jon Stryker, grandson of the founder of Stryker Corporation, who lives in New York.",
+      "source": "https://en.wikipedia.org/wiki/Jon_Stryker"
+    },
+    "Foundation to Promote Open Society": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "George Soros",
+          "made": "Hedge fund manager",
+          "status": "living"
+        }
+      ],
+      "where": null,
+      "note": "One of the main grantmaking arms of George Soros's Open Society Foundations; Soros, born 1930, handed the chair to his son Alexander in 2023.",
+      "source": "https://www.influencewatch.org/non-profit/foundation-to-promote-open-society/"
+    },
+    "Catena Foundation": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "Sam R. Walton",
+          "made": "Grandson of Walmart founder Sam Walton; the foundation began with a gift of Walmart stock",
+          "status": "living"
+        }
+      ],
+      "where": null,
+      "note": "Founded by Walmart heir Sam R. Walton, who is listed as its president in the filing made in November 2025; the foundation is in Carbondale, Colorado.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/813783868"
+    },
+    "Quadrivium Foundation": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "James Murdoch",
+          "made": "Son of Rupert Murdoch and former chief executive of 21st Century Fox; gave $100 million in Disney shares in 2019",
+          "status": "living"
+        },
+        {
+          "name": "Kathryn Murdoch",
+          "made": "Wife of James Murdoch and the foundation's president",
+          "status": "living"
+        }
+      ],
+      "where": "New York, NY",
+      "note": "Founded in 2014 by James and Kathryn Murdoch, who run it and live in New York City.",
+      "source": "https://en.wikipedia.org/wiki/Kathryn_Murdoch"
+    },
+    "The Heinz Endowments": {
+      "category": "legacy",
+      "donors": [
+        {
+          "name": "Howard Heinz",
+          "made": "Son of the H.J. Heinz food company founder",
+          "status": "died 1941"
+        },
+        {
+          "name": "Vira I. Heinz",
+          "made": "Heinz family member by marriage",
+          "status": "died 1983"
+        }
+      ],
+      "where": null,
+      "note": "Formed from the estates of Howard Heinz and Vira Heinz; Heinz family members still sit on the board, with Andre Heinz named chairman in 2016.",
+      "source": "https://en.wikipedia.org/wiki/Heinz_Endowments"
+    },
+    "Bernard and Anne Spitzer Charitable Trust": {
+      "category": "unknown",
+      "donors": [
+        {
+          "name": "Bernard Spitzer",
+          "made": "New York real estate developer",
+          "status": "died 2014"
+        },
+        {
+          "name": "Anne Spitzer",
+          "made": "Wife of Bernard Spitzer; former college teacher",
+          "status": "unknown"
+        }
+      ],
+      "where": null,
+      "note": "Bernard Spitzer died in 2014 and the 2024 filing lists his children Eliot, Emily and Daniel as trustees, but no source opened says whether Anne Spitzer is alive.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/137298842"
+    },
+    "Action Now Initiative": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "John D. Arnold",
+          "made": "Enron natural gas trader, then founder of the energy hedge fund Centaurus",
+          "status": "living"
+        },
+        {
+          "name": "Laura Arnold",
+          "made": "Wife of John Arnold; former lawyer and oil company executive",
+          "status": "living"
+        }
+      ],
+      "where": null,
+      "note": "The political arm of John and Laura Arnold's giving, alongside Arnold Ventures; the couple founded it and sit on its board, and it is based in Houston.",
+      "source": "https://www.influencewatch.org/non-profit/action-now-initiative/"
+    },
+    "Multiplier": {
+      "category": "pass-through",
+      "donors": [
+        {
+          "name": "William and Flora Hewlett Foundation",
+          "made": "Foundation",
+          "status": "organization"
+        },
+        {
+          "name": "David and Lucile Packard Foundation",
+          "made": "Foundation",
+          "status": "organization"
+        },
+        {
+          "name": "John D. and Catherine T. MacArthur Foundation",
+          "made": "Foundation",
+          "status": "organization"
+        },
+        {
+          "name": "Combined Jewish Philanthropies of Greater Boston",
+          "made": "Donor-advised giving",
+          "status": "organization"
+        },
+        {
+          "name": "Silicon Valley Community Foundation",
+          "made": "Donor-advised giving",
+          "status": "organization"
+        }
+      ],
+      "where": null,
+      "note": "A San Francisco fiscal sponsor (formerly the Trust for Conservation Innovation) that holds and passes on money for projects; its money comes from other foundations and donor funds.",
+      "source": "https://www.influencewatch.org/non-profit/multiplier/"
+    },
+    "The John and Mary Neff Foundation": {
+      "category": "unknown",
+      "donors": [
+        {
+          "name": "John Neff and Mary Muskoff Neff",
+          "made": "Not stated in the filing",
+          "status": "unknown"
+        }
+      ],
+      "where": null,
+      "note": "A small private foundation with Mary Muskoff Neff as trustee that took in about $1.06 million in 2025; the filing summary does not say who gave it or whether John Neff is alive.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/586403590"
+    },
+    "Lumina Foundation": {
+      "category": "institution",
+      "donors": [],
+      "where": null,
+      "note": "No individual donor: the endowment came from the sale of the student loan company USA Group to Sallie Mae, and a board and staff decide the giving.",
+      "source": "https://en.wikipedia.org/wiki/Lumina_Foundation"
+    },
+    "City Fund": {
+      "category": "pass-through",
+      "donors": [
+        {
+          "name": "Reed Hastings",
+          "made": "Netflix co-founder; gives through the Hastings Fund",
+          "status": "living"
+        },
+        {
+          "name": "John D. Arnold",
+          "made": "Former energy trader and hedge fund founder; gives through Arnold Ventures",
+          "status": "living"
+        },
+        {
+          "name": "Dell, Gates and Walton family foundations and Ballmer Group",
+          "made": "Other disclosed funders",
+          "status": "organization"
+        }
+      ],
+      "where": null,
+      "note": "A fund that passes its backers' money to charter school and school reform groups; John Arnold chairs it and Reed Hastings, who lives in Santa Cruz, California, is treasurer.",
+      "source": "https://www.influencewatch.org/non-profit/the-city-fund/"
+    },
+    "Changing Markets Foundation": {
+      "category": "institution",
+      "donors": [
+        {
+          "name": "Joakim Bergman and Paul Gilding",
+          "made": "Founders; the foundation says it is funded by income from their consulting work and by other foundations",
+          "status": "not checked"
+        }
+      ],
+      "where": null,
+      "note": "A campaign group formed by Joakim Bergman and Paul Gilding, funded by the founders' business income and by other foundations it does not name.",
+      "source": "https://changingmarkets.org/about/"
+    },
+    "The Partnership Project Action Fund": {
+      "category": "pass-through",
+      "donors": [
+        {
+          "name": "Partnership Project",
+          "made": "Parent coalition of environmental groups; the largest source",
+          "status": "organization"
+        },
+        {
+          "name": "Earthjustice, NRDC Action Fund, NEO Philanthropy Action Fund and other advocacy groups",
+          "made": "Named funders",
+          "status": "organization"
+        }
+      ],
+      "where": null,
+      "note": "The lobbying arm of the Partnership Project, a coalition of national environmental groups; its money comes from those groups and other advocacy funds.",
+      "source": "https://www.influencewatch.org/non-profit/partnership-project-action-fund/"
+    },
+    "Pharmaceutical Research and Manufacturers of America (PhRMA)": {
+      "category": "institution",
+      "donors": [],
+      "where": null,
+      "note": "The drug industry's trade group, paid for almost entirely by dues from member companies.",
+      "source": "https://en.wikipedia.org/wiki/PhRMA"
+    },
+    "Benito and Frances Gaguine Foundation": {
+      "category": "unknown",
+      "donors": [
+        {
+          "name": "Benito and Frances Gaguine",
+          "made": "Not stated in the filing",
+          "status": "unknown"
+        }
+      ],
+      "where": null,
+      "note": "A family foundation run by Gaguine family members (John Gaguine is president) that took in no new money in 2024; the filing does not say whether the couple it is named for are alive.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/911792380"
+    },
+    "Rudolph Joseph Foundation": {
+      "category": "unknown",
+      "donors": [
+        {
+          "name": "Not named in the filing",
+          "made": "Not stated",
+          "status": "unknown"
+        }
+      ],
+      "where": null,
+      "note": "A small private foundation dating to 1968 with trustees Jane Eger and Peter Joseph; it took in $453,330 in 2024 from a giver the filing summary does not name.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/116110951"
+    },
+    "Paul M. Angell Family Foundation": {
+      "category": "unknown",
+      "donors": [
+        {
+          "name": "Paul M. Angell",
+          "made": "Food manufacturer",
+          "status": "unknown"
+        },
+        {
+          "name": "Angell family",
+          "made": "Family members sit on the board",
+          "status": "unknown"
+        }
+      ],
+      "where": null,
+      "note": "Created in 2011 in honor of food manufacturer Paul M. Angell and run by Angell family members; it received $862 million in 2024, and no source opened says who gave it or whether Paul Angell is alive.",
+      "source": "https://www.influencewatch.org/non-profit/paul-m-angell-family-foundation/"
+    },
+    "Woka Foundation": {
+      "category": "unknown",
+      "donors": [],
+      "where": null,
+      "note": "A private foundation that received $66 million in 2024 and gives by invitation only; neither its site nor its filing summary names the donor.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/842848519"
+    },
+    "Building a Stronger Future": {
+      "category": "unknown",
+      "donors": [],
+      "where": null,
+      "note": "A nonprofit with one listed director, Michael Sadowsky, that reported $3 million in gifts in 2021 and has filed nothing since; no source opened names its donor.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/872995455"
+    },
+    "Educational Ventures Inc": {
+      "category": "unknown",
+      "donors": [
+        {
+          "name": "Robert F. Johnston and family",
+          "made": "Not stated in the filing",
+          "status": "unknown"
+        }
+      ],
+      "where": null,
+      "note": "A private foundation whose officers are all Johnston family members, led by Robert F. Johnston as president in the 2025 filing; the filing summary does not say whose money it is.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/223133067"
+    },
+    "Alfred P. Sloan Foundation": {
+      "category": "legacy",
+      "donors": [
+        {
+          "name": "Alfred P. Sloan Jr.",
+          "made": "President and chief executive of General Motors",
+          "status": "died 1966"
+        }
+      ],
+      "where": null,
+      "note": "Set up in 1934 by the General Motors chief, who died in 1966; a board and staff decide the giving.",
+      "source": "https://en.wikipedia.org/wiki/Alfred_P._Sloan"
+    },
+    "Ewing Marion Kauffman Foundation": {
+      "category": "legacy",
+      "donors": [
+        {
+          "name": "Ewing Marion Kauffman",
+          "made": "Founder of the drug company Marion Laboratories",
+          "status": "died 1993"
+        }
+      ],
+      "where": null,
+      "note": "Founded in 1966 by the Kansas City drug company founder, who died in 1993; a board and staff decide the giving.",
+      "source": "https://en.wikipedia.org/wiki/Ewing_Kauffman"
+    },
+    "Society for Human Resource Management (SHRM)": {
+      "category": "institution",
+      "donors": [],
+      "where": null,
+      "note": "A professional association for human resources workers with about 340,000 members, spending its own money.",
+      "source": "https://en.wikipedia.org/wiki/Society_for_Human_Resource_Management"
+    },
+    "Blueprint USA Inc": {
+      "category": "unknown",
+      "donors": [],
+      "where": null,
+      "note": "A political nonprofit in Washington, DC with Seth London as president and $3.4 million in revenue in 2024; its donors are not named in the filing summary.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/883528159"
+    },
+    "Smith Richardson Foundation": {
+      "category": "legacy",
+      "donors": [
+        {
+          "name": "H. Smith Richardson Sr.",
+          "made": "Built the Vicks cold remedy company, which his father started",
+          "status": "died (year not confirmed)"
+        },
+        {
+          "name": "Grace Jones Richardson",
+          "made": "Wife of H. Smith Richardson",
+          "status": "died (year not confirmed)"
+        }
+      ],
+      "where": null,
+      "note": "Founded in 1935 by the head of Vicks and his wife; Richardson descendants still chair and sit on the board.",
+      "source": "https://en.wikipedia.org/wiki/Smith_Richardson_Foundation"
+    },
+    "Foundation for American Innovation": {
+      "category": "institution",
+      "donors": [],
+      "where": null,
+      "note": "A think tank (formerly Lincoln Network) that raises its money from other foundations, individuals and companies and regrants some of it.",
+      "source": "https://www.influencewatch.org/non-profit/foundation-for-american-innovation/"
+    },
+    "Wyss Foundation": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "Hansjorg Wyss",
+          "made": "Founder of the medical device maker Synthes, sold to Johnson & Johnson for $19.7 billion in 2012",
+          "status": "living"
+        }
+      ],
+      "where": "Wyoming",
+      "note": "Founded in 1998 by Swiss-born billionaire Hansjorg Wyss, born 1935, who lives in Wyoming.",
+      "source": "https://en.wikipedia.org/wiki/Hansj%C3%B6rg_Wyss"
+    },
+    "Heising-Simons Foundation": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "Liz Simons",
+          "made": "Daughter of the late hedge fund founder James Simons of Renaissance Technologies",
+          "status": "living"
+        },
+        {
+          "name": "Mark Heising",
+          "made": "Former chip designer turned investor; Renaissance Technologies board member",
+          "status": "living"
+        }
+      ],
+      "where": null,
+      "note": "Funded from the personal money of Liz Simons and Mark Heising, who chair the board; the foundation is in Los Altos, California, but no source opened states where the couple live.",
+      "source": "https://www.hsfoundation.org/about/"
+    },
+    "Tides Foundation": {
+      "category": "pass-through",
+      "donors": [
+        {
+          "name": "Open Society Foundations",
+          "made": "George Soros's foundations; $25.8 million in 2020-21",
+          "status": "organization"
+        },
+        {
+          "name": "Ford Foundation, Rockefeller Brothers Fund, Wikimedia Foundation",
+          "made": "Other named givers",
+          "status": "organization"
+        }
+      ],
+      "where": null,
+      "note": "A donor-advised fund that passes on money for donors who are mostly not named.",
+      "source": "https://en.wikipedia.org/wiki/Tides_Foundation"
+    },
+    "Silicon Valley Community Foundation": {
+      "category": "pass-through",
+      "donors": [
+        {
+          "name": "Mark Zuckerberg and Priscilla Chan",
+          "made": "Facebook founder and his wife",
+          "status": "not checked"
+        },
+        {
+          "name": "Reed Hastings",
+          "made": "Netflix co-founder; $1.1 billion in shares in 2024",
+          "status": "living"
+        },
+        {
+          "name": "Jan Koum",
+          "made": "WhatsApp co-founder",
+          "status": "not checked"
+        },
+        {
+          "name": "Nicholas and Jill Woodman",
+          "made": "GoPro founder and his wife",
+          "status": "not checked"
+        }
+      ],
+      "where": null,
+      "note": "A community foundation that holds donor-advised funds for Silicon Valley donors, so a grant from it usually reflects an unnamed donor's choice.",
+      "source": "https://en.wikipedia.org/wiki/Silicon_Valley_Community_Foundation"
+    },
+    "Wilburforce Foundation": {
+      "category": "living",
+      "donors": [
+        {
+          "name": "Rose Letwin",
+          "made": "Founder, president and sole funder; wife of early Microsoft programmer Gordon Letwin",
+          "status": "living"
+        },
+        {
+          "name": "Gordon Letwin",
+          "made": "Early Microsoft employee",
+          "status": "living"
+        }
+      ],
+      "where": null,
+      "note": "Rose Letwin founded it in 1991 and is still its president and only funder; the money traces to Gordon Letwin's early years at Microsoft, and the foundation is in Seattle.",
+      "source": "https://www.wilburforce.org/about/"
+    }
+  }
+}

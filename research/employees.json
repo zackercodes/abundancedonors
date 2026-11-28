@@ -1,0 +1,1293 @@
+{
+ "caveat": "Employee counts are Form 990 Part I line 5 (TotalEmployeeCnt in the IRS e-file XML): individuals employed in the calendar year ending with or within the tax year, i.e. W-3 headcount including part-time and short-term staff, not FTEs. Family totals add up the entities in each family and may double count shared staff where affiliated c3 and c4 arms each report the same people; they may also undercount where an arm reports 0 because its staff are on an affiliate payroll. \"year\" is the year the tax period ends; a family year is the latest among its entities, and entities in one family can be from different years.",
+ "entities": [
+  {
+   "family": "NRDC",
+   "entity": "Natural Resources Defense Council (c3)",
+   "ein": "13-2654926",
+   "employees": 829,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202641329349307469_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202641329349307469",
+   "return_type": "990"
+  },
+  {
+   "family": "Sierra Club",
+   "entity": "Sierra Club (c4)",
+   "ein": "94-1153307",
+   "employees": 940,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202503169349309600_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. A later short-period return (2025-01-01 to 2025-06-30, fiscal year change) exists and reports 0 on line 5 because no calendar year ended within it; this figure is from the last full-year return.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202503169349309600",
+   "return_type": "990"
+  },
+  {
+   "family": "Sierra Club",
+   "entity": "Sierra Club Foundation (c3)",
+   "ein": "94-6069890",
+   "employees": 23,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_09A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202502689349300025_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. A later short-period return (2025-01-01 to 2025-06-30, fiscal year change) exists and reports 0 on line 5 because no calendar year ended within it; this figure is from the last full-year return.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202502689349300025",
+   "return_type": "990"
+  },
+  {
+   "family": "Earthjustice",
+   "entity": "Earthjustice (c3)",
+   "ein": "94-1730465",
+   "employees": 698,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202601289349303040_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202601289349303040",
+   "return_type": "990"
+  },
+  {
+   "family": "Earthjustice",
+   "entity": "Earthjustice Action (c4)",
+   "ein": "82-1981944",
+   "employees": 0,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202631339349308788_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. Return reports 0 employees on line 5 while reporting $2,338,156 in salaries and benefits (Part I line 15); staff are likely on an affiliate or paymaster payroll. Recorded as filed. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202631339349308788",
+   "return_type": "990"
+  },
+  {
+   "family": "League of Conservation Voters",
+   "entity": "League of Conservation Voters (c4)",
+   "ein": "52-1733698",
+   "employees": 192,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202533149349300748_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202533149349300748",
+   "return_type": "990"
+  },
+  {
+   "family": "League of Conservation Voters",
+   "entity": "LCV Education Fund (c3)",
+   "ein": "52-1379661",
+   "employees": 21,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11C.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202523149349300537_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202523149349300537",
+   "return_type": "990"
+  },
+  {
+   "family": "Center for Biological Diversity",
+   "entity": "Center for Biological Diversity (c3)",
+   "ein": "27-3943866",
+   "employees": 274,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_09A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202612659349300121_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202612659349300121",
+   "return_type": "990"
+  },
+  {
+   "family": "Union of Concerned Scientists",
+   "entity": "Union of Concerned Scientists (c3)",
+   "ein": "04-2535767",
+   "employees": 254,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_07A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202641779349300509_public.xml inside the zip; tax period 2024-10-01 to 2025-09-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-09-30",
+   "object_id": "202641779349300509",
+   "return_type": "990"
+  },
+  {
+   "family": "NAACP",
+   "entity": "NAACP Empowerment Programs (c3)",
+   "ein": "13-1084135",
+   "employees": 203,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202503019349301700_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202503019349301700",
+   "return_type": "990"
+  },
+  {
+   "family": "Defenders of Wildlife",
+   "entity": "Defenders of Wildlife (c3)",
+   "ein": "53-0183181",
+   "employees": 165,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_02A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202600449349301320_public.xml inside the zip; tax period 2024-10-01 to 2025-09-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-09-30",
+   "object_id": "202600449349301320",
+   "return_type": "990"
+  },
+  {
+   "family": "The Wilderness Society",
+   "entity": "The Wilderness Society (c3)",
+   "ein": "53-0167933",
+   "employees": 178,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_08A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202612269349301621_public.xml inside the zip; tax period 2024-10-01 to 2025-09-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-09-30",
+   "object_id": "202612269349301621",
+   "return_type": "990"
+  },
+  {
+   "family": "Oceana",
+   "entity": "Oceana (c3)",
+   "ein": "51-0401308",
+   "employees": 175,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_10A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202502739349301935_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202502739349301935",
+   "return_type": "990"
+  },
+  {
+   "family": "Friends of the Earth",
+   "entity": "Friends of the Earth (c3)",
+   "ein": "23-7420660",
+   "employees": 101,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202641329349300239_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202641329349300239",
+   "return_type": "990"
+  },
+  {
+   "family": "Friends of the Earth",
+   "entity": "Friends of the Earth Action (c4)",
+   "ein": "13-2644641",
+   "employees": 65,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202601329349300240_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202601329349300240",
+   "return_type": "990"
+  },
+  {
+   "family": "GreenLatinos",
+   "entity": "GreenLatinos (c3)",
+   "ein": "26-3386082",
+   "employees": 31,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202503189349305415_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202503189349305415",
+   "return_type": "990"
+  },
+  {
+   "family": "Greenpeace USA",
+   "entity": "Greenpeace Inc (c4)",
+   "ein": "52-1541501",
+   "employees": 158,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202543179349305154_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202543179349305154",
+   "return_type": "990"
+  },
+  {
+   "family": "Greenpeace USA",
+   "entity": "Greenpeace Fund (c3)",
+   "ein": "95-3313195",
+   "employees": 0,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202503179349303885_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. Return reports 0 employees on line 5 while reporting $4,398,579 in salaries and benefits (Part I line 15); staff are likely on an affiliate or paymaster payroll. Recorded as filed.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202503179349303885",
+   "return_type": "990"
+  },
+  {
+   "family": "Food & Water Watch",
+   "entity": "Food & Water Watch (c3)",
+   "ein": "32-0160439",
+   "employees": 123,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_12A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202533509349300908_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202533509349300908",
+   "return_type": "990"
+  },
+  {
+   "family": "Native American Rights Fund",
+   "entity": "Native American Rights Fund (c3)",
+   "ein": "84-0611876",
+   "employees": 78,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_04A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202610869349300811_public.xml inside the zip; tax period 2024-10-01 to 2025-09-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-09-30",
+   "object_id": "202610869349300811",
+   "return_type": "990"
+  },
+  {
+   "family": "National Congress of American Indians",
+   "entity": "NCAI Fund (c3)",
+   "ein": "53-6017907",
+   "employees": 0,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202513209349301756_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. Return reports 0 employees on line 5 while reporting $4,267,836 in salaries and benefits (Part I line 15); staff are likely on an affiliate or paymaster payroll. Recorded as filed.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202513209349301756",
+   "return_type": "990"
+  },
+  {
+   "family": "National Congress of American Indians",
+   "entity": "National Congress of American Indians (c4)",
+   "ein": "53-0210846",
+   "employees": 0,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202543209349301829_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. Return reports 0 employees on line 5 while reporting $1,118,375 in salaries and benefits (Part I line 15); staff are likely on an affiliate or paymaster payroll. Recorded as filed.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202543209349301829",
+   "return_type": "990"
+  },
+  {
+   "family": "Climate Justice Alliance",
+   "entity": "Climate Justice Alliance (c3)",
+   "ein": "85-3440899",
+   "employees": 43,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202641339349301994_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202641339349301994",
+   "return_type": "990"
+  },
+  {
+   "family": "WE ACT for Environmental Justice",
+   "entity": "WE ACT for Environmental Justice (c3)",
+   "ein": "13-3800068",
+   "employees": 25,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202513219349324771_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202513219349324771",
+   "return_type": "990"
+  },
+  {
+   "family": "Oil Change International",
+   "entity": "Oil Change International (c3)",
+   "ein": "20-3272355",
+   "employees": 22,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_03A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202630829349300513_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202630829349300513",
+   "return_type": "990"
+  },
+  {
+   "family": "Environment America",
+   "entity": "Environment America (c4)",
+   "ein": "20-5355252",
+   "employees": 44,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202641349349306464_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202641349349306464",
+   "return_type": "990"
+  },
+  {
+   "family": "AFL-CIO",
+   "entity": "AFL-CIO (c5 labor federation)",
+   "ein": "53-0228172",
+   "employees": 498,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202601349349310665_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202601349349310665",
+   "return_type": "990"
+  },
+  {
+   "family": "Third Way",
+   "entity": "Third Way (c4)",
+   "ein": "20-1734070",
+   "employees": 99,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202533159349301588_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202533159349301588",
+   "return_type": "990"
+  },
+  {
+   "family": "Third Way",
+   "entity": "Third Way Institute (c3)",
+   "ein": "26-0535276",
+   "employees": 0,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202543159349301669_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. Return reports 0 employees on line 5 while reporting $218,813 in salaries and benefits (Part I line 15); staff are likely on an affiliate or paymaster payroll. Recorded as filed.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202543159349301669",
+   "return_type": "990"
+  },
+  {
+   "family": "Progressive Policy Institute",
+   "entity": "Third Way Foundation Inc, PPI's legal entity (c3)",
+   "ein": "52-1629221",
+   "employees": 52,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202641179349300619_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202641179349300619",
+   "return_type": "990"
+  },
+  {
+   "family": "Evergreen Action",
+   "entity": "Evergreen Action (c4)",
+   "ein": "86-1697158",
+   "employees": 0,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202543219349315209_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. Return reports 0 employees on line 5 while reporting $599,065 in salaries and benefits (Part I line 15); staff are likely on an affiliate or paymaster payroll. Recorded as filed.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202543219349315209",
+   "return_type": "990"
+  },
+  {
+   "family": "Evergreen Action",
+   "entity": "Evergreen Collaborative (c3)",
+   "ein": "86-1741610",
+   "employees": 30,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202543219349318204_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202543219349318204",
+   "return_type": "990"
+  },
+  {
+   "family": "Citizens' Climate Lobby",
+   "entity": "Citizens' Climate Lobby (c4)",
+   "ein": "26-3521896",
+   "employees": 0,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_08A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202612369349300761_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. Return reports 0 employees on line 5 while reporting $390,516 in salaries and benefits (Part I line 15); staff are likely on an affiliate or paymaster payroll. Recorded as filed. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202612369349300761",
+   "return_type": "990"
+  },
+  {
+   "family": "Citizens' Climate Lobby",
+   "entity": "Citizens' Climate Education (c3)",
+   "ein": "26-2948811",
+   "employees": 42,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_08A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202602369349300015_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202602369349300015",
+   "return_type": "990"
+  },
+  {
+   "family": "Ceres",
+   "entity": "Ceres (c3)",
+   "ein": "22-3053747",
+   "employees": 236,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_08A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202632379349301138_public.xml inside the zip; tax period 2024-11-01 to 2025-10-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-10-31",
+   "object_id": "202632379349301138",
+   "return_type": "990"
+  },
+  {
+   "family": "Breakthrough Institute",
+   "entity": "The Breakthrough Institute (c3)",
+   "ein": "81-4526660",
+   "employees": 27,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_06A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202631469349301333_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202631469349301333",
+   "return_type": "990"
+  },
+  {
+   "family": "Niskanen Center",
+   "entity": "Niskanen Center (c3)",
+   "ein": "45-5308952",
+   "employees": 47,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11C.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202523179349301947_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202523179349301947",
+   "return_type": "990"
+  },
+  {
+   "family": "Institute for Progress",
+   "entity": "Institute for Progress (c3)",
+   "ein": "87-2449729",
+   "employees": 16,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11C.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202523119349304152_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202523119349304152",
+   "return_type": "990"
+  },
+  {
+   "family": "Inclusive Abundance",
+   "entity": "Inclusive Abundance Initiative (c3)",
+   "ein": "93-3864714",
+   "employees": 0,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202512949349301966_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202512949349301966",
+   "return_type": "990"
+  },
+  {
+   "family": "Inclusive Abundance",
+   "entity": "Inclusive Abundance Action (c4)",
+   "ein": "99-3705569",
+   "employees": null,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11C.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202532949349200638_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. Latest return is a Form 990-EZ, which has no employee-count line.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202532949349200638",
+   "return_type": "990EZ"
+  },
+  {
+   "family": "Searchlight Institute",
+   "entity": "Searchlight Institute (c4)",
+   "ein": "33-2387827",
+   "employees": null,
+   "year": null,
+   "source": null,
+   "source_kind": null,
+   "note": "No Form 990 found: not in the IRS e-file indexes for 2023-2026, and the ProPublica API lists no filings (IRS ruling date 2026-06, new organization)."
+  },
+  {
+   "family": "Environmental Defense Fund",
+   "entity": "Environmental Defense Fund (c3)",
+   "ein": "11-6107128",
+   "employees": 1058,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_06A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202641529349300984_public.xml inside the zip; tax period 2024-10-01 to 2025-09-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-09-30",
+   "object_id": "202641529349300984",
+   "return_type": "990"
+  },
+  {
+   "family": "National Wildlife Federation",
+   "entity": "National Wildlife Federation (c3)",
+   "ein": "53-0204616",
+   "employees": 505,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_07A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202621779349300602_public.xml inside the zip; tax period 2024-09-01 to 2025-08-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-08-31",
+   "object_id": "202621779349300602",
+   "return_type": "990"
+  },
+  {
+   "family": "Bipartisan Policy Center",
+   "entity": "Bipartisan Policy Center (c3)",
+   "ein": "73-1628382",
+   "employees": 212,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202513109349302561_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202513109349302561",
+   "return_type": "990"
+  },
+  {
+   "family": "Southern Environmental Law Center",
+   "entity": "Southern Environmental Law Center",
+   "ein": "521436778",
+   "employees": 283,
+   "year": 2026,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_10A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202642869349301214_public.xml inside the zip; tax period 2025-04-01 to 2026-03-31. orgs.json fiscal_year is 2025; this return is newer.",
+   "tax_period_end": "2026-03-31",
+   "object_id": "202642869349301214",
+   "return_type": "990"
+  },
+  {
+   "family": "Conservation Law Foundation",
+   "entity": "Conservation Law Foundation",
+   "ein": "046149986",
+   "employees": 177,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202641319349301144_public.xml inside the zip; tax period 2024-08-01 to 2025-07-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-07-31",
+   "object_id": "202641319349301144",
+   "return_type": "990"
+  },
+  {
+   "family": "International Fund for Animal Welfare",
+   "entity": "International Fund for Animal Welfare",
+   "ein": "311594197",
+   "employees": 161,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_03A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202620639349300202_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202620639349300202",
+   "return_type": "990"
+  },
+  {
+   "family": "American Bird Conservancy",
+   "entity": "American Bird Conservancy",
+   "ein": "521501259",
+   "employees": 180,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_03A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202620549349300412_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. Amended return.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202620549349300412",
+   "return_type": "990"
+  },
+  {
+   "family": "Animal Legal Defense Fund",
+   "entity": "Animal Legal Defense Fund",
+   "ein": "942681680",
+   "employees": 109,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202631249349301878_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202631249349301878",
+   "return_type": "990"
+  },
+  {
+   "family": "Public Citizen",
+   "entity": "Public Citizen",
+   "ein": "521263996",
+   "employees": 174,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_08A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202602169349301220_public.xml inside the zip; tax period 2024-10-01 to 2025-09-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-09-30",
+   "object_id": "202602169349301220",
+   "return_type": "990"
+  },
+  {
+   "family": "Surfrider Foundation",
+   "entity": "Surfrider Foundation",
+   "ein": "953941826",
+   "employees": 95,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202513189349315721_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202513189349315721",
+   "return_type": "990"
+  },
+  {
+   "family": "Southern Utah Wilderness Alliance",
+   "entity": "Southern Utah Wilderness Alliance",
+   "ein": "942936961",
+   "employees": 38,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_09A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202622539349300117_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202622539349300117",
+   "return_type": "990"
+  },
+  {
+   "family": "Xerces Society",
+   "entity": "Xerces Society",
+   "ein": "510175253",
+   "employees": 106,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_10A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202602749349301110_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202602749349301110",
+   "return_type": "990"
+  },
+  {
+   "family": "Environmental Law & Policy Center",
+   "entity": "Environmental Law & Policy Center",
+   "ein": "363866530",
+   "employees": 64,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202611339349308061_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202611339349308061",
+   "return_type": "990"
+  },
+  {
+   "family": "EarthRights International",
+   "entity": "EarthRights International",
+   "ein": "043265555",
+   "employees": 40,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202533169349300738_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202533169349300738",
+   "return_type": "990"
+  },
+  {
+   "family": "Center for Climate and Energy Solutions",
+   "entity": "Center for Climate and Energy Solutions",
+   "ein": "541892252",
+   "employees": 54,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_06A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202631619349300808_public.xml inside the zip; tax period 2024-04-01 to 2025-03-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-03-31",
+   "object_id": "202631619349300808",
+   "return_type": "990"
+  },
+  {
+   "family": "Up for Growth",
+   "entity": "Up for Growth",
+   "ein": "831381367",
+   "employees": 8,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202543169349306354_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202543169349306354",
+   "return_type": "990"
+  },
+  {
+   "family": "National Audubon Society",
+   "entity": "National Audubon Society",
+   "ein": "131624102",
+   "employees": 1185,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202631269349300638_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202631269349300638",
+   "return_type": "990"
+  },
+  {
+   "family": "Clean Air Task Force",
+   "entity": "Clean Air Task Force",
+   "ein": "043512550",
+   "employees": 123,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_10A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202642789349301664_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202642789349301664",
+   "return_type": "990"
+  },
+  {
+   "family": "Center for American Progress",
+   "entity": "Center for American Progress",
+   "ein": "300126510",
+   "employees": 360,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202513009349300336_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202513009349300336",
+   "return_type": "990"
+  },
+  {
+   "family": "Employ America",
+   "entity": "Employ America",
+   "ein": "83-3751852",
+   "employees": 0,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202543149349302434_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31. Return reports 0 employees on line 5 while reporting $946,799 in salaries and benefits (Part I line 15); staff are likely on an affiliate or paymaster payroll. Recorded as filed.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202543149349302434",
+   "return_type": "990"
+  },
+  {
+   "family": "Abundance Institute",
+   "entity": "Abundance Institute",
+   "ein": "93-2592059",
+   "employees": 14,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202513219349327156_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202513219349327156",
+   "return_type": "990"
+  },
+  {
+   "family": "Foundation for American Innovation",
+   "entity": "Foundation for American Innovation",
+   "ein": "47-2239840",
+   "employees": 19,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202503169349305405_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202503169349305405",
+   "return_type": "990"
+  },
+  {
+   "family": "R Street Institute",
+   "entity": "R Street Institute",
+   "ein": "26-3477125",
+   "employees": 90,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202503119349301245_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202503119349301245",
+   "return_type": "990"
+  },
+  {
+   "family": "ClearPath",
+   "entity": "ClearPath",
+   "ein": "82-5026325",
+   "employees": 83,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_07A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202622049349300512_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202622049349300512",
+   "return_type": "990"
+  },
+  {
+   "family": "American Conservation Coalition",
+   "entity": "American Conservation Coalition",
+   "ein": "82-3815628",
+   "employees": 34,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_04A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202641079349300824_public.xml inside the zip; tax period 2025-01-01 to 2025-12-31. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-12-31",
+   "object_id": "202641079349300824",
+   "return_type": "990"
+  },
+  {
+   "family": "Securing America's Future Energy",
+   "entity": "Securing America's Future Energy",
+   "ein": "20-1727977",
+   "employees": 80,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202513189349301606_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202513189349301606",
+   "return_type": "990"
+  },
+  {
+   "family": "Citizens for Responsible Energy Solutions",
+   "entity": "Citizens for Responsible Energy Solutions",
+   "ein": "47-2999520",
+   "employees": 0,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202611339349302371_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. Return reports 0 employees on line 5 while reporting $1,896,947 in salaries and benefits (Part I line 15); staff are likely on an affiliate or paymaster payroll. Recorded as filed. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202611339349302371",
+   "return_type": "990"
+  },
+  {
+   "family": "Americans for a Clean Energy Grid",
+   "entity": "Americans for a Clean Energy Grid",
+   "ein": "82-1765854",
+   "employees": 7,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202503219349303850_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202503219349303850",
+   "return_type": "990"
+  },
+  {
+   "family": "Pacific Legal Foundation",
+   "entity": "Pacific Legal Foundation",
+   "ein": "94-2197343",
+   "employees": 180,
+   "year": 2025,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202621359349301932_public.xml inside the zip; tax period 2024-07-01 to 2025-06-30. orgs.json fiscal_year is 2024; this return is newer.",
+   "tax_period_end": "2025-06-30",
+   "object_id": "202621359349301932",
+   "return_type": "990"
+  },
+  {
+   "family": "Americans for Prosperity",
+   "entity": "Americans for Prosperity",
+   "ein": "75-3148958",
+   "employees": 616,
+   "year": 2024,
+   "source": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+   "source_kind": "IRS e-file XML",
+   "note": "File 202533219349310913_public.xml inside the zip; tax period 2024-01-01 to 2024-12-31.",
+   "tax_period_end": "2024-12-31",
+   "object_id": "202533219349310913",
+   "return_type": "990"
+  }
+ ],
+ "families": {
+  "NRDC": {
+   "employees": 829,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Sierra Club": {
+   "employees": 963,
+   "year": 2024,
+   "entities_counted": 2,
+   "entities_missing": 0
+  },
+  "Earthjustice": {
+   "employees": 698,
+   "year": 2025,
+   "entities_counted": 2,
+   "entities_missing": 0
+  },
+  "League of Conservation Voters": {
+   "employees": 213,
+   "year": 2024,
+   "entities_counted": 2,
+   "entities_missing": 0
+  },
+  "Center for Biological Diversity": {
+   "employees": 274,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Union of Concerned Scientists": {
+   "employees": 254,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "NAACP": {
+   "employees": 203,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Defenders of Wildlife": {
+   "employees": 165,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "The Wilderness Society": {
+   "employees": 178,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Oceana": {
+   "employees": 175,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Friends of the Earth": {
+   "employees": 166,
+   "year": 2025,
+   "entities_counted": 2,
+   "entities_missing": 0
+  },
+  "GreenLatinos": {
+   "employees": 31,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Greenpeace USA": {
+   "employees": 158,
+   "year": 2024,
+   "entities_counted": 2,
+   "entities_missing": 0
+  },
+  "Food & Water Watch": {
+   "employees": 123,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Native American Rights Fund": {
+   "employees": 78,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "National Congress of American Indians": {
+   "employees": 0,
+   "year": 2024,
+   "entities_counted": 2,
+   "entities_missing": 0
+  },
+  "Climate Justice Alliance": {
+   "employees": 43,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "WE ACT for Environmental Justice": {
+   "employees": 25,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Oil Change International": {
+   "employees": 22,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Environment America": {
+   "employees": 44,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "AFL-CIO": {
+   "employees": 498,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Third Way": {
+   "employees": 99,
+   "year": 2024,
+   "entities_counted": 2,
+   "entities_missing": 0
+  },
+  "Progressive Policy Institute": {
+   "employees": 52,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Evergreen Action": {
+   "employees": 30,
+   "year": 2024,
+   "entities_counted": 2,
+   "entities_missing": 0
+  },
+  "Citizens' Climate Lobby": {
+   "employees": 42,
+   "year": 2025,
+   "entities_counted": 2,
+   "entities_missing": 0
+  },
+  "Ceres": {
+   "employees": 236,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Breakthrough Institute": {
+   "employees": 27,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Niskanen Center": {
+   "employees": 47,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Institute for Progress": {
+   "employees": 16,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Inclusive Abundance": {
+   "employees": 0,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 1
+  },
+  "Searchlight Institute": {
+   "employees": null,
+   "year": null,
+   "entities_counted": 0,
+   "entities_missing": 1
+  },
+  "Environmental Defense Fund": {
+   "employees": 1058,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "National Wildlife Federation": {
+   "employees": 505,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Bipartisan Policy Center": {
+   "employees": 212,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Southern Environmental Law Center": {
+   "employees": 283,
+   "year": 2026,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Conservation Law Foundation": {
+   "employees": 177,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "International Fund for Animal Welfare": {
+   "employees": 161,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "American Bird Conservancy": {
+   "employees": 180,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Animal Legal Defense Fund": {
+   "employees": 109,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Public Citizen": {
+   "employees": 174,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Surfrider Foundation": {
+   "employees": 95,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Southern Utah Wilderness Alliance": {
+   "employees": 38,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Xerces Society": {
+   "employees": 106,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Environmental Law & Policy Center": {
+   "employees": 64,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "EarthRights International": {
+   "employees": 40,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Center for Climate and Energy Solutions": {
+   "employees": 54,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Up for Growth": {
+   "employees": 8,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "National Audubon Society": {
+   "employees": 1185,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Clean Air Task Force": {
+   "employees": 123,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Center for American Progress": {
+   "employees": 360,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Employ America": {
+   "employees": 0,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Abundance Institute": {
+   "employees": 14,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Foundation for American Innovation": {
+   "employees": 19,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "R Street Institute": {
+   "employees": 90,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "ClearPath": {
+   "employees": 83,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "American Conservation Coalition": {
+   "employees": 34,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Securing America's Future Energy": {
+   "employees": 80,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Citizens for Responsible Energy Solutions": {
+   "employees": 0,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Americans for a Clean Energy Grid": {
+   "employees": 7,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Pacific Legal Foundation": {
+   "employees": 180,
+   "year": 2025,
+   "entities_counted": 1,
+   "entities_missing": 0
+  },
+  "Americans for Prosperity": {
+   "employees": 616,
+   "year": 2024,
+   "entities_counted": 1,
+   "entities_missing": 0
+  }
+ }
+}

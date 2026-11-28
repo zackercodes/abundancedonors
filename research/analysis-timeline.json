@@ -1,0 +1,1080 @@
+{
+ "generated": "2026-11-27",
+ "method": "For each group in orgs.json with a side (57) and each union with a position in research/unions.json, the evidence URL was opened and the web was searched for an earlier statement. Coalition letters were downloaded as PDFs and the signer lists searched by name (Oct 5, Oct 6, Oct 21, Oct 27, Oct 28 and three Nov 9 letters, plus the Senate committee's endorsement list). 'date' is the earliest public statement, quote, analysis or sign-on about S. 5653 that was opened and read; where that first item took no clear side, 'side_declared_date' gives the first explicit for/against statement. 'side' is the group's side as the site records it. Pages that block automated fetches were read from the Internet Archive and the archive URL is given.",
+ "caveats": [
+  "A first date is the earliest item found, not proof that nothing earlier exists. Groups whose first date is a coalition letter (The Wilderness Society, Oceana, Greenpeace USA and others) may have said something sooner on social media or in outlets not searched.",
+  "Dates from the Senate EPW release (Oct 7) are the release date; the quotes in it may have been given up to a week earlier.",
+  "Teamsters, SMART, Iron Workers, Boilermakers, Local 798 and the New Mexico trades council are dated Nov 12 because that is the only source found; the Senate list credits a joint letter that was not located.",
+  "Procedural vote tallies for Nov 9, Nov 16 and Nov 18 come from Wikipedia and news reports, not Senate roll calls. Only the Nov 19 passage vote was checked against the Senate roll call.",
+  "Congress.gov returned HTTP 403, so introduction is dated from the sponsors' release and no committee action could be confirmed either way.",
+  "Wikipedia says utilities (EEI, APPA, Large Public Power Council) moved from opposed to support after the Nov 7 amendment. They are outside this list and were not checked.",
+  "Signer counts of 215 (Oct 6) and 140 (Oct 28) are from the site's data and Bloomberg Government; only the Oct 5 count (222) was re-counted.",
+  "The NAACP entry is the national NAACP; Earthjustice signed the Nov 9 letter as Earthjustice Action; several supporters signed through their 501(c)(4) arms (ClearPath Action, ACC Action, C2ES Action, BPC Action, Inclusive Abundance Action, Up for Growth Action)."
+ ],
+ "milestones": [
+  {
+   "date": "2026-09-30",
+   "what": "S. 5653 introduced by Senators Heinrich, Lee, Capito and Whitehouse; bill text made public the same day (the day before the pre-election recess, per Wikipedia).",
+   "url": "https://www.energy.senate.gov/press/dem/heinrich-lee-capito-and-whitehouse-introduce-bipartisan-american-affordability-and-jobs-act-of-2026/"
+  },
+  {
+   "date": null,
+   "what": "Committee markup: none found. No hearing or markup of S. 5653 appears in any source opened; Sen. Merkley said on Nov 9-10 that the bill 'has never had a public hearing' (quoted in Common Dreams). Congress.gov's action page returned HTTP 403 and was not read.",
+   "url": "https://www.commondreams.org/news/senate-advances-permitting-reform"
+  },
+  {
+   "date": "2026-10-05",
+   "what": "First mass opposition letter: 222 groups ask Schumer and Jeffries not to move the bill this Congress (signer count checked against the PDF).",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "date": "2026-10-06",
+   "what": "Letter led by the Center for Biological Diversity against the bill's Endangered Species Act provisions (site data counts 215 signers; count not re-checked).",
+   "url": "https://biologicaldiversity.org/programs/government-affairs/pdfs/Oppose-ESA-attacks-in-permitting-deal.pdf"
+  },
+  {
+   "date": "2026-10-07",
+   "what": "Senate EPW Republicans publish a 'What they're saying' release quoting about 38 supporting organizations, including LIUNA, the UA and the Operating Engineers.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/"
+  },
+  {
+   "date": "2026-10-19",
+   "what": "NCAI president says the bill 'should be killed' unless its historic-preservation title changes significantly; NCAI asks senators to pull the Nov 9 vote.",
+   "url": "https://news.bgov.com/bloomberg-government-news/tribes-urge-senators-to-nix-permitting-bill-vote-over-concerns"
+  },
+  {
+   "date": "2026-10-21",
+   "what": "API-led stakeholder letter to the four congressional leaders urging floor action (signers include the Pennsylvania State Building & Construction Trades Council and Steamfitters Local 420).",
+   "url": "https://www.api.org/-/media/Files/misc/2026/Leadership-Stakeholder-Letter-BAAJA.pdf"
+  },
+  {
+   "date": "2026-10-27",
+   "what": "Pacific Legal Foundation-led coalition letter of conservative and free-market groups urging Congress to pass S. 5653.",
+   "url": "https://pacificlegal.org/wp-content/uploads/2026/10/S.5653-BAAJA-Coalition-Letter_Organizations.pdf"
+  },
+  {
+   "date": "2026-10-28",
+   "what": "Letter from about 140 groups to Whitehouse, Heinrich and Schumer opposing the 'project certainty' provisions (the 140 figure is Bloomberg Government's; not re-counted).",
+   "url": "https://www.biologicaldiversity.org/programs/government-affairs/pdfs/Oppose%20BAAJA%20Project%20Certainty%20Letter.pdf"
+  },
+  {
+   "date": "2026-11-07",
+   "what": "Sponsors release a substitute (manager's) amendment with clarifying, conforming and technical changes in response to feedback since introduction.",
+   "url": "https://www.energy.senate.gov/press/dem/heinrich-whitehouse-capito-lee-release-substitute-amendment-to-bipartisan-american-affordability-and-jobs-act-of-2026/"
+  },
+  {
+   "date": "2026-11-08",
+   "what": "Eleven tribal organizations, including NCAI and NARF, say the revisions do not fix Title III and ask Congress to halt the bill.",
+   "url": "https://www.ncai.org/news/tribal-organizations-urge-congress-to-halt-baaja-over-threats-to-tribal-sovereignty-and-sacred-places"
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Senate invokes cloture on the motion to proceed, 73-25 (vehicle: H.R. 2347). Tally from Common Dreams and Wikipedia; the roll call itself was not opened. Same day: 85-organization support letter, pro-housing coalition letter, and a seven-group 'vote no' letter published by Defenders of Wildlife.",
+   "url": "https://www.commondreams.org/news/senate-advances-permitting-reform"
+  },
+  {
+   "date": "2026-11-12",
+   "what": "AFL-CIO sends senators its letter supporting the bill; Senate Energy Committee Democrats announce the AFL-CIO and building-trades endorsements the same day.",
+   "url": "https://www.energy.senate.gov/press/dem/afl-cio-and-nations-largest-building-trades-endorse-heinrichs-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Senate votes 70-27 to end debate on the substitute text. Source is Wikipedia (citing The Hill); not checked against the roll call.",
+   "url": "https://en.wikipedia.org/wiki/Bipartisan_American_Affordability_and_Jobs_Act_of_2026"
+  },
+  {
+   "date": "2026-11-18",
+   "what": "Final cloture vote, 65-31. Source is Wikipedia (citing The Hill); not checked against the roll call.",
+   "url": "https://en.wikipedia.org/wiki/Bipartisan_American_Affordability_and_Jobs_Act_of_2026"
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Senate passes the bill 62-33 (5 not voting) as H.R. 2347, as amended; Senate roll call vote 270, 9:30 PM.",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.htm"
+  },
+  {
+   "date": "2026-11-27",
+   "what": "No House action found as of this date in any source opened.",
+   "url": "https://en.wikipedia.org/wiki/Bipartisan_American_Affordability_and_Jobs_Act_of_2026"
+  }
+ ],
+ "positions": [
+  {
+   "name": "Center for Biological Diversity",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Press release on introduction day: 'We'll fight this disgraceful legislation to make sure it doesn't become law.' Also quoted that day in Common Dreams.",
+   "url": "https://biologicaldiversity.org/w/news/press-releases/democrats-abandon-environmental-laws-to-advance-pro-fossil-fuel-permitting-reform-2026-09-30/"
+  },
+  {
+   "name": "Defenders of Wildlife",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "CEO Andrew Bowman on introduction day: the deal 'would bulldoze America's most important wildlife law'. Signed the Oct 5 letter and led the Nov 9 'vote no' letter.",
+   "url": "https://www.commondreams.org/news/warnings-over-senate-permitting-deal"
+  },
+  {
+   "name": "NRDC",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "First reaction from CEO Manish Bapna on introduction day: the transmission provisions are 'desperately needed' but 'there are stark tradeoffs'; no verdict yet. NRDC first said it 'opposes the bill as currently written' on Nov 8, after the amendment.",
+   "url": "https://www.nrdc.org/press-releases/permitting-bill-desperately-needed-must-improve",
+   "side_declared_date": "2026-11-08",
+   "side_declared_url": "https://www.nrdc.org/press-releases/nrdc-senate-permitting-bill-still-needs-improvements"
+  },
+  {
+   "name": "Oil Change International",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "Collin Rees on introduction day: 'This dirty deal threatens to raise electricity prices for working families.' Signed the Oct 5 and Oct 28 letters.",
+   "url": "https://www.commondreams.org/news/warnings-over-senate-permitting-deal"
+  },
+  {
+   "name": "Sierra Club",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Holly Bender on introduction day: 'We are still reviewing this new 400+ page package', with sharp criticism of the fossil fuel benefits. First said it 'cannot support this bill as currently written' on Nov 6. Only the Montana chapter is on the Oct 5 letter.",
+   "url": "http://web.archive.org/web/20261108192213/https://www.sierraclub.org/press-releases/2026/09/sierra-club-reaction-permitting-bill-introduction",
+   "original_url": "https://www.sierraclub.org/press-releases/2026/09/sierra-club-reaction-permitting-bill-introduction",
+   "side_declared_date": "2026-11-06",
+   "side_declared_url": "http://web.archive.org/web/20261117180004/https://www.sierraclub.org/press-releases/2026/11/sierra-club-we-cannot-support-permitting-bill-currently-written",
+   "url_note": "sierraclub.org blocks automated fetches; the Internet Archive copy was read"
+  },
+  {
+   "name": "Southern Environmental Law Center",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Press release on introduction day: the bill 'reads like total capitulation to the fossil fuel industry'.",
+   "url": "https://www.selc.org/?p=44520"
+  },
+  {
+   "name": "Advanced Energy United",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "'Advanced Energy Industry Welcomes Federal Permitting Reform Deal'.",
+   "url": "https://advancedenergyunited.org/press-releases/federal-permitting-reform-deal-sep302026/",
+   "in_orgs_json": false
+  },
+  {
+   "name": "American Clean Power Association",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "ACP statement on introduction day.",
+   "url": "https://cleanpower.org/news/acp-statement-on-bipartisan-american-affordability-and-jobs-act-of-2026/",
+   "in_orgs_json": false
+  },
+  {
+   "name": "Americans for a Clean Energy Grid",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "Board president Patrick Hughes on introduction day: the bill 'puts the solution, a stronger and better-connected transmission system, at the center' (Solar Power World). Supportive, though the quote read does not use the word endorse; ACEG is on the Senate committee's endorsement list.",
+   "url": "https://www.solarpowerworldonline.com/2026/09/grid-reform-bill-introduced-in-senate/"
+  },
+  {
+   "name": "Breakthrough Institute",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Press release on introduction day: 'proud to support' the bill.",
+   "url": "http://web.archive.org/web/20261030060501/https://thebreakthrough.org/press/release-breakthrough-institute-statement-on-the-bipartisan-american-affordability-and-jobs-act-of-2026",
+   "original_url": "https://thebreakthrough.org/press/release-breakthrough-institute-statement-on-the-bipartisan-american-affordability-and-jobs-act-of-2026",
+   "url_note": "live page returns HTTP 403; the Internet Archive copy was read"
+  },
+  {
+   "name": "Center for Climate and Energy Solutions",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Statement from Nat Keohane on introduction day welcoming the bill; C2ES Action co-organized the Nov 9 letter.",
+   "url": "https://www.c2es.org/press-release/nat-keohane-on-introduction-of-the-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "Clean Energy Buyers Association",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "CEO Rich Powell statement encouraging lawmakers to advance the bill.",
+   "url": "https://ceba.org/statement-from-ceba-ceo-rich-powell-on-the-bipartisan-american-affordability-and-jobs-act/",
+   "in_orgs_json": false
+  },
+  {
+   "name": "Niskanen Center",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Press release on introduction day: 'strongly supports the introduction' of the bill.",
+   "url": "https://www.niskanencenter.org/niskanen-center-supports-introduction-of-the-bipartisan-american-affordability-and-jobs-act-of-2026/"
+  },
+  {
+   "name": "Pacific Legal Foundation",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Press release on introduction day urging Congress to enact the bill; led the Oct 27 coalition letter.",
+   "url": "https://pacificlegal.org/press-release/plf-urges-congress-to-enact-bipartisan-permitting-reform-bill/"
+  },
+  {
+   "name": "Third Way",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "'Third Way Applauds Bipartisan Permitting Deal' (Ryan Fitzpatrick), introduction day. Oct 5 statement rebuts the green groups' opposition.",
+   "url": "https://www.thirdway.org/press/third-way-applauds-bipartisan-permitting-deal"
+  },
+  {
+   "name": "Citizens' Climate Lobby",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-02",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "'CCL endorses Bipartisan American Affordability and Jobs Act' (blog post, Oct 2).",
+   "url": "https://citizensclimatelobby.org/blog/policy/ccl-endorses-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "Evergreen Action",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-02",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "First comment found: policy VP Pete Wyckoff backs the transmission and clean energy parts but says the group is still reviewing the whole bill (Inside Climate News). Endorsed on Nov 7: 'The Senate should pass this bill'.",
+   "url": "https://insideclimatenews.org/?p=114482",
+   "side_declared_date": "2026-11-07",
+   "side_declared_url": "https://www.evergreenaction.com/news/evergreen-congress-should-pass-the-bipartisan-american-affordability-and-jobs-act-baaja/"
+  },
+  {
+   "name": "American Bird Conservancy",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "Climate Justice Alliance",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter and the Oct 28 letter. Its own letter to Heinrich and Whitehouse (cited on the site) was not found; its campaign page carries no date.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "EarthRights International",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "Environmental Law & Policy Center",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "Food & Water Watch",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter and the Oct 28 letter.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "Friends of the Earth",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Friends of the Earth Action signed the 222-group letter; FoE also signed the Oct 6, Oct 28 and Nov 9 letters.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "GreenLatinos",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter; also the Oct 28 and Nov 9 letters.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "Greenpeace USA",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter. No statement of its own found.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "Southern Utah Wilderness Alliance",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter and the Oct 6 letter.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "WE ACT for Environmental Justice",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "Xerces Society",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-05",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 222-group letter.",
+   "url": "https://punchbowl.news/wp-content/uploads/Permitting-Reform-Opposition-Letter_10.5.26.pdf"
+  },
+  {
+   "name": "Animal Legal Defense Fund",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-06",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the Oct 6 letter against the Endangered Species Act provisions.",
+   "url": "https://biologicaldiversity.org/programs/government-affairs/pdfs/Oppose-ESA-attacks-in-permitting-deal.pdf"
+  },
+  {
+   "name": "International Fund for Animal Welfare",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-06",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the Oct 6 letter against the Endangered Species Act provisions.",
+   "url": "https://biologicaldiversity.org/programs/government-affairs/pdfs/Oppose-ESA-attacks-in-permitting-deal.pdf"
+  },
+  {
+   "name": "Americans for Prosperity",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "Brent Gardner quoted in the Senate EPW release applauding the bill's introduction; signed the Oct 27 letter urging passage; Nov 9 release urges a yes vote.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/"
+  },
+  {
+   "name": "Bipartisan Policy Center",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "BPC's Xan Fishman and BPC Action's Michele Stockwell quoted in the Senate EPW release; BPC Action urges swift action to get the bill to the President. BPC Action signed the Nov 9 letter.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/"
+  },
+  {
+   "name": "Ceres",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "Zach Friedman quoted in the Senate EPW supporter release: supports the package and urges lawmakers to advance it. Signed the Nov 9 letter.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/"
+  },
+  {
+   "name": "Climate Leadership Council",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "Quoted in the Senate EPW release as 'encouraged by progress'; stops short of urging passage.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/",
+   "in_orgs_json": false
+  },
+  {
+   "name": "Inclusive Abundance",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "Inclusive Abundance Action president Derek Kaufman quoted in the Senate EPW release calling the deal a major win. Led the Nov 9 pro-housing letter.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/"
+  },
+  {
+   "name": "International Union of Operating Engineers (IUOE)",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "General President John L. Downey supports passage in the Senate EPW release; on Nov 9 he wrote Thune and Schumer that the IUOE 'fully supports' the bill and asked for a yes on cloture.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/",
+   "later_url": "https://www.iuoe.org/images/uploads/gp-message/Bipartisan_American_Affordability_and_Jobs_Act_2026_11_09.pdf"
+  },
+  {
+   "name": "Laborers' International Union of North America (LIUNA)",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "General President Brent Booker, in the Senate EPW release, urges lawmakers in both parties to pass the bill.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/"
+  },
+  {
+   "name": "Progressive Policy Institute",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "Colin Mortimer quoted in the Senate EPW supporter release: the bill would build infrastructure faster and lower costs. No PPI release of its own found.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/"
+  },
+  {
+   "name": "Searchlight Institute",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "policy brief",
+   "what": "'BAAJA is a Good Deal' by Jane Flegal and Pavan Venkatakrishnan (Oct 7); quoted the same day in the Senate EPW release.",
+   "url": "http://web.archive.org/web/20261110023201/https://www.searchlightinstitute.org/research/the-bipartisan-american-affordability-and-jobs-act-baaja-is-a-good-deal/",
+   "original_url": "https://www.searchlightinstitute.org/research/the-bipartisan-american-affordability-and-jobs-act-baaja-is-a-good-deal/",
+   "url_note": "live page returns HTTP 403; the Internet Archive copy was read"
+  },
+  {
+   "name": "United Association of Plumbers and Pipefitters (UA)",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "General President Mark McManus backs the bill in the Senate EPW release; the UA signed the Nov 9 letter.",
+   "url": "https://www.epw.senate.gov/press/rep/what-they-re-saying-bipartisan-permitting-reform-will-deliver-cheaper-energy-more-jobs-responsible-growth/"
+  },
+  {
+   "name": "Citizens for Responsible Energy Solutions",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-09",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "'CRES Endorses Bipartisan American Affordability and Jobs Act, Urges Swift Passage'.",
+   "url": "https://cresenergy.com/press-releases/cres-endorses-bipartisan-american-affordability-and-jobs-act-urges-swift-passage/"
+  },
+  {
+   "name": "Institute for Progress",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-12",
+   "date_precision": "day",
+   "form": "analysis",
+   "what": "Earliest dated item: 'How the Permitting Deal Works' (Oct 12), which calls it 'the most comprehensive permitting bill yet'. IFP's Statement of Support ('We urge Congress to send it to the president's desk') carries no date; IFP signed both Nov 9 letters.",
+   "url": "https://ifp.org/how-the-permitting-deal-works/",
+   "undated_statement_url": "https://ifp.org/wp-content/uploads/IFP-Permitting-Reform-Statement-of-Support.pdf"
+  },
+  {
+   "name": "National Congress of American Indians",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-19",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "President Mark Macarro at NCAI's conference: 'this bill should be killed' unless the historic-preservation title changes significantly. Joined the Nov 8 tribal statement asking Congress to halt the bill.",
+   "url": "https://news.bgov.com/bloomberg-government-news/tribes-urge-senators-to-nix-permitting-bill-vote-over-concerns"
+  },
+  {
+   "name": "Earthjustice",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-20",
+   "date_precision": "day",
+   "form": "analysis",
+   "what": "Earliest Earthjustice item found: its critical 'Guide to the Impacts' of the bill (published Oct 20). President Abigail Dillen's Oct 28 piece attacks the bill outright; Earthjustice Action signed the Nov 9 'vote no' letter; Nov 10 article calls the amended deal 'fatally flawed'. No introduction-day press release was found, so an earlier statement may exist.",
+   "url": "https://earthjustice.org/?p=57564",
+   "side_declared_date": "2026-10-28",
+   "side_declared_url": "https://earthjustice.org/experts/abigail-dillen/what-will-baaja-do-whatever-the-trump-administration-wants"
+  },
+  {
+   "name": "Pennsylvania State Building & Construction Trades Council",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-10-21",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the API-led stakeholder letter urging floor action; Steamfitters Local 420 signed too.",
+   "url": "https://www.api.org/-/media/Files/misc/2026/Leadership-Stakeholder-Letter-BAAJA.pdf"
+  },
+  {
+   "name": "Securing America's Future Energy",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-21",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Press release: SAFE's Energy Security Leadership Council urges swift passage. Signed the Nov 9 letter.",
+   "url": "https://secureenergy.org/press-release-eslc-bipartisan-permitting-bill/"
+  },
+  {
+   "name": "Union of Concerned Scientists",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-27",
+   "date_precision": "day",
+   "form": "blog post",
+   "what": "David Watkins blog post: the bill would be 'the most significant reversal in environmental and community protections in decades'. A Nov 9 UCS news release says the amendment fails to improve the bill.",
+   "url": "https://blog.ucs.org/david-watkins/the-senate-permitting-deal-could-lock-in-fossil-fuel-dominance-for-generations/"
+  },
+  {
+   "name": "Abundance Institute",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-27",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Taylor Barkley signed the Pacific Legal Foundation-led letter urging Congress to pass S. 5653.",
+   "url": "https://pacificlegal.org/wp-content/uploads/2026/10/S.5653-BAAJA-Coalition-Letter_Organizations.pdf"
+  },
+  {
+   "name": "American Conservation Coalition",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-27",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "ACC Action president Chris Barnard signed the Oct 27 letter; also on the Nov 9 letter.",
+   "url": "https://pacificlegal.org/wp-content/uploads/2026/10/S.5653-BAAJA-Coalition-Letter_Organizations.pdf"
+  },
+  {
+   "name": "ClearPath",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-27",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "ClearPath Action CEO Jeremy Harrell signed the Oct 27 letter; also on the Nov 9 letter. No introduction-day statement found.",
+   "url": "https://pacificlegal.org/wp-content/uploads/2026/10/S.5653-BAAJA-Coalition-Letter_Organizations.pdf"
+  },
+  {
+   "name": "Foundation for American Innovation",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-27",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Emmet Penney signed the Pacific Legal Foundation-led letter.",
+   "url": "https://pacificlegal.org/wp-content/uploads/2026/10/S.5653-BAAJA-Coalition-Letter_Organizations.pdf"
+  },
+  {
+   "name": "R Street Institute",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-10-27",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the Oct 27 letter, then the Nov 9 letter; Nov 19 statement commends Senate passage. Its 'BAAJA Blast' explainers in October were not dated here.",
+   "url": "https://pacificlegal.org/wp-content/uploads/2026/10/S.5653-BAAJA-Coalition-Letter_Organizations.pdf"
+  },
+  {
+   "name": "Conservation Law Foundation",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-28",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the Oct 28 letter opposing the project-certainty provisions.",
+   "url": "https://www.biologicaldiversity.org/programs/government-affairs/pdfs/Oppose%20BAAJA%20Project%20Certainty%20Letter.pdf"
+  },
+  {
+   "name": "Surfrider Foundation",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-10-28",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the Oct 28 letter.",
+   "url": "https://www.biologicaldiversity.org/programs/government-affairs/pdfs/Oppose%20BAAJA%20Project%20Certainty%20Letter.pdf"
+  },
+  {
+   "name": "Native American Rights Fund",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-11-05",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "NARF attorneys criticise the bill's Section 106 changes in High Country News (Nov 5); NARF then signed the Nov 8 statement of 11 tribal organizations. HCN links a NARF analysis whose file name suggests Oct 16; that document was not opened.",
+   "url": "https://www.hcn.org/?p=348172"
+  },
+  {
+   "name": "Public Citizen",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-11-06",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Announced opposition: 'the bill's drawbacks are greater, more immediate, and more certain' than its transmission benefits.",
+   "url": "https://www.citizen.org/news/public-citizen-opposes-senate-permitting-bill/"
+  },
+  {
+   "name": "International Brotherhood of Electrical Workers (IBEW)",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-06",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "President Kenneth W. Cooper: 'The IBEW strongly supports' the bill.",
+   "url": "https://ibew.org/press-release/bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "Oceana",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-11-09",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Beth Lowell signed the Nov 9 'vote no' letter. Not on the earlier letters; no earlier statement found.",
+   "url": "https://defenders.org/sites/default/files/2026-11/Group-Opposition-Letter-BAAJA-S.5653.pdf"
+  },
+  {
+   "name": "The Wilderness Society",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-11-09",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "President Tracy Stone-Manning signed the Nov 9 letter urging senators to vote no on the motion to proceed and on passage. The national group is not on the Oct 5, Oct 6 or Oct 28 letters; no earlier statement found.",
+   "url": "https://defenders.org/sites/default/files/2026-11/Group-Opposition-Letter-BAAJA-S.5653.pdf"
+  },
+  {
+   "name": "Chamber of Progress",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-11-09",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 85-organization letter. The site cites an Oct 6 post ('It's a BAAJA Blast! Now pass it.') that was not found, so the first date may be earlier.",
+   "url": "https://www.c2es.org/wp-content/uploads/2026/11/Sign-on-Letter_Bipartisan-American-Affordability-and-Jobs-Act-of-2026_Senate-Committee-Leadership-1.pdf",
+   "in_orgs_json": false
+  },
+  {
+   "name": "Up for Growth",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-11-09",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Up for Growth Action signed the pro-housing coalition letter urging passage. No earlier statement found.",
+   "url": "https://iai-website-storage-prod.s3.amazonaws.com/upload/abundance_landscape/pdf/housing-letter-of-support-on-baaja.pdf"
+  },
+  {
+   "name": "Utility Workers Union of America (UWUA)",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-09",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "Signed the 85-organization letter urging passage.",
+   "url": "https://www.c2es.org/wp-content/uploads/2026/11/Sign-on-Letter_Bipartisan-American-Affordability-and-Jobs-Act-of-2026_Senate-Committee-Leadership-1.pdf"
+  },
+  {
+   "name": "YIMBY Action",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-11-09",
+   "date_precision": "day",
+   "form": "coalition letter",
+   "what": "YIMBY Action and chapters signed the pro-housing coalition letter.",
+   "url": "https://iai-website-storage-prod.s3.amazonaws.com/upload/abundance_landscape/pdf/housing-letter-of-support-on-baaja.pdf",
+   "in_orgs_json": false
+  },
+  {
+   "name": "Environment America",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-11-10",
+   "date_precision": "day",
+   "form": "news quote",
+   "what": "Executive director Lisa Frank, quoted after the Nov 9 vote: 'We shouldn't and don't need to endanger our wildlife just to save a few dollars on gas.' A search result points to an Environment America release that was not opened, so an earlier date is possible.",
+   "url": "https://www.commondreams.org/news/senate-advances-permitting-reform"
+  },
+  {
+   "name": "NAACP",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-11-10",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Statement after the Senate advanced the bill: 'The NAACP strongly opposes BAAJA'. No earlier NAACP statement found.",
+   "url": "https://naacp.org/articles/naacp-condemns-senate-advancement-baaja-bill"
+  },
+  {
+   "name": "AFL-CIO",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "form": "letter",
+   "what": "Letter to senators from Government Affairs Director Jody Calemine: 'I am writing to urge you to support' BAAJA. Announced the same day by Senate Energy Committee Democrats. No earlier AFL-CIO statement on the bill found.",
+   "url": "http://web.archive.org/web/20261117052356/https://aflcio.org/about/advocacy/legislative-alerts/letter-supporting-legislation-would-reform-permitting",
+   "original_url": "https://aflcio.org/about/advocacy/legislative-alerts/letter-supporting-legislation-would-reform-permitting",
+   "url_note": "aflcio.org returns HTTP 403 to automated fetches; the Internet Archive copy was read",
+   "also_union": true
+  },
+  {
+   "name": "International Brotherhood of Boilermakers",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "form": "endorsement list",
+   "what": "Named as an endorser in the Senate Energy Committee Democrats' Nov 12 labor release; the committee's endorsement list credits a joint letter or the union's own post, which was not found. The underlying item may be dated earlier.",
+   "url": "https://www.energy.senate.gov/press/dem/afl-cio-and-nations-largest-building-trades-endorse-heinrichs-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "International Brotherhood of Teamsters",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "form": "endorsement list",
+   "what": "Named as an endorser in the Senate Energy Committee Democrats' Nov 12 labor release; the committee's endorsement list credits a joint letter or the union's own post, which was not found. The underlying item may be dated earlier.",
+   "url": "https://www.energy.senate.gov/press/dem/afl-cio-and-nations-largest-building-trades-endorse-heinrichs-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "Iron Workers",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "form": "endorsement list",
+   "what": "Named as an endorser in the Senate Energy Committee Democrats' Nov 12 labor release; the committee's endorsement list credits a joint letter or the union's own post, which was not found. The underlying item may be dated earlier.",
+   "url": "https://www.energy.senate.gov/press/dem/afl-cio-and-nations-largest-building-trades-endorse-heinrichs-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "New Mexico Building and Construction Trades Council",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "form": "endorsement list",
+   "what": "Named as an endorser in the Senate Energy Committee Democrats' Nov 12 labor release; the committee's endorsement list credits a joint letter or the union's own post, which was not found. The underlying item may be dated earlier.",
+   "url": "https://www.energy.senate.gov/press/dem/afl-cio-and-nations-largest-building-trades-endorse-heinrichs-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "North America's Building Trades Unions (NABTU)",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "form": "endorsement list",
+   "what": "Named as an endorser in the Senate Energy Committee Democrats' labor release. The site cites a Nov 10 Capito release quoting a McGarvey letter; that quote was not found in the page text read, so Nov 12 is the date confirmed here.",
+   "url": "https://www.energy.senate.gov/press/dem/afl-cio-and-nations-largest-building-trades-endorse-heinrichs-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "Pipeliners Local 798",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "form": "endorsement list",
+   "what": "Named as an endorser in the Senate Energy Committee Democrats' Nov 12 labor release; the committee's endorsement list credits a joint letter or the union's own post, which was not found. The underlying item may be dated earlier.",
+   "url": "https://www.energy.senate.gov/press/dem/afl-cio-and-nations-largest-building-trades-endorse-heinrichs-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "SMART (Sheet Metal, Air, Rail and Transportation Workers)",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "form": "endorsement list",
+   "what": "Named as an endorser in the Senate Energy Committee Democrats' Nov 12 labor release; the committee's endorsement list credits a joint letter or the union's own post, which was not found. The underlying item may be dated earlier.",
+   "url": "https://www.energy.senate.gov/press/dem/afl-cio-and-nations-largest-building-trades-endorse-heinrichs-bipartisan-american-affordability-and-jobs-act/"
+  },
+  {
+   "name": "Rhode Island Building & Construction Trades Council",
+   "kind": "union",
+   "side": "for",
+   "date": "2026-11-19",
+   "date_precision": "day",
+   "form": "op-ed",
+   "what": "President Michael F. Sabitoni's Boston Globe commentary: the council backs the bipartisan permitting push. The page's publication stamp is Nov 19; the URL path says Nov 20.",
+   "url": "https://www.bostonglobe.com/2026/11/20/metro/ri-commentary-energy-construction-jobs-unions/"
+  },
+  {
+   "name": "National Wildlife Federation",
+   "kind": "group",
+   "side": "against",
+   "date": "2026-11-20",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Statement the day after Senate passage: the bill has too many flaws to be rushed through the lame duck; asks the House to write its own bill next year. No earlier NWF statement found.",
+   "url": "https://www.nwf.org/Home/Latest-News/Press-Releases/2026/11-20-26-BAAJA-House"
+  },
+  {
+   "name": "Employ America",
+   "kind": "group",
+   "side": "for",
+   "date": "2026-11-20",
+   "date_precision": "day",
+   "form": "statement",
+   "what": "Statement applauding Senate passage and urging the House to act. The site also cites a Nov 6 jobs analysis, which was not found or opened, so the first date may be earlier.",
+   "url": "https://www.employamerica.org/applauding-the-senates-passage-of-the-bipartisan-american-affordability-and-jobs-act-of-2026/"
+  }
+ ],
+ "movers": [
+  {
+   "name": "NRDC",
+   "from": {
+    "date": "2026-09-30",
+    "stance": "No verdict: transmission provisions 'desperately needed'; 'the question is do those benefits outweigh the cost of the rollbacks'",
+    "url": "https://www.nrdc.org/press-releases/permitting-bill-desperately-needed-must-improve"
+   },
+   "to": {
+    "date": "2026-11-08",
+    "stance": "'NRDC opposes the bill as currently written' (after the manager's amendment)",
+    "url": "https://www.nrdc.org/press-releases/nrdc-senate-permitting-bill-still-needs-improvements"
+   },
+   "note": "Hardened over 39 days. An Oct 19 NRDC analysis named five areas it wanted fixed; the Nov 8 release says the amendment did not fix them."
+  },
+  {
+   "name": "Sierra Club",
+   "from": {
+    "date": "2026-09-30",
+    "stance": "'We are still reviewing this new 400+ page package' (critical, no verdict)",
+    "url": "http://web.archive.org/web/20261108192213/https://www.sierraclub.org/press-releases/2026/09/sierra-club-reaction-permitting-bill-introduction"
+   },
+   "to": {
+    "date": "2026-11-06",
+    "stance": "'The Sierra Club cannot support this bill as currently written'; on Nov 8 said the amended draft 'remains deeply flawed'",
+    "url": "http://web.archive.org/web/20261117180004/https://www.sierraclub.org/press-releases/2026/11/sierra-club-we-cannot-support-permitting-bill-currently-written"
+   },
+   "note": "Hardened three days after the midterms and three days before the first Senate vote. Internet Archive copies read because sierraclub.org blocks automated fetches."
+  },
+  {
+   "name": "Evergreen Action",
+   "from": {
+    "date": "2026-10-02",
+    "stance": "Supports the transmission and clean energy parts but is 'still reviewing the whole bill' (Inside Climate News)",
+    "url": "https://insideclimatenews.org/?p=114482"
+   },
+   "to": {
+    "date": "2026-11-07",
+    "stance": "'The Senate should pass this bill when it comes to a vote' (the day the manager's amendment came out)",
+    "url": "https://www.evergreenaction.com/news/evergreen-congress-should-pass-the-bipartisan-american-affordability-and-jobs-act-baaja/"
+   },
+   "note": "The clearest move toward the bill. Before the bill existed, Evergreen's Jan 27, 2026 release was headlined 'No Permitting Deal While Trump Sabotages Clean Energy and Ignores the Law' (https://www.evergreenaction.com/news/evergreen-action-no-permitting-deal-while-trump-sabotages-clean-energy-and-ignores-the-law/)."
+  },
+  {
+   "name": "National Congress of American Indians",
+   "from": {
+    "date": "2026-10-19",
+    "stance": "Conditional: the bill 'should be killed' unless 'significant changes' are made to the historic-preservation title",
+    "url": "https://news.bgov.com/bloomberg-government-news/tribes-urge-senators-to-nix-permitting-bill-vote-over-concerns"
+   },
+   "to": {
+    "date": "2026-11-08",
+    "stance": "After the revisions: with ten other tribal organizations, asks Congress to halt the bill until the next Congress or strike Title III entirely",
+    "url": "https://www.ncai.org/news/tribal-organizations-urge-congress-to-halt-baaja-over-threats-to-tribal-sovereignty-and-sacred-places"
+   },
+   "note": "Hardened from conditional to outright after the manager's amendment."
+  },
+  {
+   "name": "Environmental Defense Fund (no side taken)",
+   "from": {
+    "date": "2026-11-09",
+    "stance": "'A positive vote in the Senate today will allow the process to move forward'",
+    "url": "https://www.edf.org/media/statement-senate-hold-initial-vote-permitting-bill"
+   },
+   "to": {
+    "date": "2026-11-20",
+    "stance": "'We're disappointed that the Senate did not adopt improvements'; asks the House to make meaningful changes",
+    "url": "https://www.edf.org/media/statement-us-senate-passage-permitting-reform-legislation"
+   },
+   "note": "Never endorsed or opposed; cooled between the first vote and passage."
+  }
+ ],
+ "movers_unverified": [
+  {
+   "name": "IBEW",
+   "claim": "The site's union data says the IBEW told Heatmap on Oct 7 it was still reviewing the bill, then endorsed on Nov 6.",
+   "status": "The Nov 6 endorsement was opened and confirmed. The Oct 7 Heatmap item could not be found or opened (Heatmap pages returned as paywalled), so the 'from' side is unconfirmed.",
+   "to_url": "https://ibew.org/press-release/bipartisan-american-affordability-and-jobs-act/"
+  }
+ ],
+ "no_side": [
+  {
+   "name": "Environmental Defense Fund",
+   "dates": [
+    "2026-11-09",
+    "2026-11-20"
+   ],
+   "what": "Took no side; see movers.",
+   "url": "https://www.edf.org/media/statement-us-senate-passage-permitting-reform-legislation"
+  },
+  {
+   "name": "National Audubon Society, Clean Air Task Force, Center for American Progress",
+   "dates": [],
+   "what": "Listed on the site as no position; not re-opened in this pass. Local Audubon chapters, not the national society, appear on the Oct 5, Oct 6 and Oct 28 opposition letters.",
+   "url": null
+  }
+ ],
+ "undated": [
+  {
+   "name": "League of Conservation Voters",
+   "why": "No LCV statement, letter or sign-on about this bill was found. LCV is not on the Oct 5, Oct 6, Oct 28 or Nov 9 letters; lcv.org searches returned only 2022-2025 permitting statements; the site's evidence page (foe.org/oppose-baaja-resources) returned HTTP 403 and has no Internet Archive copy."
+  },
+  {
+   "name": "AFL-CIO affiliates with no position of their own",
+   "why": "No statement found for the Carpenters, Bricklayers, Painters, Insulators, Elevator Constructors, Steelworkers, UAW, CWA, SEIU, AFSCME, AFT, NEA, UFCW, Machinists, TWU, ATU, BlueGreen Alliance, Climate Jobs National Resource Center, the California building trades council or the California Labor Federation; they do not appear in any letter or release opened here. Not re-searched one by one in this pass."
+  }
+ ],
+ "summary": {
+  "first_positions_by_date": {
+   "2026-09-30": {
+    "for": 9,
+    "against": 6
+   },
+   "2026-10-02": {
+    "for": 2,
+    "against": 0
+   },
+   "2026-10-05": {
+    "for": 0,
+    "against": 11
+   },
+   "2026-10-06": {
+    "for": 0,
+    "against": 2
+   },
+   "2026-10-07": {
+    "for": 10,
+    "against": 0
+   },
+   "2026-10-09": {
+    "for": 1,
+    "against": 0
+   },
+   "2026-10-12": {
+    "for": 1,
+    "against": 0
+   },
+   "2026-10-19": {
+    "for": 0,
+    "against": 1
+   },
+   "2026-10-20": {
+    "for": 0,
+    "against": 1
+   },
+   "2026-10-21": {
+    "for": 2,
+    "against": 0
+   },
+   "2026-10-27": {
+    "for": 5,
+    "against": 1
+   },
+   "2026-10-28": {
+    "for": 0,
+    "against": 2
+   },
+   "2026-11-05": {
+    "for": 0,
+    "against": 1
+   },
+   "2026-11-06": {
+    "for": 1,
+    "against": 1
+   },
+   "2026-11-09": {
+    "for": 4,
+    "against": 2
+   },
+   "2026-11-10": {
+    "for": 0,
+    "against": 2
+   },
+   "2026-11-12": {
+    "for": 8,
+    "against": 0
+   },
+   "2026-11-19": {
+    "for": 1,
+    "against": 0
+   },
+   "2026-11-20": {
+    "for": 1,
+    "against": 1
+   }
+  },
+  "counts": {
+   "group_against": 31,
+   "group_for": 25,
+   "union_for": 14
+  }
+ }
+}

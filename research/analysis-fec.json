@@ -1,0 +1,2414 @@
+{
+ "generated": "2026-11-27",
+ "method": "Downloaded the FEC bulk \"Contributions by individuals\" files (indiv20, indiv22, indiv24, indiv26; files dated 2024-12-29 for the 2020 cycle and 2026-11-22 for the others; about 230 million rows) from fec.gov/data/browse-data/?tab=bulk-data, plus the committee master, candidate master, candidate-committee linkage and committee-to-candidate (pas2) files. Pulled every row whose contributor name matched each donor, then kept only rows confirmed by city/state and employer/occupation (see match_basis). Counted itemized receipts dated 2019-01-01 or later: contributions to candidates, parties, PACs, joint fundraising committees and super PACs (including super PAC and party building/legal/convention accounts), minus refunds. Dropped to avoid double counting: memo entries (joint-fundraiser allocations, redesignations, reattributions), the conduit side of earmarked gifts (ActBlue, WinRed, Democracy Engine and other 24T/24I rows; the same gift is counted once in the recipient's report), and duplicate rows the bulk file carries for the same transaction ID. Memo entries marked \"partnership attribution\" were kept. Party of each recipient: the candidate's party for campaign committees; the committee's own party for party committees; a hand list for well-known super PACs and joint fundraising committees (for example Senate Majority PAC, House Majority PAC, Future Forward, Democracy PAC, Biden/Harris Victory Fund as Democratic; RNC and Club for Growth Action as Republican); otherwise Democratic or Republican only if at least 85% of the committee's own reported contributions and independent expenditures for candidates backed one party; everything else is other/unclear. The OpenFEC API was not used for totals because the anonymous DEMO_KEY allowed only about 10 requests an hour; one API call was used to spot-check Laurene Powell Jobs and matched the bulk file.",
+ "window": "2019-01-01 to latest available (latest matched record dated 2026-10-13; 2026-cycle file as published by the FEC on 2026-11-22)",
+ "caveats": [
+  "Only gifts itemized under the donor's own name are here. Money given through LLCs, trusts or 501(c)(4) groups, and gifts to non-federal (state and local) committees, do not appear in FEC individual-contribution records.",
+  "A gift to a joint fundraising committee is counted once, at the joint committee; its later split among candidates and parties is not shown.",
+  "Party labels describe the recipient, not the donor. Cross-partisan groups (Unite America PAC, The Bipartisan Network PAC, With Honor Fund, Center Forward, corporate PACs such as Amazon PAC) are \"other\". The Lincoln Project and Independence USA PAC are labelled Democratic-aligned on the basis of their spending in these cycles.",
+  "Michael Bloomberg's roughly $1.09 billion to his own 2020 presidential campaign is reported separately as self_funding_own_campaign and is not in dem, n or top.",
+  "Several people appear under more than one funder (John and Laura Arnold; Bill Gates; Melinda French Gates), so household rows must not be added together. The Gates Foundation row combines three separate people (Bill Gates, Melinda French Gates, Warren Buffett) who are not one household.",
+  "Records that could not be tied to the right person were dropped, which can undercount: see match_basis for Sam R. Walton (Bentonville AR records), Eric Schmidt (West Hollywood CA records) and Daniel R. Lewis (Miami Beach FL records).",
+  "n counts positive contribution records after de-duplication; refunds reduce the dollar totals but are not counted in n.",
+  "Hansjorg Wyss, Lisbet Rausing, Alan Parker and Jette Parker are reported to be non-US nationals living abroad or (Wyss) a Swiss citizen; foreign nationals without US permanent residency cannot legally give in federal elections, which is consistent with no records being found.",
+  "The 2026-cycle file is incomplete: it holds reports filed by about 2026-11-22, so late-October and post-election 2026 gifts may be missing."
+ ],
+ "households": [
+  {
+   "funder": "Bezos Earth Fund",
+   "people": [
+    "Jeff Bezos"
+   ],
+   "grants_against": 110750000,
+   "grants_for": 3000000,
+   "dem": 0,
+   "rep": 0,
+   "other": 70000,
+   "n": 14,
+   "top": [
+    {
+     "recipient": "Amazon PAC",
+     "committee_id": "C00360354",
+     "party": "other",
+     "party_basis": "mixed candidate spending (50% Dem)",
+     "amount": 40000
+    },
+    {
+     "recipient": "Blue Origin PAC",
+     "committee_id": "C00557793",
+     "party": "other",
+     "party_basis": "mixed candidate spending (47% Dem)",
+     "amount": 30000
+    }
+   ],
+   "match_basis": "Jeff Bezos: Name Jeffrey (P.) Bezos, Seattle/Kent WA, employer Amazon or Blue Origin on every record.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Bezos%2C+Jeffrey&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Jeff Bezos",
+     "dem": 0,
+     "rep": 0,
+     "other": 70000,
+     "n": 14,
+     "top": [
+      {
+       "recipient": "Amazon PAC",
+       "committee_id": "C00360354",
+       "party": "other",
+       "party_basis": "mixed candidate spending (50% Dem)",
+       "amount": 40000
+      },
+      {
+       "recipient": "Blue Origin PAC",
+       "committee_id": "C00557793",
+       "party": "other",
+       "party_basis": "mixed candidate spending (47% Dem)",
+       "amount": 30000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Bezos%2C+Jeffrey&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Jeffrey (P.) Bezos, Seattle/Kent WA, employer Amazon or Blue Origin on every record."
+    }
+   ]
+  },
+  {
+   "funder": "Bloomberg Philanthropies",
+   "people": [
+    "Michael Bloomberg"
+   ],
+   "grants_against": 59477500,
+   "grants_for": 3330000,
+   "dem": 290392486,
+   "rep": 0,
+   "other": 6630767,
+   "n": 192,
+   "top": [
+    {
+     "recipient": "Independence USA PAC",
+     "committee_id": "C00532705",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 69107987
+    },
+    {
+     "recipient": "House Majority PAC (HMP)",
+     "committee_id": "C00495028",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 60530000
+    },
+    {
+     "recipient": "Everytown For Gun Safety Victory Fund (Everytown Victory Fund)",
+     "committee_id": "C00688655",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 23300000
+    }
+   ],
+   "match_basis": "Michael Bloomberg: Name Michael (R.) Bloomberg, New York NY, employer Bloomberg L.P./Inc. or blank;",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Bloomberg%2C+Michael&contributor_city=New+York&contributor_state=NY&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Michael Bloomberg",
+     "dem": 290392486,
+     "rep": 0,
+     "other": 6630767,
+     "n": 192,
+     "top": [
+      {
+       "recipient": "Independence USA PAC",
+       "committee_id": "C00532705",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 69107987
+      },
+      {
+       "recipient": "House Majority PAC (HMP)",
+       "committee_id": "C00495028",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 60530000
+      },
+      {
+       "recipient": "Everytown For Gun Safety Victory Fund (Everytown Victory Fund)",
+       "committee_id": "C00688655",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 23300000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Bloomberg%2C+Michael&contributor_city=New+York&contributor_state=NY&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Michael (R.) Bloomberg, New York NY, employer Bloomberg L.P./Inc. or blank;",
+     "self_funding_own_campaign": 1089243472
+    }
+   ],
+   "self_funding_own_campaign": 1089243472,
+   "self_funding_note": "Contributions Michael Bloomberg made to his own 2020 Democratic presidential campaign committee (Mike Bloomberg 2020, Inc.); kept out of dem, n and top."
+  },
+  {
+   "funder": "Sergey Brin Family Foundation",
+   "people": [
+    "Sergey Brin"
+   ],
+   "grants_against": 10196403,
+   "grants_for": 32942701,
+   "dem": 0,
+   "rep": 443000,
+   "other": 0,
+   "n": 4,
+   "top": [
+    {
+     "recipient": "Republican National Committee",
+     "committee_id": "C00003418",
+     "party": "rep",
+     "party_basis": "well-known Republican-aligned committee",
+     "amount": 443000
+    }
+   ],
+   "match_basis": "Sergey Brin: Name Sergey Brin, Palo Alto CA, employer Google, occupation co-founder. All four records are Republican National Committee entries dated 2025-05-12 marked \"partnership attribution\" (his share of a gift made through a partnership); counted because the FEC attributes them to him.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Brin%2C+Sergey&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Sergey Brin",
+     "dem": 0,
+     "rep": 443000,
+     "other": 0,
+     "n": 4,
+     "top": [
+      {
+       "recipient": "Republican National Committee",
+       "committee_id": "C00003418",
+       "party": "rep",
+       "party_basis": "well-known Republican-aligned committee",
+       "amount": 443000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Brin%2C+Sergey&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Sergey Brin, Palo Alto CA, employer Google, occupation co-founder. All four records are Republican National Committee entries dated 2025-05-12 marked \"partnership attribution\" (his share of a gift made through a partnership); counted because the FEC attributes them to him."
+    }
+   ]
+  },
+  {
+   "funder": "Arnold Ventures",
+   "people": [
+    "John D. Arnold",
+    "Laura Arnold"
+   ],
+   "grants_against": 220000,
+   "grants_for": 34311923,
+   "dem": 2501125,
+   "rep": 3312278,
+   "other": 6537697,
+   "n": 1391,
+   "top": [
+    {
+     "recipient": "The Bipartisan Network PAC",
+     "committee_id": "C00826719",
+     "party": "other",
+     "party_basis": "cross-partisan or unclear",
+     "amount": 4450000
+    },
+    {
+     "recipient": "Unite America PAC Inc.",
+     "committee_id": "C00677773",
+     "party": "other",
+     "party_basis": "cross-partisan or unclear",
+     "amount": 1327500
+    },
+    {
+     "recipient": "Alaskans for L.I.S.A. (Leadership in a Strong Alaska)",
+     "committee_id": "C00793869",
+     "party": "rep",
+     "party_basis": "well-known Republican-aligned committee",
+     "amount": 500000
+    }
+   ],
+   "match_basis": "John D. Arnold: Name John / John D. / John Douglas Arnold, Houston TX, employer Arnold Ventures, Centaurus or retired/not employed; | Laura Arnold: Name Laura / Laura E. Arnold, Houston TX, employer Arnold Ventures or retired/not employed.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Arnold%2C+John&contributor_name=Arnold%2C+Laura&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "John D. Arnold",
+     "dem": 1325775,
+     "rep": 2292839,
+     "other": 5099697,
+     "n": 764,
+     "top": [
+      {
+       "recipient": "The Bipartisan Network PAC",
+       "committee_id": "C00826719",
+       "party": "other",
+       "party_basis": "cross-partisan or unclear",
+       "amount": 3200000
+      },
+      {
+       "recipient": "Unite America PAC Inc.",
+       "committee_id": "C00677773",
+       "party": "other",
+       "party_basis": "cross-partisan or unclear",
+       "amount": 1322500
+      },
+      {
+       "recipient": "Alaskans for L.I.S.A. (Leadership in a Strong Alaska)",
+       "committee_id": "C00793869",
+       "party": "rep",
+       "party_basis": "well-known Republican-aligned committee",
+       "amount": 500000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Arnold%2C+John&contributor_city=Houston&contributor_state=TX&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name John / John D. / John Douglas Arnold, Houston TX, employer Arnold Ventures, Centaurus or retired/not employed;"
+    },
+    {
+     "person": "Laura Arnold",
+     "dem": 1175350,
+     "rep": 1019439,
+     "other": 1438000,
+     "n": 627,
+     "top": [
+      {
+       "recipient": "The Bipartisan Network PAC",
+       "committee_id": "C00826719",
+       "party": "other",
+       "party_basis": "cross-partisan or unclear",
+       "amount": 1250000
+      },
+      {
+       "recipient": "Bipartisan Climate Fund",
+       "committee_id": "C00774497",
+       "party": "other",
+       "party_basis": "mixed candidate spending (37% Dem)",
+       "amount": 45000
+      },
+      {
+       "recipient": "Mission Iowa",
+       "committee_id": "C00874370",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 30000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Arnold%2C+Laura&contributor_city=Houston&contributor_state=TX&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Laura / Laura E. Arnold, Houston TX, employer Arnold Ventures or retired/not employed."
+    }
+   ]
+  },
+  {
+   "funder": "Open Philanthropy",
+   "people": [
+    "Dustin Moskovitz",
+    "Cari Tuna"
+   ],
+   "grants_against": 0,
+   "grants_for": 31195552,
+   "dem": 123205400,
+   "rep": 0,
+   "other": 1950000,
+   "n": 44,
+   "top": [
+    {
+     "recipient": "Future Forward PAC (FF PAC)",
+     "committee_id": "C00669259",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 108190000
+    },
+    {
+     "recipient": "Senate Majority PAC (SMP)",
+     "committee_id": "C00484642",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 11500000
+    },
+    {
+     "recipient": "Ffpa",
+     "committee_id": "C00825703",
+     "party": "other",
+     "party_basis": "no clear party",
+     "amount": 1900000
+    }
+   ],
+   "match_basis": "Dustin Moskovitz: Name Dustin Moskovitz, San Francisco CA, employer Asana. | Cari Tuna: Name Cari Tuna, San Francisco CA, employer Good Ventures / Open Philanthropy.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Moskovitz%2C+Dustin&contributor_name=Tuna%2C+Cari&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Dustin Moskovitz",
+     "dem": 114895300,
+     "rep": 0,
+     "other": 1900000,
+     "n": 38,
+     "top": [
+      {
+       "recipient": "Future Forward PAC (FF PAC)",
+       "committee_id": "C00669259",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 104190000
+      },
+      {
+       "recipient": "Senate Majority PAC (SMP)",
+       "committee_id": "C00484642",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 7500000
+      },
+      {
+       "recipient": "Ffpa",
+       "committee_id": "C00825703",
+       "party": "other",
+       "party_basis": "no clear party",
+       "amount": 1900000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Moskovitz%2C+Dustin&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Dustin Moskovitz, San Francisco CA, employer Asana."
+    },
+    {
+     "person": "Cari Tuna",
+     "dem": 8310100,
+     "rep": 0,
+     "other": 50000,
+     "n": 6,
+     "top": [
+      {
+       "recipient": "Senate Majority PAC (SMP)",
+       "committee_id": "C00484642",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 4000000
+      },
+      {
+       "recipient": "Future Forward PAC (FF PAC)",
+       "committee_id": "C00669259",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 4000000
+      },
+      {
+       "recipient": "DSCC",
+       "committee_id": "C00042366",
+       "party": "dem",
+       "party_basis": "committee party DEM",
+       "amount": 310100
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Tuna%2C+Cari&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Cari Tuna, San Francisco CA, employer Good Ventures / Open Philanthropy."
+    }
+   ]
+  },
+  {
+   "funder": "Breakthrough Energy Action",
+   "people": [
+    "Bill Gates"
+   ],
+   "grants_against": 14960047,
+   "grants_for": 14428008,
+   "dem": 981600,
+   "rep": 650800,
+   "other": 32300,
+   "n": 436,
+   "top": [
+    {
+     "recipient": "Nooga PAC",
+     "committee_id": "C00686402",
+     "party": "rep",
+     "party_basis": "100% of its reported candidate spending backed Republicans",
+     "amount": 15000
+    },
+    {
+     "recipient": "Do Right Bayou PAC",
+     "committee_id": "C00635557",
+     "party": "rep",
+     "party_basis": "100% of its reported candidate spending backed Republicans",
+     "amount": 15000
+    },
+    {
+     "recipient": "Defense, Economic Renewal, Education And Knowledge PAC",
+     "committee_id": "C00531632",
+     "party": "dem",
+     "party_basis": "100% of its reported candidate spending backed Democrats",
+     "amount": 15000
+    }
+   ],
+   "match_basis": "Bill Gates: Name William H. Gates III / Bill Gates, Kirkland, Redmond or Medina WA, employer Gates Foundation, Breakthrough Energy, Microsoft or philanthropist;",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Gates%2C+William&contributor_name=Gates%2C+Bill&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Bill Gates",
+     "dem": 981600,
+     "rep": 650800,
+     "other": 32300,
+     "n": 436,
+     "top": [
+      {
+       "recipient": "Nooga PAC",
+       "committee_id": "C00686402",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 15000
+      },
+      {
+       "recipient": "Do Right Bayou PAC",
+       "committee_id": "C00635557",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 15000
+      },
+      {
+       "recipient": "Defense, Economic Renewal, Education And Knowledge PAC",
+       "committee_id": "C00531632",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 15000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Gates%2C+William&contributor_name=Gates%2C+Bill&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name William H. Gates III / Bill Gates, Kirkland, Redmond or Medina WA, employer Gates Foundation, Breakthrough Energy, Microsoft or philanthropist;"
+    }
+   ]
+  },
+  {
+   "funder": "Breakthrough Energy Foundation",
+   "people": [
+    "Bill Gates"
+   ],
+   "grants_against": 5412042,
+   "grants_for": 20673009,
+   "dem": 981600,
+   "rep": 650800,
+   "other": 32300,
+   "n": 436,
+   "top": [
+    {
+     "recipient": "Nooga PAC",
+     "committee_id": "C00686402",
+     "party": "rep",
+     "party_basis": "100% of its reported candidate spending backed Republicans",
+     "amount": 15000
+    },
+    {
+     "recipient": "Do Right Bayou PAC",
+     "committee_id": "C00635557",
+     "party": "rep",
+     "party_basis": "100% of its reported candidate spending backed Republicans",
+     "amount": 15000
+    },
+    {
+     "recipient": "Defense, Economic Renewal, Education And Knowledge PAC",
+     "committee_id": "C00531632",
+     "party": "dem",
+     "party_basis": "100% of its reported candidate spending backed Democrats",
+     "amount": 15000
+    }
+   ],
+   "match_basis": "Bill Gates: Name William H. Gates III / Bill Gates, Kirkland, Redmond or Medina WA, employer Gates Foundation, Breakthrough Energy, Microsoft or philanthropist;",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Gates%2C+William&contributor_name=Gates%2C+Bill&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Bill Gates",
+     "dem": 981600,
+     "rep": 650800,
+     "other": 32300,
+     "n": 436,
+     "top": [
+      {
+       "recipient": "Nooga PAC",
+       "committee_id": "C00686402",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 15000
+      },
+      {
+       "recipient": "Do Right Bayou PAC",
+       "committee_id": "C00635557",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 15000
+      },
+      {
+       "recipient": "Defense, Economic Renewal, Education And Knowledge PAC",
+       "committee_id": "C00531632",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 15000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Gates%2C+William&contributor_name=Gates%2C+Bill&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name William H. Gates III / Bill Gates, Kirkland, Redmond or Medina WA, employer Gates Foundation, Breakthrough Energy, Microsoft or philanthropist;"
+    }
+   ]
+  },
+  {
+   "funder": "Heising-Simons Foundation",
+   "people": [
+    "Liz Simons",
+    "Mark Heising"
+   ],
+   "grants_against": 11535000,
+   "grants_for": 10160000,
+   "dem": 35415525,
+   "rep": 0,
+   "other": 542829,
+   "n": 1348,
+   "top": [
+    {
+     "recipient": "Senate Majority PAC (SMP)",
+     "committee_id": "C00484642",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 8549500
+    },
+    {
+     "recipient": "House Majority PAC (HMP)",
+     "committee_id": "C00495028",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 8513500
+    },
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 2941000
+    }
+   ],
+   "match_basis": "Liz Simons: Name Elizabeth / Liz (D.) Simons, Atherton, Palo Alto or San Francisco CA, or employer Heising-Simons Foundation / Medley Partners; | Mark Heising: Name Mark (W.) Heising, Atherton or San Francisco CA, employer Medley Partners.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Simons%2C+Elizabeth&contributor_name=Simons%2C+Liz&contributor_name=Heising%2C+Mark&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Liz Simons",
+     "dem": 20801400,
+     "rep": 0,
+     "other": 234429,
+     "n": 725,
+     "top": [
+      {
+       "recipient": "House Majority PAC (HMP)",
+       "committee_id": "C00495028",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 6981750
+      },
+      {
+       "recipient": "Senate Majority PAC (SMP)",
+       "committee_id": "C00484642",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 3705000
+      },
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 2193000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Simons%2C+Elizabeth&contributor_name=Simons%2C+Liz&contributor_state=CA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Elizabeth / Liz (D.) Simons, Atherton, Palo Alto or San Francisco CA, or employer Heising-Simons Foundation / Medley Partners;"
+    },
+    {
+     "person": "Mark Heising",
+     "dem": 14614125,
+     "rep": 0,
+     "other": 308400,
+     "n": 623,
+     "top": [
+      {
+       "recipient": "Senate Majority PAC (SMP)",
+       "committee_id": "C00484642",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 4844500
+      },
+      {
+       "recipient": "House Majority PAC (HMP)",
+       "committee_id": "C00495028",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1531750
+      },
+      {
+       "recipient": "The Bench",
+       "committee_id": "C00845271",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1260000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Heising%2C+Mark&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Mark (W.) Heising, Atherton or San Francisco CA, employer Medley Partners."
+    }
+   ]
+  },
+  {
+   "funder": "Freedom Together Foundation",
+   "people": [
+    "Barbara Picower",
+    "Jeffry Picower"
+   ],
+   "grants_against": 16500000,
+   "grants_for": 0,
+   "dem": 0,
+   "rep": 0,
+   "other": 0,
+   "n": 0,
+   "top": [],
+   "match_basis": "none found",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Picower%2C+Barbara&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Barbara Picower",
+     "dem": 0,
+     "rep": 0,
+     "other": 0,
+     "n": 0,
+     "top": [],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Picower%2C+Barbara&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "status": "none found",
+     "search": "FEC bulk individual-contribution files for 2019-2026 searched for contributor names matching ^PICOWER, B(ARBARA|ABS); the only Picower records are for other people (Bree and Gabrielle Picower, NJ/NY professors)"
+    },
+    {
+     "person": "Jeffry Picower",
+     "status": "died 2009; not searched as a current donor (the surname search for Picower returned no matching records)"
+    }
+   ]
+  },
+  {
+   "funder": "Arcadia",
+   "people": [
+    "Lisbet Rausing",
+    "Peter Baldwin"
+   ],
+   "grants_against": 14000000,
+   "grants_for": 0,
+   "dem": 62800,
+   "rep": 0,
+   "other": 1000,
+   "n": 99,
+   "top": [
+    {
+     "recipient": "Fight For The People PAC",
+     "committee_id": "C00703975",
+     "party": "dem",
+     "party_basis": "candidate party DEM",
+     "amount": 10350
+    },
+    {
+     "recipient": "Cisneros For Congress",
+     "committee_id": "C00650648",
+     "party": "dem",
+     "party_basis": "candidate party DEM",
+     "amount": 4300
+    },
+    {
+     "recipient": "Rural Objective PAC",
+     "committee_id": "C00650622",
+     "party": "dem",
+     "party_basis": "committee party DEM",
+     "amount": 3000
+    }
+   ],
+   "match_basis": "Peter Baldwin: Name Peter Baldwin with employer UCLA / University of California, professor (Santa Monica, Los Angeles or New York).",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Rausing&contributor_name=Baldwin%2C+Peter&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Lisbet Rausing",
+     "dem": 0,
+     "rep": 0,
+     "other": 0,
+     "n": 0,
+     "top": [],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Rausing&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "status": "none found",
+     "search": "FEC bulk individual-contribution files for 2019-2026 searched for contributor names matching RAUSING; no Rausing record at all"
+    },
+    {
+     "person": "Peter Baldwin",
+     "dem": 62800,
+     "rep": 0,
+     "other": 1000,
+     "n": 99,
+     "top": [
+      {
+       "recipient": "Fight For The People PAC",
+       "committee_id": "C00703975",
+       "party": "dem",
+       "party_basis": "candidate party DEM",
+       "amount": 10350
+      },
+      {
+       "recipient": "Cisneros For Congress",
+       "committee_id": "C00650648",
+       "party": "dem",
+       "party_basis": "candidate party DEM",
+       "amount": 4300
+      },
+      {
+       "recipient": "Rural Objective PAC",
+       "committee_id": "C00650622",
+       "party": "dem",
+       "party_basis": "committee party DEM",
+       "amount": 3000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Baldwin%2C+Peter&contributor_state=CA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Peter Baldwin with employer UCLA / University of California, professor (Santa Monica, Los Angeles or New York)."
+    }
+   ]
+  },
+  {
+   "funder": "Schmidt Family Foundation",
+   "people": [
+    "Eric Schmidt",
+    "Wendy Schmidt"
+   ],
+   "grants_against": 7870000,
+   "grants_for": 0,
+   "dem": 24259150,
+   "rep": 9000,
+   "other": 412077,
+   "n": 803,
+   "top": [
+    {
+     "recipient": "Senate Majority PAC (SMP)",
+     "committee_id": "C00484642",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 9458000
+    },
+    {
+     "recipient": "Future Forward PAC (FF PAC)",
+     "committee_id": "C00669259",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 5131375
+    },
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 1988600
+    }
+   ],
+   "match_basis": "Eric Schmidt: Name Eric (E.) Schmidt in CA/NY/FL/DC with employer Schmidt Futures, Hillspire, Alphabet/Google, Schmidt Family Foundation or Relativity Space, or city Palo Alto, Atherton, Santa Barbara or Montecito. recipients include Wicker Victory Committee, Friends of Mark Warner and Seth Moulton. Raw records include conduit duplicates. | Wendy Schmidt: Name Wendy Schmidt, Palo Alto, Atherton or Santa Barbara CA (employer Schmidt Family Foundation / investments and philanthropy), plus two Long Beach CA gifts to the Relativity Space PAC (her husband is chief executive of Relativity Space).",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Schmidt%2C+Eric&contributor_name=Schmidt%2C+Wendy&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Eric Schmidt",
+     "dem": 21207172,
+     "rep": 9000,
+     "other": 217411,
+     "n": 601,
+     "top": [
+      {
+       "recipient": "Senate Majority PAC (SMP)",
+       "committee_id": "C00484642",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 9208000
+      },
+      {
+       "recipient": "Future Forward PAC (FF PAC)",
+       "committee_id": "C00669259",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 4131375
+      },
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1165800
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Schmidt%2C+Eric&contributor_state=CA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Eric (E.) Schmidt in CA/NY/FL/DC with employer Schmidt Futures, Hillspire, Alphabet/Google, Schmidt Family Foundation or Relativity Space, or city Palo Alto, Atherton, Santa Barbara or Montecito. recipients include Wicker Victory Committee, Friends of Mark Warner and Seth Moulton. Raw records include conduit duplicates."
+    },
+    {
+     "person": "Wendy Schmidt",
+     "dem": 3051978,
+     "rep": 0,
+     "other": 194666,
+     "n": 202,
+     "top": [
+      {
+       "recipient": "Future Forward PAC (FF PAC)",
+       "committee_id": "C00669259",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1000000
+      },
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 822800
+      },
+      {
+       "recipient": "Senate Majority PAC (SMP)",
+       "committee_id": "C00484642",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 250000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Schmidt%2C+Wendy&contributor_state=CA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Wendy Schmidt, Palo Alto, Atherton or Santa Barbara CA (employer Schmidt Family Foundation / investments and philanthropy), plus two Long Beach CA gifts to the Relativity Space PAC (her husband is chief executive of Relativity Space)."
+    }
+   ]
+  },
+  {
+   "funder": "Sea Change Foundation",
+   "people": [
+    "Nat Simons",
+    "Laura Baxter-Simons"
+   ],
+   "grants_against": 5650000,
+   "grants_for": 912500,
+   "dem": 7787734,
+   "rep": 18400,
+   "other": 122100,
+   "n": 804,
+   "top": [
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 2172574
+    },
+    {
+     "recipient": "DSCC",
+     "committee_id": "C00042366",
+     "party": "dem",
+     "party_basis": "committee party DEM",
+     "amount": 1047798
+    },
+    {
+     "recipient": "DCCC",
+     "committee_id": "C00000935",
+     "party": "dem",
+     "party_basis": "committee party DEM",
+     "amount": 1011605
+    }
+   ],
+   "match_basis": "Nat Simons: Name Nat / Nathaniel (H.) Simons, Berkeley or San Francisco CA, employer Meritage Group, Renaissance Technologies or Prelude Ventures.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Simons%2C+Nat&contributor_name=Simons%2C+Nathaniel&contributor_name=Baxter-Simons%2C+Laura&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Nat Simons",
+     "dem": 7787734,
+     "rep": 18400,
+     "other": 122100,
+     "n": 804,
+     "top": [
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 2172574
+      },
+      {
+       "recipient": "DSCC",
+       "committee_id": "C00042366",
+       "party": "dem",
+       "party_basis": "committee party DEM",
+       "amount": 1047798
+      },
+      {
+       "recipient": "DCCC",
+       "committee_id": "C00000935",
+       "party": "dem",
+       "party_basis": "committee party DEM",
+       "amount": 1011605
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Simons%2C+Nat&contributor_name=Simons%2C+Nathaniel&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Nat / Nathaniel (H.) Simons, Berkeley or San Francisco CA, employer Meritage Group, Renaissance Technologies or Prelude Ventures."
+    },
+    {
+     "person": "Laura Baxter-Simons",
+     "dem": 0,
+     "rep": 0,
+     "other": 0,
+     "n": 0,
+     "top": [],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Baxter-Simons%2C+Laura&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "status": "none found",
+     "search": "FEC bulk individual-contribution files for 2019-2026 searched for contributor names matching (BAXTER.SIMONS|SIMONS.BAXTER|^SIMONS, LAURA B); also searched \"BAXTER, LAURA\" (only unrelated people in OH, AZ and Germany) and \"SIMONS, LAURA\" (only unrelated people in MA and San Diego)"
+    }
+   ]
+  },
+  {
+   "funder": "Crankstart Foundation",
+   "people": [
+    "Michael Moritz",
+    "Harriet Heyman"
+   ],
+   "grants_against": 5625000,
+   "grants_for": 0,
+   "dem": 19350750,
+   "rep": 25000,
+   "other": 100000,
+   "n": 26,
+   "top": [
+    {
+     "recipient": "American Bridge 21st Century (AB PAC)",
+     "committee_id": "C00492140",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 13800000
+    },
+    {
+     "recipient": "The Lincoln Project",
+     "committee_id": "C00725820",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 2100000
+    },
+    {
+     "recipient": "PACRONYM",
+     "committee_id": "C00646877",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 1500000
+    }
+   ],
+   "match_basis": "Michael Moritz: Name Michael (Jonathan) Moritz, San Francisco or Menlo Park CA, employer Sequoia Capital / Sequoia Heritage / HRTG Partners. | Harriet Heyman: Name Harriet Heyman, San Francisco CA, occupation sculptor.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Moritz%2C+Michael&contributor_name=Heyman%2C+Harriet&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Michael Moritz",
+     "dem": 19350000,
+     "rep": 25000,
+     "other": 100000,
+     "n": 24,
+     "top": [
+      {
+       "recipient": "American Bridge 21st Century (AB PAC)",
+       "committee_id": "C00492140",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 13800000
+      },
+      {
+       "recipient": "The Lincoln Project",
+       "committee_id": "C00725820",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 2100000
+      },
+      {
+       "recipient": "PACRONYM",
+       "committee_id": "C00646877",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1500000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Moritz%2C+Michael&contributor_state=CA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Michael (Jonathan) Moritz, San Francisco or Menlo Park CA, employer Sequoia Capital / Sequoia Heritage / HRTG Partners."
+    },
+    {
+     "person": "Harriet Heyman",
+     "dem": 750,
+     "rep": 0,
+     "other": 0,
+     "n": 2,
+     "top": [
+      {
+       "recipient": "March On PAC",
+       "committee_id": "C00748228",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 750
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Heyman%2C+Harriet&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Harriet Heyman, San Francisco CA, occupation sculptor."
+    }
+   ]
+  },
+  {
+   "funder": "Skyline Foundation",
+   "people": [
+    "David Filo",
+    "Angela Filo"
+   ],
+   "grants_against": 4000000,
+   "grants_for": 0,
+   "dem": 0,
+   "rep": 0,
+   "other": 0,
+   "n": 0,
+   "top": [],
+   "match_basis": "none found",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Filo%2C+David&contributor_name=Filo%2C+Angela&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "David Filo",
+     "dem": 0,
+     "rep": 0,
+     "other": 0,
+     "n": 0,
+     "top": [],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Filo%2C+David&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "status": "none found",
+     "search": "FEC bulk individual-contribution files for 2019-2026 searched for contributor names matching ^FILO, DAVID; no David Filo record at all"
+    },
+    {
+     "person": "Angela Filo",
+     "dem": 0,
+     "rep": 0,
+     "other": 0,
+     "n": 0,
+     "top": [],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Filo%2C+Angela&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "status": "none found",
+     "search": "FEC bulk individual-contribution files for 2019-2026 searched for contributor names matching ^FILO, ANGELA; no Angela Filo record at all"
+    }
+   ]
+  },
+  {
+   "funder": "Pivotal Philanthropies",
+   "people": [
+    "Melinda French Gates"
+   ],
+   "grants_against": 0,
+   "grants_for": 4000000,
+   "dem": 3181799,
+   "rep": 884600,
+   "other": 136340,
+   "n": 801,
+   "top": [
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 919600
+    },
+    {
+     "recipient": "Maggie's List",
+     "committee_id": "C00469023",
+     "party": "rep",
+     "party_basis": "100% of its reported candidate spending backed Republicans",
+     "amount": 51000
+    },
+    {
+     "recipient": "Rightnow Women PAC",
+     "committee_id": "C00551366",
+     "party": "rep",
+     "party_basis": "100% of its reported candidate spending backed Republicans",
+     "amount": 35000
+    }
+   ],
+   "match_basis": "Melinda French Gates: Name Melinda French Gates / Melinda Gates, Redmond, Kirkland or Medina WA, employer Pivotal Ventures or Gates Foundation.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=French+Gates%2C+Melinda&contributor_name=Gates%2C+Melinda&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Melinda French Gates",
+     "dem": 3181799,
+     "rep": 884600,
+     "other": 136340,
+     "n": 801,
+     "top": [
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 919600
+      },
+      {
+       "recipient": "Maggie's List",
+       "committee_id": "C00469023",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 51000
+      },
+      {
+       "recipient": "Rightnow Women PAC",
+       "committee_id": "C00551366",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 35000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=French+Gates%2C+Melinda&contributor_name=Gates%2C+Melinda&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Melinda French Gates / Melinda Gates, Redmond, Kirkland or Medina WA, employer Pivotal Ventures or Gates Foundation."
+    }
+   ]
+  },
+  {
+   "funder": "The Marisla Foundation",
+   "people": [
+    "Anne Earhart"
+   ],
+   "grants_against": 2600000,
+   "grants_for": 0,
+   "dem": 8914238,
+   "rep": 0,
+   "other": 116600,
+   "n": 106,
+   "top": [
+    {
+     "recipient": "LCV Victory Fund",
+     "committee_id": "C00486845",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 2100000
+    },
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 1700000
+    },
+    {
+     "recipient": "American Bridge 21st Century (AB PAC)",
+     "committee_id": "C00492140",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 1550000
+    }
+   ],
+   "match_basis": "Anne Earhart: Name Anne (G. / Getty) Earhart, Corona del Mar or Laguna Beach CA, employer self-employed investor or Marisla Foundation.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Earhart%2C+Anne&contributor_state=CA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Anne Earhart",
+     "dem": 8914238,
+     "rep": 0,
+     "other": 116600,
+     "n": 106,
+     "top": [
+      {
+       "recipient": "LCV Victory Fund",
+       "committee_id": "C00486845",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 2100000
+      },
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1700000
+      },
+      {
+       "recipient": "American Bridge 21st Century (AB PAC)",
+       "committee_id": "C00492140",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1550000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Earhart%2C+Anne&contributor_state=CA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Anne (G. / Getty) Earhart, Corona del Mar or Laguna Beach CA, employer self-employed investor or Marisla Foundation."
+    }
+   ]
+  },
+  {
+   "funder": "Open Society Foundations",
+   "people": [
+    "George Soros"
+   ],
+   "grants_against": 2100000,
+   "grants_for": 0,
+   "dem": 192858773,
+   "rep": 0,
+   "other": 118700,
+   "n": 269,
+   "top": [
+    {
+     "recipient": "Democracy PAC II",
+     "committee_id": "C00786624",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 175000000
+    },
+    {
+     "recipient": "Democracy PAC",
+     "committee_id": "C00693382",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 6006213
+    },
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 2308600
+    }
+   ],
+   "match_basis": "George Soros: Name George Soros, New York NY, employer Soros Fund Management.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Soros%2C+George&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "George Soros",
+     "dem": 192858773,
+     "rep": 0,
+     "other": 118700,
+     "n": 269,
+     "top": [
+      {
+       "recipient": "Democracy PAC II",
+       "committee_id": "C00786624",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 175000000
+      },
+      {
+       "recipient": "Democracy PAC",
+       "committee_id": "C00693382",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 6006213
+      },
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 2308600
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Soros%2C+George&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name George Soros, New York NY, employer Soros Fund Management."
+    }
+   ]
+  },
+  {
+   "funder": "Sue & Edgar Wachenheim Foundation",
+   "people": [
+    "Edgar Wachenheim III",
+    "Sue Wachenheim"
+   ],
+   "grants_against": 2000000,
+   "grants_for": 0,
+   "dem": 2900,
+   "rep": 6500,
+   "other": 0,
+   "n": 6,
+   "top": [
+    {
+     "recipient": "Gashi For Congress",
+     "committee_id": "C00804807",
+     "party": "dem",
+     "party_basis": "candidate party DEM",
+     "amount": 2900
+    },
+    {
+     "recipient": "Georgians For Kelly Loeffler",
+     "committee_id": "C00729608",
+     "party": "rep",
+     "party_basis": "candidate party REP",
+     "amount": 2500
+    },
+    {
+     "recipient": "Perdue For Senate",
+     "committee_id": "C00547570",
+     "party": "rep",
+     "party_basis": "candidate party REP",
+     "amount": 2500
+    }
+   ],
+   "match_basis": "Edgar Wachenheim III: Name Edgar Wachenheim (III), Rye NY, employer Greenhaven Associates.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Wachenheim%2C+Edgar&contributor_name=Wachenheim%2C+Sue&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Edgar Wachenheim III",
+     "dem": 2900,
+     "rep": 6500,
+     "other": 0,
+     "n": 6,
+     "top": [
+      {
+       "recipient": "Gashi For Congress",
+       "committee_id": "C00804807",
+       "party": "dem",
+       "party_basis": "candidate party DEM",
+       "amount": 2900
+      },
+      {
+       "recipient": "Georgians For Kelly Loeffler",
+       "committee_id": "C00729608",
+       "party": "rep",
+       "party_basis": "candidate party REP",
+       "amount": 2500
+      },
+      {
+       "recipient": "Perdue For Senate",
+       "committee_id": "C00547570",
+       "party": "rep",
+       "party_basis": "candidate party REP",
+       "amount": 2500
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Wachenheim%2C+Edgar&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Edgar Wachenheim (III), Rye NY, employer Greenhaven Associates."
+    },
+    {
+     "person": "Sue Wachenheim",
+     "dem": 0,
+     "rep": 0,
+     "other": 0,
+     "n": 0,
+     "top": [],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Wachenheim%2C+Sue&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "status": "none found",
+     "search": "FEC bulk individual-contribution files for 2019-2026 searched for contributor names matching ^WACHENHEIM, SU; no Sue/Susan Wachenheim record"
+    }
+   ]
+  },
+  {
+   "funder": "Waverley Street Foundation",
+   "people": [
+    "Laurene Powell Jobs"
+   ],
+   "grants_against": 2000000,
+   "grants_for": 0,
+   "dem": 4546000,
+   "rep": 0,
+   "other": 54000,
+   "n": 284,
+   "top": [
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 2543000
+    },
+    {
+     "recipient": "House Majority PAC (HMP)",
+     "committee_id": "C00495028",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 1000000
+    },
+    {
+     "recipient": "DSCC",
+     "committee_id": "C00042366",
+     "party": "dem",
+     "party_basis": "committee party DEM",
+     "amount": 70900
+    }
+   ],
+   "match_basis": "Laurene Powell Jobs: Name Laurene Powell Jobs (both name orders), Palo Alto CA, employer Emerson Collective.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Powell+Jobs%2C+Laurene&contributor_name=Jobs%2C+Laurene+Powell&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Laurene Powell Jobs",
+     "dem": 4546000,
+     "rep": 0,
+     "other": 54000,
+     "n": 284,
+     "top": [
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 2543000
+      },
+      {
+       "recipient": "House Majority PAC (HMP)",
+       "committee_id": "C00495028",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1000000
+      },
+      {
+       "recipient": "DSCC",
+       "committee_id": "C00042366",
+       "party": "dem",
+       "party_basis": "committee party DEM",
+       "amount": 70900
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Powell+Jobs%2C+Laurene&contributor_name=Jobs%2C+Laurene+Powell&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Laurene Powell Jobs (both name orders), Palo Alto CA, employer Emerson Collective."
+    }
+   ]
+  },
+  {
+   "funder": "Gates Foundation",
+   "people": [
+    "Bill Gates",
+    "Melinda French Gates",
+    "Warren Buffett"
+   ],
+   "grants_against": 0,
+   "grants_for": 1999898,
+   "dem": 4417499,
+   "rep": 1535400,
+   "other": 168640,
+   "n": 1242,
+   "top": [
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 919600
+    },
+    {
+     "recipient": "DCCC",
+     "committee_id": "C00000935",
+     "party": "dem",
+     "party_basis": "committee party DEM",
+     "amount": 248500
+    },
+    {
+     "recipient": "Maggie's List",
+     "committee_id": "C00469023",
+     "party": "rep",
+     "party_basis": "100% of its reported candidate spending backed Republicans",
+     "amount": 51000
+    }
+   ],
+   "match_basis": "Bill Gates: Name William H. Gates III / Bill Gates, Kirkland, Redmond or Medina WA, employer Gates Foundation, Breakthrough Energy, Microsoft or philanthropist; | Melinda French Gates: Name Melinda French Gates / Melinda Gates, Redmond, Kirkland or Medina WA, employer Pivotal Ventures or Gates Foundation. | Warren Buffett: Name Warren (E.) Buffett, Omaha NE, employer Berkshire Hathaway, CEO.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Gates%2C+William&contributor_name=Gates%2C+Bill&contributor_name=French+Gates%2C+Melinda&contributor_name=Gates%2C+Melinda&contributor_name=Buffett%2C+Warren&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Bill Gates",
+     "dem": 981600,
+     "rep": 650800,
+     "other": 32300,
+     "n": 436,
+     "top": [
+      {
+       "recipient": "Nooga PAC",
+       "committee_id": "C00686402",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 15000
+      },
+      {
+       "recipient": "Do Right Bayou PAC",
+       "committee_id": "C00635557",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 15000
+      },
+      {
+       "recipient": "Defense, Economic Renewal, Education And Knowledge PAC",
+       "committee_id": "C00531632",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 15000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Gates%2C+William&contributor_name=Gates%2C+Bill&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name William H. Gates III / Bill Gates, Kirkland, Redmond or Medina WA, employer Gates Foundation, Breakthrough Energy, Microsoft or philanthropist;"
+    },
+    {
+     "person": "Melinda French Gates",
+     "dem": 3181799,
+     "rep": 884600,
+     "other": 136340,
+     "n": 801,
+     "top": [
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 919600
+      },
+      {
+       "recipient": "Maggie's List",
+       "committee_id": "C00469023",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 51000
+      },
+      {
+       "recipient": "Rightnow Women PAC",
+       "committee_id": "C00551366",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 35000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=French+Gates%2C+Melinda&contributor_name=Gates%2C+Melinda&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Melinda French Gates / Melinda Gates, Redmond, Kirkland or Medina WA, employer Pivotal Ventures or Gates Foundation."
+    },
+    {
+     "person": "Warren Buffett",
+     "dem": 254100,
+     "rep": 0,
+     "other": 0,
+     "n": 5,
+     "top": [
+      {
+       "recipient": "DCCC",
+       "committee_id": "C00000935",
+       "party": "dem",
+       "party_basis": "committee party DEM",
+       "amount": 248500
+      },
+      {
+       "recipient": "Mark Kelly For Senate",
+       "committee_id": "C00696526",
+       "party": "dem",
+       "party_basis": "candidate party DEM",
+       "amount": 5600
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Buffett%2C+Warren&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Warren (E.) Buffett, Omaha NE, employer Berkshire Hathaway, CEO."
+    }
+   ]
+  },
+  {
+   "funder": "Action Now Initiative",
+   "people": [
+    "John D. Arnold",
+    "Laura Arnold"
+   ],
+   "grants_against": 0,
+   "grants_for": 1720900,
+   "dem": 2501125,
+   "rep": 3312278,
+   "other": 6537697,
+   "n": 1391,
+   "top": [
+    {
+     "recipient": "The Bipartisan Network PAC",
+     "committee_id": "C00826719",
+     "party": "other",
+     "party_basis": "cross-partisan or unclear",
+     "amount": 4450000
+    },
+    {
+     "recipient": "Unite America PAC Inc.",
+     "committee_id": "C00677773",
+     "party": "other",
+     "party_basis": "cross-partisan or unclear",
+     "amount": 1327500
+    },
+    {
+     "recipient": "Alaskans for L.I.S.A. (Leadership in a Strong Alaska)",
+     "committee_id": "C00793869",
+     "party": "rep",
+     "party_basis": "well-known Republican-aligned committee",
+     "amount": 500000
+    }
+   ],
+   "match_basis": "John D. Arnold: Name John / John D. / John Douglas Arnold, Houston TX, employer Arnold Ventures, Centaurus or retired/not employed; | Laura Arnold: Name Laura / Laura E. Arnold, Houston TX, employer Arnold Ventures or retired/not employed.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Arnold%2C+John&contributor_name=Arnold%2C+Laura&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "John D. Arnold",
+     "dem": 1325775,
+     "rep": 2292839,
+     "other": 5099697,
+     "n": 764,
+     "top": [
+      {
+       "recipient": "The Bipartisan Network PAC",
+       "committee_id": "C00826719",
+       "party": "other",
+       "party_basis": "cross-partisan or unclear",
+       "amount": 3200000
+      },
+      {
+       "recipient": "Unite America PAC Inc.",
+       "committee_id": "C00677773",
+       "party": "other",
+       "party_basis": "cross-partisan or unclear",
+       "amount": 1322500
+      },
+      {
+       "recipient": "Alaskans for L.I.S.A. (Leadership in a Strong Alaska)",
+       "committee_id": "C00793869",
+       "party": "rep",
+       "party_basis": "well-known Republican-aligned committee",
+       "amount": 500000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Arnold%2C+John&contributor_city=Houston&contributor_state=TX&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name John / John D. / John Douglas Arnold, Houston TX, employer Arnold Ventures, Centaurus or retired/not employed;"
+    },
+    {
+     "person": "Laura Arnold",
+     "dem": 1175350,
+     "rep": 1019439,
+     "other": 1438000,
+     "n": 627,
+     "top": [
+      {
+       "recipient": "The Bipartisan Network PAC",
+       "committee_id": "C00826719",
+       "party": "other",
+       "party_basis": "cross-partisan or unclear",
+       "amount": 1250000
+      },
+      {
+       "recipient": "Bipartisan Climate Fund",
+       "committee_id": "C00774497",
+       "party": "other",
+       "party_basis": "mixed candidate spending (37% Dem)",
+       "amount": 45000
+      },
+      {
+       "recipient": "Mission Iowa",
+       "committee_id": "C00874370",
+       "party": "rep",
+       "party_basis": "100% of its reported candidate spending backed Republicans",
+       "amount": 30000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Arnold%2C+Laura&contributor_city=Houston&contributor_state=TX&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Laura / Laura E. Arnold, Houston TX, employer Arnold Ventures or retired/not employed."
+    }
+   ]
+  },
+  {
+   "funder": "The Merlin Foundation",
+   "people": [
+    "Thomas A. (T. A.) Barron",
+    "Currie C. Barron"
+   ],
+   "grants_against": 1550000,
+   "grants_for": 0,
+   "dem": 3757482,
+   "rep": 5250,
+   "other": 68800,
+   "n": 334,
+   "top": [
+    {
+     "recipient": "LCV Victory Fund",
+     "committee_id": "C00486845",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 1650000
+    },
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 303200
+    },
+    {
+     "recipient": "The Lincoln Project",
+     "committee_id": "C00725820",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 282000
+    }
+   ],
+   "match_basis": "T. A. Barron: Name Thomas A. / Tom Barron, Boulder CO, occupation author/writer; | Currie C. Barron: Name Currie (C.) Barron, Boulder CO.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Barron%2C+Thomas&contributor_name=Barron%2C+Tom&contributor_name=Barron%2C+Currie&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "T. A. Barron",
+     "dem": 3460000,
+     "rep": 3500,
+     "other": 53000,
+     "n": 209,
+     "top": [
+      {
+       "recipient": "LCV Victory Fund",
+       "committee_id": "C00486845",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1650000
+      },
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 296600
+      },
+      {
+       "recipient": "The Lincoln Project",
+       "committee_id": "C00725820",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 282000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Barron%2C+Thomas&contributor_name=Barron%2C+Tom&contributor_city=Boulder&contributor_state=CO&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Thomas A. / Tom Barron, Boulder CO, occupation author/writer;"
+    },
+    {
+     "person": "Currie C. Barron",
+     "dem": 297482,
+     "rep": 1750,
+     "other": 15800,
+     "n": 125,
+     "top": [
+      {
+       "recipient": "DCCC",
+       "committee_id": "C00000935",
+       "party": "dem",
+       "party_basis": "committee party DEM",
+       "amount": 42000
+      },
+      {
+       "recipient": "Tester Victory Fund",
+       "committee_id": "C00547679",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 26600
+      },
+      {
+       "recipient": "DSCC",
+       "committee_id": "C00042366",
+       "party": "dem",
+       "party_basis": "committee party DEM",
+       "amount": 21000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Barron%2C+Currie&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Currie (C.) Barron, Boulder CO."
+    }
+   ]
+  },
+  {
+   "funder": "Oak Foundation",
+   "people": [
+    "Alan M. Parker",
+    "Jette Parker"
+   ],
+   "grants_against": 1500000,
+   "grants_for": 0,
+   "dem": 0,
+   "rep": 0,
+   "other": 0,
+   "n": 0,
+   "top": [],
+   "match_basis": "none found",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Parker%2C+Alan&contributor_name=Parker%2C+Jette&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Alan M. Parker",
+     "dem": 0,
+     "rep": 0,
+     "other": 0,
+     "n": 0,
+     "top": [],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Parker%2C+Alan&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "status": "none found",
+     "search": "FEC bulk individual-contribution files for 2019-2026 searched for contributor names matching ^PARKER, ALAN; every Alan Parker record is a US resident with a different employer (none in Geneva or tied to DFS / Oak Foundation)"
+    },
+    {
+     "person": "Jette Parker",
+     "dem": 0,
+     "rep": 0,
+     "other": 0,
+     "n": 0,
+     "top": [],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Parker%2C+Jette&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "status": "none found",
+     "search": "FEC bulk individual-contribution files for 2019-2026 searched for contributor names matching ^PARKER, JETTE; no Jette Parker record"
+    }
+   ]
+  },
+  {
+   "funder": "The Kendeda Fund",
+   "people": [
+    "Diana Blank"
+   ],
+   "grants_against": 1350000,
+   "grants_for": 0,
+   "dem": 709260,
+   "rep": 4109,
+   "other": 0,
+   "n": 174,
+   "top": [
+    {
+     "recipient": "Fair Fight",
+     "committee_id": "C00693515",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 500000
+    },
+    {
+     "recipient": "Montana Hunters And Anglers Leadership Fund",
+     "committee_id": "C00493262",
+     "party": "dem",
+     "party_basis": "100% of its reported candidate spending backed Democrats",
+     "amount": 50000
+    },
+    {
+     "recipient": "Big Sky Voters PAC",
+     "committee_id": "C00825372",
+     "party": "dem",
+     "party_basis": "100% of its reported candidate spending backed Democrats",
+     "amount": 25000
+    }
+   ],
+   "match_basis": "Diana Blank: Name Diana (J. / Judith) Blank, Bozeman MT or Atlanta GA, retired/not employed.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Blank%2C+Diana&contributor_state=MT&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Diana Blank",
+     "dem": 709260,
+     "rep": 4109,
+     "other": 0,
+     "n": 174,
+     "top": [
+      {
+       "recipient": "Fair Fight",
+       "committee_id": "C00693515",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 500000
+      },
+      {
+       "recipient": "Montana Hunters And Anglers Leadership Fund",
+       "committee_id": "C00493262",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 50000
+      },
+      {
+       "recipient": "Big Sky Voters PAC",
+       "committee_id": "C00825372",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 25000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Blank%2C+Diana&contributor_state=MT&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Diana (J. / Judith) Blank, Bozeman MT or Atlanta GA, retired/not employed."
+    }
+   ]
+  },
+  {
+   "funder": "Hopper-Dean Foundation",
+   "people": [
+    "Jeff Dean",
+    "Heidi Hopper"
+   ],
+   "grants_against": 1290561,
+   "grants_for": 0,
+   "dem": 3131043,
+   "rep": 0,
+   "other": 134614,
+   "n": 166,
+   "top": [
+    {
+     "recipient": "Everyday People",
+     "committee_id": "C00720029",
+     "party": "dem",
+     "party_basis": "100% of its reported candidate spending backed Democrats",
+     "amount": 550000
+    },
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 503000
+    },
+    {
+     "recipient": "Black Voters Matter Action PAC",
+     "committee_id": "C00753277",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 400000
+    }
+   ],
+   "match_basis": "Jeff Dean: Name Jeff / Jeffrey Dean, Palo Alto, Menlo Park or Mountain View CA, employer Google or Hopper-Dean Foundation; | Heidi Hopper: Name Heidi Hopper, Palo Alto or Menlo Park CA, not employed / Hopper-Dean Foundation;",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Dean%2C+Jeff&contributor_name=Dean%2C+Jeffrey&contributor_name=Hopper%2C+Heidi&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Jeff Dean",
+     "dem": 2292850,
+     "rep": 0,
+     "other": 16064,
+     "n": 101,
+     "top": [
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 500000
+      },
+      {
+       "recipient": "Everyday People",
+       "committee_id": "C00720029",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 275000
+      },
+      {
+       "recipient": "314 Action Fund",
+       "committee_id": "C00633248",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 260000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Dean%2C+Jeff&contributor_name=Dean%2C+Jeffrey&contributor_state=CA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Jeff / Jeffrey Dean, Palo Alto, Menlo Park or Mountain View CA, employer Google or Hopper-Dean Foundation;"
+    },
+    {
+     "person": "Heidi Hopper",
+     "dem": 838193,
+     "rep": 0,
+     "other": 118550,
+     "n": 65,
+     "top": [
+      {
+       "recipient": "Everyday People",
+       "committee_id": "C00720029",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 275000
+      },
+      {
+       "recipient": "Black Voters Matter Action PAC",
+       "committee_id": "C00753277",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 200000
+      },
+      {
+       "recipient": "Supermajority PAC",
+       "committee_id": "C00723098",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 150000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Hopper%2C+Heidi&contributor_state=CA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Heidi Hopper, Palo Alto or Menlo Park CA, not employed / Hopper-Dean Foundation;"
+    }
+   ]
+  },
+  {
+   "funder": "Global Village Charitable Trust",
+   "people": [
+    "Daniel R. Lewis"
+   ],
+   "grants_against": 0,
+   "grants_for": 1250000,
+   "dem": 412900,
+   "rep": 0,
+   "other": 11800,
+   "n": 21,
+   "top": [
+    {
+     "recipient": "Shield PAC",
+     "committee_id": "C00770149",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 250000
+    },
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 68000
+    },
+    {
+     "recipient": "Democratic Executive Committee Of Florida",
+     "committee_id": "C00005561",
+     "party": "dem",
+     "party_basis": "committee party DEM",
+     "amount": 45000
+    }
+   ],
+   "match_basis": "Daniel R. Lewis: Name Daniel (R.) Lewis, Coral Gables FL (ZIP 33146), retired/not employed;",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Lewis%2C+Daniel&contributor_city=Coral+Gables&contributor_state=FL&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Daniel R. Lewis",
+     "dem": 412900,
+     "rep": 0,
+     "other": 11800,
+     "n": 21,
+     "top": [
+      {
+       "recipient": "Shield PAC",
+       "committee_id": "C00770149",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 250000
+      },
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 68000
+      },
+      {
+       "recipient": "Democratic Executive Committee Of Florida",
+       "committee_id": "C00005561",
+       "party": "dem",
+       "party_basis": "committee party DEM",
+       "amount": 45000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Lewis%2C+Daniel&contributor_city=Coral+Gables&contributor_state=FL&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Daniel (R.) Lewis, Coral Gables FL (ZIP 33146), retired/not employed;"
+    }
+   ]
+  },
+  {
+   "funder": "Wyss Foundation",
+   "people": [
+    "Hansjorg Wyss"
+   ],
+   "grants_against": 1000000,
+   "grants_for": 0,
+   "dem": 0,
+   "rep": 0,
+   "other": 0,
+   "n": 0,
+   "top": [],
+   "match_basis": "none found",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Wyss%2C+Hansjorg&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Hansjorg Wyss",
+     "dem": 0,
+     "rep": 0,
+     "other": 0,
+     "n": 0,
+     "top": [],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Wyss%2C+Hansjorg&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "status": "none found",
+     "search": "FEC bulk individual-contribution files for 2019-2026 searched for contributor names matching ^WYSS, HANS; the only Wyss records beginning with H are for other people (Helen and Hope Wyss)"
+    }
+   ]
+  },
+  {
+   "funder": "Arcus Foundation",
+   "people": [
+    "Jon Stryker"
+   ],
+   "grants_against": 1000000,
+   "grants_for": 0,
+   "dem": 14478379,
+   "rep": 20000,
+   "other": 110369,
+   "n": 308,
+   "top": [
+    {
+     "recipient": "House Majority PAC (HMP)",
+     "committee_id": "C00495028",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 5665000
+    },
+    {
+     "recipient": "Senate Majority PAC (SMP)",
+     "committee_id": "C00484642",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 4875000
+    },
+    {
+     "recipient": "Jeffries Victory Fund",
+     "committee_id": "C00768200",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 893000
+    }
+   ],
+   "match_basis": "Jon Stryker: Name Jon (L.) Stryker, New York NY or Kalamazoo MI, self-employed architect / Arcus Foundation president.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Stryker%2C+Jon&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Jon Stryker",
+     "dem": 14478379,
+     "rep": 20000,
+     "other": 110369,
+     "n": 308,
+     "top": [
+      {
+       "recipient": "House Majority PAC (HMP)",
+       "committee_id": "C00495028",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 5665000
+      },
+      {
+       "recipient": "Senate Majority PAC (SMP)",
+       "committee_id": "C00484642",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 4875000
+      },
+      {
+       "recipient": "Jeffries Victory Fund",
+       "committee_id": "C00768200",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 893000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Stryker%2C+Jon&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Jon (L.) Stryker, New York NY or Kalamazoo MI, self-employed architect / Arcus Foundation president."
+    }
+   ]
+  },
+  {
+   "funder": "Catena Foundation",
+   "people": [
+    "Sam R. Walton"
+   ],
+   "grants_against": 0,
+   "grants_for": 1000000,
+   "dem": 8343200,
+   "rep": 39100,
+   "other": 1332500,
+   "n": 128,
+   "top": [
+    {
+     "recipient": "LF PAC",
+     "committee_id": "C00804856",
+     "party": "dem",
+     "party_basis": "100% of its reported candidate spending backed Democrats",
+     "amount": 2100000
+    },
+    {
+     "recipient": "LCV Victory Fund",
+     "committee_id": "C00486845",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 1750000
+    },
+    {
+     "recipient": "WelcomePAC",
+     "committee_id": "C00786830",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 915000
+    }
+   ],
+   "match_basis": "Sam R. Walton: Name Sam / Samuel R. / Sam Rawlings Walton with employer Restoration Works LLC or city Larkspur CA, Carbondale CO or Aspen CO. these could be him or his uncle and went mostly to Democratic-aligned committees. Raw records include conduit duplicates.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Walton%2C+Sam&contributor_name=Walton%2C+Samuel&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "Sam R. Walton",
+     "dem": 8343200,
+     "rep": 39100,
+     "other": 1332500,
+     "n": 128,
+     "top": [
+      {
+       "recipient": "LF PAC",
+       "committee_id": "C00804856",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 2100000
+      },
+      {
+       "recipient": "LCV Victory Fund",
+       "committee_id": "C00486845",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1750000
+      },
+      {
+       "recipient": "WelcomePAC",
+       "committee_id": "C00786830",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 915000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Walton%2C+Sam&contributor_name=Walton%2C+Samuel&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Sam / Samuel R. / Sam Rawlings Walton with employer Restoration Works LLC or city Larkspur CA, Carbondale CO or Aspen CO. these could be him or his uncle and went mostly to Democratic-aligned committees. Raw records include conduit duplicates."
+    }
+   ]
+  },
+  {
+   "funder": "Quadrivium Foundation",
+   "people": [
+    "James Murdoch",
+    "Kathryn Murdoch"
+   ],
+   "grants_against": 0,
+   "grants_for": 1000000,
+   "dem": 22202800,
+   "rep": 522300,
+   "other": 7713984,
+   "n": 274,
+   "top": [
+    {
+     "recipient": "Unite America PAC Inc.",
+     "committee_id": "C00677773",
+     "party": "other",
+     "party_basis": "cross-partisan or unclear",
+     "amount": 7643000
+    },
+    {
+     "recipient": "Senate Majority PAC (SMP)",
+     "committee_id": "C00484642",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 3000000
+    },
+    {
+     "recipient": "Biden Victory Fund / Harris Victory Fund",
+     "committee_id": "C00744946",
+     "party": "dem",
+     "party_basis": "well-known Democratic-aligned committee",
+     "amount": 2908600
+    }
+   ],
+   "match_basis": "James Murdoch: Name James (R.) Murdoch, New York NY, employer Lupa Systems, Quadrivium or 21st Century Fox; | Kathryn Murdoch: Name Kathryn (A.) Murdoch, New York NY, employer Quadrivium.",
+   "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Murdoch%2C+James&contributor_name=Murdoch%2C+Kathryn&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+   "members": [
+    {
+     "person": "James Murdoch",
+     "dem": 7911500,
+     "rep": 255800,
+     "other": 12984,
+     "n": 133,
+     "top": [
+      {
+       "recipient": "Biden Victory Fund / Harris Victory Fund",
+       "committee_id": "C00744946",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1452900
+      },
+      {
+       "recipient": "WelcomePAC",
+       "committee_id": "C00786830",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1250000
+      },
+      {
+       "recipient": "Future Forward PAC (FF PAC)",
+       "committee_id": "C00669259",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 1000000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Murdoch%2C+James&contributor_state=NY&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name James (R.) Murdoch, New York NY, employer Lupa Systems, Quadrivium or 21st Century Fox;"
+    },
+    {
+     "person": "Kathryn Murdoch",
+     "dem": 14291300,
+     "rep": 266500,
+     "other": 7701000,
+     "n": 141,
+     "top": [
+      {
+       "recipient": "Unite America PAC Inc.",
+       "committee_id": "C00677773",
+       "party": "other",
+       "party_basis": "cross-partisan or unclear",
+       "amount": 7643000
+      },
+      {
+       "recipient": "Senate Majority PAC (SMP)",
+       "committee_id": "C00484642",
+       "party": "dem",
+       "party_basis": "well-known Democratic-aligned committee",
+       "amount": 2625000
+      },
+      {
+       "recipient": "LF PAC",
+       "committee_id": "C00804856",
+       "party": "dem",
+       "party_basis": "100% of its reported candidate spending backed Democrats",
+       "amount": 2000000
+      }
+     ],
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Murdoch%2C+Kathryn&contributor_state=NY&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
+     "match_basis": "Name Kathryn (A.) Murdoch, New York NY, employer Quadrivium."
+    }
+   ]
+  }
+ ],
+ "not_checked": [],
+ "none_found": [
+  {
+   "funder": "Freedom Together Foundation",
+   "people": [
+    "Barbara Picower",
+    "Jeffry Picower"
+   ],
+   "search": "FEC bulk individual-contribution files (2020, 2022, 2024, 2026 cycles) searched by surname and first name; no record matched"
+  },
+  {
+   "funder": "Skyline Foundation",
+   "people": [
+    "David Filo",
+    "Angela Filo"
+   ],
+   "search": "FEC bulk individual-contribution files (2020, 2022, 2024, 2026 cycles) searched by surname and first name; no record matched"
+  },
+  {
+   "funder": "Oak Foundation",
+   "people": [
+    "Alan M. Parker",
+    "Jette Parker"
+   ],
+   "search": "FEC bulk individual-contribution files (2020, 2022, 2024, 2026 cycles) searched by surname and first name; no record matched"
+  },
+  {
+   "funder": "Wyss Foundation",
+   "people": [
+    "Hansjorg Wyss"
+   ],
+   "search": "FEC bulk individual-contribution files (2020, 2022, 2024, 2026 cycles) searched by surname and first name; no record matched"
+  },
+  {
+   "person": "Barbara Picower",
+   "search": "contributor name pattern ^PICOWER, B(ARBARA|ABS) across the 2020-2026 FEC bulk individual-contribution files; no record tied to this person; the only Picower records are for other people (Bree and Gabrielle Picower, NJ/NY professors)"
+  },
+  {
+   "person": "Lisbet Rausing",
+   "search": "contributor name pattern RAUSING across the 2020-2026 FEC bulk individual-contribution files; no record tied to this person; no Rausing record at all"
+  },
+  {
+   "person": "Laura Baxter-Simons",
+   "search": "contributor name pattern (BAXTER.SIMONS|SIMONS.BAXTER|^SIMONS, LAURA B) across the 2020-2026 FEC bulk individual-contribution files; no record tied to this person; also searched \"BAXTER, LAURA\" (only unrelated people in OH, AZ and Germany) and \"SIMONS, LAURA\" (only unrelated people in MA and San Diego)"
+  },
+  {
+   "person": "David Filo",
+   "search": "contributor name pattern ^FILO, DAVID across the 2020-2026 FEC bulk individual-contribution files; no record tied to this person; no David Filo record at all"
+  },
+  {
+   "person": "Angela Filo",
+   "search": "contributor name pattern ^FILO, ANGELA across the 2020-2026 FEC bulk individual-contribution files; no record tied to this person; no Angela Filo record at all"
+  },
+  {
+   "person": "Sue Wachenheim",
+   "search": "contributor name pattern ^WACHENHEIM, SU across the 2020-2026 FEC bulk individual-contribution files; no record tied to this person; no Sue/Susan Wachenheim record"
+  },
+  {
+   "person": "Alan M. Parker",
+   "search": "contributor name pattern ^PARKER, ALAN across the 2020-2026 FEC bulk individual-contribution files; no record tied to this person; every Alan Parker record is a US resident with a different employer (none in Geneva or tied to DFS / Oak Foundation)"
+  },
+  {
+   "person": "Jette Parker",
+   "search": "contributor name pattern ^PARKER, JETTE across the 2020-2026 FEC bulk individual-contribution files; no record tied to this person; no Jette Parker record"
+  },
+  {
+   "person": "Hansjorg Wyss",
+   "search": "contributor name pattern ^WYSS, HANS across the 2020-2026 FEC bulk individual-contribution files; no record tied to this person; the only Wyss records beginning with H are for other people (Helen and Hope Wyss)"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+research
+logos-src
+__pycache__
+node_modules
+test-*.js
+*.py

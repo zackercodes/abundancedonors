@@ -1,0 +1,42 @@
+{
+ "funders": {
+  "Sea Change Foundation": {
+   "category": "living",
+   "donors": [
+    {
+     "name": "Nat Simons",
+     "made": "investor, Renaissance Technologies family",
+     "status": "living"
+    },
+    {
+     "name": "Laura Baxter-Simons",
+     "made": "co-director of the foundation",
+     "status": "living"
+    }
+   ],
+   "where": "San Francisco, CA",
+   "note": "Founded in 2006 by Nat Simons and Laura Baxter-Simons, who still direct it; Tempest Advisors is its advisory staff.",
+   "source": "https://www.insidephilanthropy.com/s-grants/sea-change-foundation"
+  },
+  "Sergey Brin Family Foundation": {
+   "category": "living",
+   "donors": [
+    {
+     "name": "Sergey Brin",
+     "made": "Google co-founder",
+     "status": "living"
+    }
+   ],
+   "where": null,
+   "note": "A private foundation funded by Sergey Brin and managed through his family office, Bayshore Global Management.",
+   "source": "https://projects.propublica.org/nonprofits/organizations/472107200"
+  },
+  "Energy Action Fund": {
+   "category": "pass-through",
+   "donors": [],
+   "where": null,
+   "note": "The 501(c)(4) advocacy arm of the U.S. Energy Foundation; its own donors are not public apart from the Heising-Simons Action Fund.",
+   "source": "https://www.influencewatch.org/non-profit/energy-action-fund/"
+  }
+ }
+}

@@ -1,0 +1,321 @@
+{
+  "funders": {
+    "Bezos Earth Fund": {
+      "category": "living",
+      "donors": [{"name": "Jeff Bezos", "made": "Amazon founder", "status": "living"}],
+      "where": "Indian Creek, FL",
+      "note": "Bezos pledged $10 billion to the fund in 2020 and is its executive chair; Wikipedia says he has been a resident of Indian Creek, Florida, since 2023.",
+      "source": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    "Bloomberg Philanthropies": {
+      "category": "living",
+      "donors": [{"name": "Michael Bloomberg", "made": "Bloomberg L.P. founder, former New York City mayor", "status": "living"}],
+      "where": null,
+      "note": "Covers all of Michael Bloomberg's charitable giving; he is alive (born 1942), and the sources opened list several homes (Manhattan, Southampton, London, Bermuda) without naming a current residence.",
+      "source": "https://en.wikipedia.org/wiki/Bloomberg_Philanthropies"
+    },
+    "Climate Imperative Foundation": {
+      "category": "pass-through",
+      "donors": [
+        {"name": "John Doerr", "made": "Kleiner Perkins venture capitalist", "status": "living"},
+        {"name": "Laurene Powell Jobs (via Waverley Street Foundation)", "made": "inherited Steve Jobs's Apple and Disney holdings", "status": "living"},
+        {"name": "Sergey Brin (via Sergey Brin Family Foundation)", "made": "Google co-founder", "status": "living"},
+        {"name": "Lukas Walton", "made": "Walmart heir", "status": "living"}
+      ],
+      "where": null,
+      "note": "A regranter funded by several donors: InfluenceWatch lists Waverley Street Foundation, the Sergey Brin Family Foundation, Lukas Walton, the Bloomberg Family Foundation, Breakthrough Energy Foundation and large gifts through donor-advised funds; John Doerr sits on the board. Doerr lives in Woodside, CA and Powell Jobs in Palo Alto, CA per Wikipedia.",
+      "source": "https://www.influencewatch.org/non-profit/climate-imperative-foundation/"
+    },
+    "Sixteen Thirty Fund": {
+      "category": "pass-through",
+      "donors": [{"name": "Hansjörg Wyss", "made": "founder of medical device maker Synthes USA", "status": "living"}],
+      "where": null,
+      "note": "A 501(c)(4) fiscal sponsor administered by Arabella Advisors that does not disclose its donors; named backers include Hansjörg Wyss (about $245 million to it and New Venture Fund combined since 2016), Nick Hanauer and the American Federation of Teachers, but most of its largest gifts are anonymous.",
+      "source": "https://en.wikipedia.org/wiki/Sixteen_Thirty_Fund"
+    },
+    "MacArthur Foundation": {
+      "category": "legacy",
+      "donors": [
+        {"name": "John D. MacArthur", "made": "owner of Bankers Life and Casualty insurance and Florida real estate", "status": "died 1978"},
+        {"name": "Catherine T. MacArthur", "made": "held positions in her husband's companies", "status": "died 1981"}
+      ],
+      "where": null,
+      "note": "John MacArthur died in 1978 and left 92 percent of his estate to the foundation; Catherine died in 1981; an independent board and president run it.",
+      "source": "https://en.wikipedia.org/wiki/MacArthur_Foundation"
+    },
+    "Breakthrough Energy Action": {
+      "category": "living",
+      "donors": [{"name": "Bill Gates", "made": "Microsoft co-founder", "status": "living"}],
+      "where": "Medina, WA",
+      "note": "The 501(c)(4) arm of Breakthrough Energy, which Bill Gates founded in 2015; its tax filings do not name contributors, so that the money is Gates's rests on his role as founder rather than a donor list.",
+      "source": "https://en.wikipedia.org/wiki/Breakthrough_Energy"
+    },
+    "Breakthrough Energy Foundation": {
+      "category": "living",
+      "donors": [{"name": "Bill Gates", "made": "Microsoft co-founder", "status": "living"}],
+      "where": "Medina, WA",
+      "note": "The 501(c)(3) arm of Breakthrough Energy, which Bill Gates founded in 2015; no opened source lists its contributors, so that the money is Gates's rests on his role as founder.",
+      "source": "https://en.wikipedia.org/wiki/Breakthrough_Energy"
+    },
+    "Fund for a Better Future": {
+      "category": "pass-through",
+      "donors": [{"name": "Hansjörg Wyss (via Berger Action Fund)", "made": "founder of medical device maker Synthes USA", "status": "living"}],
+      "where": null,
+      "note": "The 501(c)(4) arm of Resources Legacy Fund; InfluenceWatch names Hansjörg Wyss's Berger Action Fund as its largest donor ($20.3 million in 2021-22), alongside the Energy Foundation, Resources Legacy Fund and the Sandler Foundation.",
+      "source": "https://www.influencewatch.org/non-profit/fund-for-a-better-future/"
+    },
+    "Ford Foundation": {
+      "category": "legacy",
+      "donors": [
+        {"name": "Edsel Ford", "made": "Ford Motor Company president, son of the founder", "status": "died 1943"},
+        {"name": "Henry Ford", "made": "Ford Motor Company founder", "status": "died 1947"}
+      ],
+      "where": null,
+      "note": "Edsel Ford died in 1943 and Henry Ford in 1947; the foundation sold its Ford stock by 1974 and is run by an independent board (one family member, Henry Ford III, joined the board in 2019).",
+      "source": "https://en.wikipedia.org/wiki/Ford_Foundation"
+    },
+    "Cabin Road Foundation": {
+      "category": "unknown",
+      "donors": [],
+      "where": null,
+      "note": "A private foundation whose only trustees are Anne Grousbeck Matta and Horacio Matta; its 990-PF reports no new contributions and names no contributor, so whose money it is could not be established (InfluenceWatch notes Anne Matta is the daughter of cable co-founder Irving Grousbeck but does not say he funds it).",
+      "source": "https://www.influencewatch.org/non-profit/cabin-road-foundation/"
+    },
+    "Open Philanthropy": {
+      "category": "living",
+      "donors": [
+        {"name": "Dustin Moskovitz", "made": "Facebook and Asana co-founder", "status": "living"},
+        {"name": "Cari Tuna", "made": "former Wall Street Journal reporter; married to Moskovitz", "status": "living"}
+      ],
+      "where": null,
+      "note": "Now Coefficient Giving; its founding and main funder is Good Ventures, the foundation of Dustin Moskovitz and Cari Tuna, though it now also pools money from other donors such as Patrick Collison. The organization is in San Francisco; the sources opened do not state where the couple live.",
+      "source": "https://en.wikipedia.org/wiki/Coefficient_Giving"
+    },
+    "William and Flora Hewlett Foundation": {
+      "category": "legacy",
+      "donors": [
+        {"name": "William R. Hewlett", "made": "Hewlett-Packard co-founder", "status": "died 2001"},
+        {"name": "Flora Lamson Hewlett", "made": "married to William Hewlett", "status": "died 1977"}
+      ],
+      "where": null,
+      "note": "Flora Hewlett died in 1977 and William Hewlett in 2001; the board has had a non-family majority since 1981, with three family members serving as of 2025.",
+      "source": "https://en.wikipedia.org/wiki/William_and_Flora_Hewlett_Foundation"
+    },
+    "Freedom Together Foundation": {
+      "category": "living",
+      "donors": [
+        {"name": "Barbara Picower", "made": "widow of investor Jeffry Picower", "status": "living"},
+        {"name": "Jeffry Picower", "made": "investor whose fortune came largely from accounts with Bernard Madoff", "status": "died 2009"}
+      ],
+      "where": null,
+      "note": "Formerly the JPB Foundation, set up by Barbara Picower with her late husband's estate; she stepped down as president in February 2024 (Deepak Bhargava succeeded her) and is listed as president emerita and chair, so day-to-day decisions now sit with staff. No opened source gives her age or states outright that she is living.",
+      "source": "https://www.influencewatch.org/non-profit/jpb-foundation/"
+    },
+    "Schmidt Family Foundation": {
+      "category": "living",
+      "donors": [
+        {"name": "Eric Schmidt", "made": "former Google CEO and chairman", "status": "living"},
+        {"name": "Wendy Schmidt", "made": "married to Eric Schmidt", "status": "living"}
+      ],
+      "where": null,
+      "note": "Created in 2006 by Eric and Wendy Schmidt with more than $1 billion including Google stock; the foundation is in Palo Alto, and Wikipedia mentions homes in Atherton and Montecito, CA and Miami Beach, FL without naming a current residence.",
+      "source": "https://en.wikipedia.org/wiki/Schmidt_Family_Foundation"
+    },
+    "Energy Foundation": {
+      "category": "pass-through",
+      "donors": [],
+      "where": null,
+      "note": "Describes itself as a partnership of philanthropies that regrants their money; its site lists partners including the Hewlett, Packard, MacArthur, McKnight, Barr and Heising-Simons foundations, ClimateWorks and Climate Imperative.",
+      "source": "https://www.ef.org/about-us/"
+    },
+    "NEO Philanthropy Action Fund": {
+      "category": "pass-through",
+      "donors": [],
+      "where": null,
+      "note": "The 501(c)(4) arm of the funding intermediary NEO Philanthropy; named institutional backers include Atlantic Philanthropies (about $22 million in 2009-10) and the Open Society Action Fund.",
+      "source": "https://www.influencewatch.org/non-profit/neo-philanthropy-action-fund/"
+    },
+    "ClimateWorks Foundation": {
+      "category": "pass-through",
+      "donors": [],
+      "where": null,
+      "note": "A regranter founded in 2008 by the Hewlett, Packard and McKnight foundations; later donors include Bloomberg Philanthropies, the Bezos Earth Fund, and the Ford, Oak and MacArthur foundations.",
+      "source": "https://en.wikipedia.org/wiki/ClimateWorks_Foundation"
+    },
+    "America Votes": {
+      "category": "institution",
+      "donors": [],
+      "where": null,
+      "note": "A 501(c)(4) advocacy organization that coordinates progressive get-out-the-vote work and does not disclose its donors; known funders include labor unions (NEA, SEIU, AFSCME), the Sixteen Thirty Fund ($27 million in 2018) and Democracy Alliance donors.",
+      "source": "https://en.wikipedia.org/wiki/America_Votes"
+    },
+    "Rockefeller Philanthropy Advisors": {
+      "category": "pass-through",
+      "donors": [],
+      "where": null,
+      "note": "A nonprofit that advises on and manages more than $200 million a year in giving for other donors and sponsored projects; it is not spending a Rockefeller endowment.",
+      "source": "https://en.wikipedia.org/wiki/Rockefeller_Philanthropy_Advisors"
+    },
+    "Fernwood Group Fund": {
+      "category": "unknown",
+      "donors": [],
+      "where": null,
+      "note": "A 501(c)(4) with $669 million in assets whose filings name no contributors; its president and CEO is Patricia E. Harris, who is also CEO of Bloomberg Philanthropies, which points to Michael Bloomberg, but no opened source says the money is his.",
+      "source": "https://projects.propublica.org/nonprofits/organizations/822364976"
+    },
+    "Crankstart Foundation": {
+      "category": "living",
+      "donors": [
+        {"name": "Michael Moritz", "made": "Sequoia Capital venture capitalist (early Google, PayPal, YouTube investor)", "status": "living"},
+        {"name": "Harriet Heyman", "made": "novelist and sculptor; married to Moritz", "status": "living"}
+      ],
+      "where": "San Francisco, CA",
+      "note": "The charity of Michael Moritz and his wife Harriet Heyman; Wikipedia says he lives in San Francisco with his wife.",
+      "source": "https://en.wikipedia.org/wiki/Michael_Moritz"
+    },
+    "Sandler Foundation": {
+      "category": "legacy",
+      "donors": [
+        {"name": "Herbert Sandler", "made": "co-founder of Golden West Financial / World Savings Bank", "status": "died 2019"},
+        {"name": "Marion Sandler", "made": "co-founder of Golden West Financial / World Savings Bank", "status": "died 2012"}
+      ],
+      "where": null,
+      "note": "Marion Sandler died in 2012 and Herbert in 2019; their son James Sandler chairs the board, and the foundation says it is spending down in its final years.",
+      "source": "https://www.influencewatch.org/non-profit/sandler-foundation/"
+    },
+    "New Venture Fund": {
+      "category": "pass-through",
+      "donors": [{"name": "Hansjörg Wyss", "made": "founder of medical device maker Synthes USA", "status": "living"}],
+      "where": null,
+      "note": "A 501(c)(3) fiscal sponsor in the Arabella Advisors network that does not disclose most donors; Hansjörg Wyss is described as a major donor and the Klarman Family Foundation gave $16.3 million in 2020.",
+      "source": "https://en.wikipedia.org/wiki/New_Venture_Fund"
+    },
+    "Sequoia Climate Foundation": {
+      "category": "unknown",
+      "donors": [{"name": "C. Frederick Taylor", "made": "founding partner of hedge fund TGS Management", "status": "unconfirmed"}],
+      "where": null,
+      "note": "The foundation does not name its donor; InfluenceWatch infers it is hedge fund billionaire C. Frederick Taylor of Orange County, CA, because all $387 million of its early funding came from an anonymous LLC that also funded his Wellspring Philanthropic Fund. Neither the attribution nor his status is confirmed by a source opened.",
+      "source": "https://www.influencewatch.org/non-profit/sequoia-climate-fund/"
+    },
+    "Skyline Foundation": {
+      "category": "living",
+      "donors": [
+        {"name": "David Filo", "made": "Yahoo co-founder", "status": "living"},
+        {"name": "Angela Filo", "made": "photographer and former teacher; married to David Filo", "status": "living"}
+      ],
+      "where": "Palo Alto, CA",
+      "note": "Formerly the Yellow Chair Foundation, funded entirely by David and Angela Filo; Wikipedia says the couple live in Palo Alto.",
+      "source": "https://www.influencewatch.org/non-profit/yellow-chair-foundation/"
+    },
+    "New Tamarind Foundation": {
+      "category": "unknown",
+      "donors": [],
+      "where": null,
+      "note": "No source could be opened that identifies the donor behind this foundation.",
+      "source": null
+    },
+    "David and Lucile Packard Foundation": {
+      "category": "legacy",
+      "donors": [
+        {"name": "David Packard", "made": "Hewlett-Packard co-founder", "status": "died 1996"},
+        {"name": "Lucile Salter Packard", "made": "married to David Packard", "status": "died 1987"}
+      ],
+      "where": null,
+      "note": "Lucile Packard died in 1987 and David Packard in 1996; the foundation is run by a board that still includes family, among them their daughter Julie Packard as vice chair.",
+      "source": "https://en.wikipedia.org/wiki/David_Packard"
+    },
+    "Kresge Foundation": {
+      "category": "legacy",
+      "donors": [{"name": "Sebastian S. Kresge", "made": "founder of the S.S. Kresge five-and-dime chain, later Kmart", "status": "died 1966"}],
+      "where": null,
+      "note": "Kresge founded it in 1924 and died in 1966; it is no longer tied to Kmart and is run by an independent board and CEO.",
+      "source": "https://en.wikipedia.org/wiki/S._S._Kresge"
+    },
+    "Robertson Foundation": {
+      "category": "legacy",
+      "donors": [{"name": "Julian H. Robertson Jr.", "made": "founder of hedge fund Tiger Management", "status": "died 2022"}],
+      "where": null,
+      "note": "Founded in 1996 by Julian Robertson, his wife Josie and their family; Robertson died on August 23, 2022, per the foundation's own site.",
+      "source": "https://www.robertsonfoundation.org/"
+    },
+    "Recoding America Fund": {
+      "category": "pass-through",
+      "donors": [],
+      "where": null,
+      "note": "A pooled fund for government-capacity work; its site lists donors in the field including Arnold Ventures (whose executive co-founded it), the Hewlett, Packard and Rockefeller foundations, Coefficient Giving, Pew, and Seemay Chou and Jed McCaleb's Astera Institute, plus anonymous donors.",
+      "source": "https://recodingamerica.org/philanthropic-partnerships"
+    },
+    "Windward Fund": {
+      "category": "pass-through",
+      "donors": [],
+      "where": null,
+      "note": "A 501(c)(3) fiscal sponsor for environmental projects administered by Arabella Advisors; the source opened names no donors.",
+      "source": "https://en.wikipedia.org/wiki/Windward_Fund"
+    },
+    "Doris Duke Foundation": {
+      "category": "legacy",
+      "donors": [{"name": "Doris Duke", "made": "heiress to the Duke tobacco and energy fortune", "status": "died 1993"}],
+      "where": null,
+      "note": "Doris Duke died in 1993 and left the bulk of her $1.2 billion fortune to the foundation, which a board of trustees runs.",
+      "source": "https://en.wikipedia.org/wiki/Doris_Duke_Foundation"
+    },
+    "Robert Wood Johnson Foundation": {
+      "category": "legacy",
+      "donors": [{"name": "Robert Wood Johnson II", "made": "Johnson & Johnson chairman and heir", "status": "died 1968"}],
+      "where": null,
+      "note": "Johnson died in 1968 and left the foundation about 10.2 million shares of Johnson & Johnson; an independent board of trustees runs it.",
+      "source": "https://en.wikipedia.org/wiki/Robert_Wood_Johnson_Foundation"
+    },
+    "Gates Foundation": {
+      "category": "living",
+      "donors": [
+        {"name": "Bill Gates", "made": "Microsoft co-founder", "status": "living"},
+        {"name": "Melinda French Gates", "made": "co-founder of the foundation; formerly married to Bill Gates", "status": "living"},
+        {"name": "Warren Buffett", "made": "Berkshire Hathaway investor", "status": "living"}
+      ],
+      "where": "Medina, WA",
+      "note": "Bill Gates is sole chair; Melinda French Gates resigned as co-chair in June 2024, and Warren Buffett (Omaha, NE), who gave tens of billions in Berkshire stock, left the board in 2021 and has said his gifts stop at his death.",
+      "source": "https://en.wikipedia.org/wiki/Gates_Foundation"
+    },
+    "Walton Family Foundation": {
+      "category": "legacy",
+      "donors": [
+        {"name": "Sam Walton", "made": "Walmart founder", "status": "died 1992"},
+        {"name": "Helen Walton", "made": "married to Sam Walton", "status": "died 2007"}
+      ],
+      "where": null,
+      "note": "Sam Walton died in 1992 and Helen Walton in 2007; it is a family foundation now run by descendants, with Carrie Walton Penner, Lukas Walton and Tom Walton on the board.",
+      "source": "https://en.wikipedia.org/wiki/Walton_Family_Foundation"
+    },
+    "Arnold Ventures": {
+      "category": "living",
+      "donors": [
+        {"name": "John D. Arnold", "made": "Enron natural-gas trader, then founder of hedge fund Centaurus Advisors", "status": "living"},
+        {"name": "Laura Arnold", "made": "former oil company lawyer and executive; married to John Arnold", "status": "living"}
+      ],
+      "where": null,
+      "note": "The philanthropic LLC of John and Laura Arnold, founded in 2008 as the Laura and John Arnold Foundation; the sources opened tie them to Houston through their careers but do not state a residence.",
+      "source": "https://en.wikipedia.org/wiki/Arnold_Ventures"
+    },
+    "The Lemelson Foundation": {
+      "category": "legacy",
+      "donors": [
+        {"name": "Jerome Lemelson", "made": "inventor who licensed his patents", "status": "died 1997"},
+        {"name": "Dorothy (Dolly) Lemelson", "made": "married to Jerome Lemelson", "status": "died 2021"}
+      ],
+      "where": null,
+      "note": "Jerome Lemelson died in 1997 and Dolly Lemelson in 2021; the foundation says it remains family-led, with Robert Lemelson as board chair and Eric Lemelson as vice president.",
+      "source": "https://www.lemelson.org/our-story/"
+    },
+    "Gordon and Betty Moore Foundation": {
+      "category": "legacy",
+      "donors": [
+        {"name": "Gordon Moore", "made": "Intel co-founder", "status": "died 2023"},
+        {"name": "Betty Moore", "made": "married to Gordon Moore", "status": "unconfirmed"}
+      ],
+      "where": null,
+      "note": "Gordon Moore died on March 24, 2023; no source opened gives Betty Moore's death, so the legacy label needs that one check. The board is chaired by Ken Moore and includes other trustees with the Moore name.",
+      "source": "https://en.wikipedia.org/wiki/Gordon_Moore"
+    }
+  }
+}

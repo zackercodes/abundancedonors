@@ -1,0 +1,366 @@
+{
+  "groups": [
+    {
+      "group": "Environmental Defense Fund",
+      "notes": "EDF reports $436.6M in FY2025 revenue, 81% from contributions and membership, and does not publish a donor list with amounts, so this list is built from funders' own databases, federal award records and aggregators of foundation tax filings. Other California funders documented at smaller amounts: Skyline Foundation ($3M in each of 2023 and 2024), Sequoia Climate Foundation ($1.6M, 2023), Sergey Brin Family Foundation ($1.5M, 2024), Packard Foundation ($1.53M across five grants, 2023-2025) and Heising-Simons. Not verified: Hewlett's own grant pages would not load; aggregator figures for Windward Fund ($7.8M), Robert W. Wilson Charitable Trust ($4.9M) and several community-foundation donor-advised gifts appeared only on one aggregator and are left out; the cities for Bezos Earth Fund, Quadrivium, Bloomberg Family Foundation and King Philanthropies are from general knowledge, not from the cited page.",
+      "donors": [
+        {
+          "name": "Bezos Earth Fund",
+          "type": "foundation",
+          "city": "Washington",
+          "state": "DC",
+          "ca": false,
+          "amount": 100000000,
+          "amount_text": "$100M over three years (announced Nov 2020), plus $10M more for MethaneSAT announced July 2024",
+          "years": "2020-2024",
+          "what": "Three-year grant for completing and launching MethaneSAT and for work on nature-based carbon storage; a further $10M for MethaneSAT was announced in July 2024 (methanesat.org).",
+          "source": "https://www.edf.org/media/environmental-defense-fund-receive-bezos-earth-fund-grant",
+          "confidence": "high"
+        },
+        {
+          "name": "Walton Family Foundation",
+          "type": "foundation",
+          "city": "Bentonville",
+          "state": "AR",
+          "ca": false,
+          "amount": 9694500,
+          "amount_text": "$9.69M across 12 grants dated 2024 (largest single grant $2.125M); 94 grants in the database in all",
+          "years": "2024",
+          "what": "Environment and Special Projects program grants; the foundation's database lists amounts by year without project titles.",
+          "source": "https://www.waltonfamilyfoundation.org/grants-database?q=Environmental+Defense+Fund",
+          "confidence": "high"
+        },
+        {
+          "name": "Valhalla Foundation (Scott Cook and Signe Ostby)",
+          "type": "foundation",
+          "city": "Woodside",
+          "state": "CA",
+          "ca": true,
+          "amount": 8500000,
+          "amount_text": "$8.5M in 2024; another aggregator lists $10.5M in 2022",
+          "years": "2024",
+          "what": "Methane, agriculture and clean air initiatives, from the foundation's 2024 Form 990-PF as summarized by Cause IQ.",
+          "source": "https://causeiq.com/organizations/valhalla-foundation,200478828",
+          "confidence": "medium"
+        },
+        {
+          "name": "Quadrivium Foundation",
+          "type": "foundation",
+          "city": "New York",
+          "state": "NY",
+          "ca": false,
+          "amount": 7500000,
+          "amount_text": "$7.5M",
+          "years": "2023",
+          "what": "General support, from the foundation's tax filing as listed by an aggregator.",
+          "source": "https://grantedai.com/org/environmental-defense-fund-incorporated-116107128",
+          "confidence": "medium"
+        },
+        {
+          "name": "Bloomberg Family Foundation (Bloomberg Philanthropies)",
+          "type": "foundation",
+          "city": "New York",
+          "state": "NY",
+          "ca": false,
+          "amount": 6000000,
+          "amount_text": "$6M in 2024; $1.6M in 2023",
+          "years": "2023-2024",
+          "what": "Clean energy transition grants, from the foundation's tax filings as listed by an aggregator.",
+          "source": "https://grantedai.com/org/environmental-defense-fund-incorporated-116107128",
+          "confidence": "medium"
+        },
+        {
+          "name": "U.S. Department of Energy",
+          "type": "government",
+          "city": "Washington",
+          "state": "DC",
+          "ca": false,
+          "amount": 6000000,
+          "amount_text": "$6M obligated (about $0.63M paid out so far)",
+          "years": "2023-2028",
+          "what": "Cooperative agreement to install residential solar and battery storage for very low-income households in Culebra, Puerto Rico.",
+          "source": "https://www.usaspending.gov/award/ASST_NON_DEGD0000944_089",
+          "confidence": "high"
+        },
+        {
+          "name": "John D. and Catherine T. MacArthur Foundation",
+          "type": "foundation",
+          "city": "Chicago",
+          "state": "IL",
+          "ca": false,
+          "amount": 5000000,
+          "amount_text": "$5M over three years (2020); $3M and $1M general operating grants in 2025",
+          "years": "2020-2025",
+          "what": "2020 grant for the second phase of a federal methane reduction project; two general operating support grants in 2025.",
+          "source": "https://www.macfound.org/grantee/environmental-defense-fund-1070/",
+          "confidence": "high"
+        },
+        {
+          "name": "King Philanthropies",
+          "type": "foundation",
+          "city": "Menlo Park",
+          "state": "CA",
+          "ca": true,
+          "amount": 5000000,
+          "amount_text": "$5M",
+          "years": "2023",
+          "what": "Grant for MethaneSAT, from the foundation's tax filing as listed by an aggregator.",
+          "source": "https://grantedai.com/org/environmental-defense-fund-incorporated-116107128",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "group": "National Wildlife Federation",
+      "notes": "NWF's largest documented gifts are tied to the Wallis Annenberg Wildlife Crossing in Los Angeles County; beyond that the base is regional water and habitat funders (Walton, Erb, Mott, William Penn) and federal agreements. NWF's FY2024 financial overview says foundations, corporations and government together are 31% of funding, and its reports do not list donors by amount. Smaller documented grants left out of the top eight: William Penn Foundation ($1.9M, 2024, aggregator), Packard ($775K, 2023-2025), MacArthur ($750K, 2021), Mott ($550K every two years). Not verified: Hewlett's own grant pages would not load, so its figure rests on an aggregator; the Moore figure could not be found in Moore's own database; one aggregator's $3.55M entry for the National Fish and Wildlife Foundation looked mislabeled and is left out.",
+      "donors": [
+        {
+          "name": "Annenberg Foundation (Wallis Annenberg)",
+          "type": "foundation",
+          "city": "Los Angeles",
+          "state": "CA",
+          "ca": true,
+          "amount": 25000000,
+          "amount_text": "$25M challenge grant; an aggregator also lists $4M paid in 2024 for wildlife crossings",
+          "years": "2021",
+          "what": "Conservation challenge grant to NWF's #SaveLACougars campaign for the wildlife crossing over US-101 at Liberty Canyon; NWF called it the largest grant it had received.",
+          "source": "https://www.nwf.org/Latest-News/Press-Releases/2021/05-14-21-Annenberg-Foundation-Wildlife-Crossing",
+          "confidence": "high"
+        },
+        {
+          "name": "California Wildlife Conservation Board",
+          "type": "government",
+          "city": "Sacramento",
+          "state": "CA",
+          "ca": true,
+          "amount": 20000000,
+          "amount_text": "$20M in 2021, plus $5M in 2020",
+          "years": "2020-2021",
+          "what": "State grant to NWF for construction of the Liberty Canyon wildlife crossing; with the 2020 grant it matched the Annenberg challenge.",
+          "source": "https://www.nwf.org/Latest-News/Press-Releases/2021/09-02-21-Liberty-Canyon-Funding",
+          "confidence": "high"
+        },
+        {
+          "name": "U.S. Environmental Protection Agency",
+          "type": "government",
+          "city": "Washington",
+          "state": "DC",
+          "ca": false,
+          "amount": 8000000,
+          "amount_text": "$8M obligated (about $2.27M paid out; the agreement ended Feb 2025)",
+          "years": "2023-2025",
+          "what": "Cooperative agreement to run the Mid-Atlantic Thriving Communities Hub, an environmental justice technical assistance center for EPA Region 3.",
+          "source": "https://www.usaspending.gov/award/ASST_NON_95314201_068",
+          "confidence": "high"
+        },
+        {
+          "name": "Walton Family Foundation",
+          "type": "foundation",
+          "city": "Bentonville",
+          "state": "AR",
+          "ca": false,
+          "amount": 4429254,
+          "amount_text": "$4.43M across 10 grants dated 2024 (largest $1.35M); 51 grants in the database in all",
+          "years": "2024",
+          "what": "Environment program grants; an aggregator describes the largest as Mississippi River Basin and Mississippi River Delta coalition work.",
+          "source": "https://www.waltonfamilyfoundation.org/grants-database?q=National+Wildlife+Federation",
+          "confidence": "high"
+        },
+        {
+          "name": "Fred A. and Barbara M. Erb Family Foundation",
+          "type": "foundation",
+          "city": "Royal Oak",
+          "state": "MI",
+          "ca": false,
+          "amount": 3000000,
+          "amount_text": "$3M over three years",
+          "years": "2025",
+          "what": "Grant to the Healing Our Waters-Great Lakes Coalition, administered through NWF.",
+          "source": "https://www.erbff.org/6-5m-awarded-to-democracy-great-lakes-and-arts-partners/",
+          "confidence": "high"
+        },
+        {
+          "name": "Gordon and Betty Moore Foundation",
+          "type": "foundation",
+          "city": "Palo Alto",
+          "state": "CA",
+          "ca": true,
+          "amount": 2500000,
+          "amount_text": "$2.5M",
+          "years": "2024",
+          "what": "Support for South American meatpackers carrying out deforestation- and conversion-free commitments, from the foundation's tax filing as listed by an aggregator.",
+          "source": "https://grantedai.com/org/national-wildlife-federation-530204616",
+          "confidence": "medium"
+        },
+        {
+          "name": "USDA Forest Service",
+          "type": "government",
+          "city": "Washington",
+          "state": "DC",
+          "ca": false,
+          "amount": 1938770,
+          "amount_text": "$1.94M",
+          "years": "2024-2029",
+          "what": "Cooperative agreement titled Pioneering Wildlife Friendly Climate Smart Pine Straw Markets.",
+          "source": "https://www.usaspending.gov/award/ASST_NON_25CA11083150102_012",
+          "confidence": "high"
+        },
+        {
+          "name": "William and Flora Hewlett Foundation",
+          "type": "foundation",
+          "city": "Menlo Park",
+          "state": "CA",
+          "ca": true,
+          "amount": 1800000,
+          "amount_text": "$1.8M general operating grant in 2024; about $3M across four grants listed",
+          "years": "2024",
+          "what": "General operating support and related grants, from the foundation's tax filing as listed by an aggregator.",
+          "source": "https://grantedai.com/org/national-wildlife-federation-530204616",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "group": "Bipartisan Policy Center",
+      "notes": "BPC's 2025 annual report shows $35.8M in revenue, $25.6M of it from institutional foundations and $7.3M from corporations. Its $1,000,000+ supporters for 2025 are Arnold Ventures, Ballmer Group, Blue Horizons Fund, Google, J. Ronald Terwilliger, Pivotal, Robert Wood Johnson Foundation, the Bernard and Anne Spitzer Charitable Trust, the Helmsley Charitable Trust and The Pew Charitable Trusts; the report gives tiers, not amounts, so Google (Mountain View, CA), Arnold Ventures and Ballmer Group have no exact figure. Other California funders: Packard Foundation ($1M in 2025, $1.6M across four grants, per packard.org) and Heising-Simons ($500K-$999K tier in 2025). Most dollar figures below come from one aggregator of IRS filings (Grantable) and count payments reported in filings from 2022-2025; the $11M National Philanthropic Trust gift appears only there and the person behind it is not public. Ford's database sat behind a bot check and Hewlett's grant pages would not load. No federal grants to BPC showed up on USAspending for FY2021-2026.",
+      "donors": [
+        {
+          "name": "National Philanthropic Trust",
+          "type": "donor-advised fund",
+          "city": "Jenkintown",
+          "state": "PA",
+          "ca": false,
+          "amount": 11000000,
+          "amount_text": "$11M, one grant",
+          "years": "2022",
+          "what": "Donor-advised fund grant; the advising donor is not disclosed. Reported only by an aggregator of IRS filings.",
+          "source": "https://grantable.co/nonprofits/bipartisan-policy-center-inc-morg_b535cb15ab3e44309cbf310c0b4ef28f",
+          "confidence": "medium"
+        },
+        {
+          "name": "The Pew Charitable Trusts",
+          "type": "other",
+          "city": "Philadelphia",
+          "state": "PA",
+          "ca": false,
+          "amount": 7114589,
+          "amount_text": "$7.11M across four grants, including $6.44M in 2024; listed at $1,000,000+ in BPC's 2025 annual report",
+          "years": "2023-2025",
+          "what": "Grants labeled Policy in Pew's filings, as listed by an aggregator; Pew is a public charity, not a private foundation.",
+          "source": "https://grantable.co/nonprofits/bipartisan-policy-center-inc-morg_b535cb15ab3e44309cbf310c0b4ef28f",
+          "confidence": "medium"
+        },
+        {
+          "name": "Clean Future Forum",
+          "type": "other",
+          "city": "Washington",
+          "state": "DC",
+          "ca": false,
+          "amount": 6273750,
+          "amount_text": "$6.27M across four grants",
+          "years": "2022-2025",
+          "what": "Grants from a clean-energy nonprofit to provide policymakers with educational resources and dialogue on energy, as listed by an aggregator of IRS filings.",
+          "source": "https://grantable.co/nonprofits/bipartisan-policy-center-inc-morg_b535cb15ab3e44309cbf310c0b4ef28f",
+          "confidence": "medium"
+        },
+        {
+          "name": "Peter G. Peterson Foundation",
+          "type": "foundation",
+          "city": "New York",
+          "state": "NY",
+          "ca": false,
+          "amount": 5424110,
+          "amount_text": "$5.42M across 20 grants (largest listed $820K in 2025); $500K-$999K tier in BPC's 2025 annual report",
+          "years": "2022-2025",
+          "what": "Fiscal and economic policy, national debt education and health care policy grants, as listed by an aggregator of IRS filings.",
+          "source": "https://grantable.co/nonprofits/bipartisan-policy-center-inc-morg_b535cb15ab3e44309cbf310c0b4ef28f",
+          "confidence": "medium"
+        },
+        {
+          "name": "Pivotal Philanthropies Foundation (Melinda French Gates)",
+          "type": "foundation",
+          "city": "Kirkland",
+          "state": "WA",
+          "ca": false,
+          "amount": 4000000,
+          "amount_text": "$4M, one grant; listed at $1,000,000+ in BPC's 2025 annual report",
+          "years": "2024",
+          "what": "Grant reported in the foundation's filing as listed by an aggregator; purpose not shown.",
+          "source": "https://grantable.co/nonprofits/bipartisan-policy-center-inc-morg_b535cb15ab3e44309cbf310c0b4ef28f",
+          "confidence": "medium"
+        },
+        {
+          "name": "William and Flora Hewlett Foundation",
+          "type": "foundation",
+          "city": "Menlo Park",
+          "state": "CA",
+          "ca": true,
+          "amount": 3550000,
+          "amount_text": "$3.55M across seven grants; $100K-$249K tier in BPC's 2025 annual report",
+          "years": "2022-2024",
+          "what": "Grants reported in the foundation's filings as listed by an aggregator; individual purposes not shown.",
+          "source": "https://grantable.co/nonprofits/bipartisan-policy-center-inc-morg_b535cb15ab3e44309cbf310c0b4ef28f",
+          "confidence": "medium"
+        },
+        {
+          "name": "Silicon Valley Community Foundation",
+          "type": "donor-advised fund",
+          "city": "Mountain View",
+          "state": "CA",
+          "ca": true,
+          "amount": 2750000,
+          "amount_text": "$2.75M across two grants",
+          "years": "2022-2024",
+          "what": "Community foundation grants, most likely donor-advised; the advising donor is not disclosed. As listed by an aggregator of IRS filings.",
+          "source": "https://grantable.co/nonprofits/bipartisan-policy-center-inc-morg_b535cb15ab3e44309cbf310c0b4ef28f",
+          "confidence": "medium"
+        },
+        {
+          "name": "The Leona M. and Harry B. Helmsley Charitable Trust",
+          "type": "foundation",
+          "city": "New York",
+          "state": "NY",
+          "ca": false,
+          "amount": 1866002,
+          "amount_text": "$1.87M over 36 months (awarded Aug 2023); an aggregator shows $2.53M paid 2022-2025; listed at $1,000,000+ in BPC's 2025 annual report",
+          "years": "2023-2026",
+          "what": "Strengthening Rural Health Care Delivery and Services: telehealth, behavioral health, rural hospitals and workforce.",
+          "source": "https://www.helmsleytrust.org/grants/bipartisan-policy-center-inc-20196309/",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "group": "Searchlight Institute",
+      "notes": "Searchlight has no public tax filing and has published no donor list. The only named funders come from a September 2025 New York Times report, read here as quoted by The Nation (the Times page and its archive copy could not be opened): a $10M annual budget paid for by a roster of billionaire donors, with Stephen Mandel and Eric Laufer named. No gift amounts are public. The Lever reports that Mandel and philanthropist Simone Coxe (co-founder of California's CalMatters) are directors in the DC incorporation papers, but says it is not clear whether the Coxes have given money, so Coxe is not listed as a donor. No California-based donor is documented.",
+      "donors": [
+        {
+          "name": "Stephen Mandel",
+          "type": "individual",
+          "city": "Greenwich",
+          "state": "CT",
+          "ca": false,
+          "amount": null,
+          "amount_text": "Amount not disclosed; named as a lead donor behind a reported $10M annual budget",
+          "years": "2025",
+          "what": "Hedge fund manager (Lone Pine Capital) named by the New York Times, as quoted in The Nation, as a leading donor; The Lever also lists him as a Searchlight director.",
+          "source": "https://www.thenation.com/article/politics/searchlight-adam-jentleson/",
+          "confidence": "medium"
+        },
+        {
+          "name": "Eric Laufer",
+          "type": "individual",
+          "city": "New York",
+          "state": "NY",
+          "ca": false,
+          "amount": null,
+          "amount_text": "Amount not disclosed; named as a lead donor behind a reported $10M annual budget",
+          "years": "2025",
+          "what": "Real estate investor named by the New York Times, as quoted in The Nation, as a leading donor. City is from an InfluenceWatch profile of his New York-based group Public Wise, assuming the same person.",
+          "source": "https://www.thenation.com/article/politics/searchlight-adam-jentleson/",
+          "confidence": "medium"
+        }
+      ]
+    }
+  ]
+}

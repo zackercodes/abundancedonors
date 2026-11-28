@@ -1,0 +1,288 @@
+{
+  "funders": {
+    "Bezos Earth Fund": {
+      "about": "The Bezos Earth Fund is a climate and nature grantmaker started in 2020 with a $10 billion commitment from Amazon founder Jeff Bezos. Jeff Bezos is its executive chair and Lauren Sánchez Bezos is vice chair.",
+      "size": "Its website reports $10 billion committed and $2.4 billion granted across 371 grants (figure shown on the site in November 2026).",
+      "hq": "Washington, DC",
+      "programs": [
+        {
+          "name": "Decarbonizing Energy & Industry",
+          "focus": "Funds work to cut emissions from energy and industry; listed grants include U.S. clean energy and electric grid projects.",
+          "url": "https://www.bezosearthfund.org/our-programs/decarbonizing-energy-industry"
+        },
+        {
+          "name": "Environmental Justice",
+          "focus": "Funds frontline communities and environmental justice groups working on climate, nature and equity.",
+          "url": "https://www.bezosearthfund.org/our-programs/environmental-justice"
+        },
+        {
+          "name": "Conserving & Restoring Nature",
+          "focus": "Funds conservation of existing natural areas and restoration of degraded ones.",
+          "url": "https://www.bezosearthfund.org/our-programs/conserving-restoring-nature"
+        }
+      ],
+      "people": [
+        {"name": "Jeff Bezos", "title": "Executive Chair", "url": "https://www.bezosearthfund.org/who-we-are/our-people"},
+        {"name": "Tom Taylor", "title": "President and CEO", "url": "https://www.bezosearthfund.org/who-we-are/our-people"},
+        {"name": "Nicole Iseppi", "title": "Director of Energy Innovation", "url": "https://www.bezosearthfund.org/who-we-are/our-people"},
+        {"name": "Paul Bodnar", "title": "Director of Clean Industry and Special Projects", "url": "https://www.bezosearthfund.org/who-we-are/our-people"},
+        {"name": "Ally Friedman", "title": "Program Officer, Energy and Industry", "url": "https://www.bezosearthfund.org/who-we-are/our-people"}
+      ],
+      "stance": "No statement on permitting reform or the BAAJA bill was found. In November 2020 it gave the Union of Concerned Scientists a two-year, $15 million grant that UCS said would be used to advocate for updates to the U.S. electrical grid.",
+      "stance_source": "https://www.ucs.org/about/news/bezos-earth-fund-grant-advances-ucs-work-grid-and-truck-electrification",
+      "sources": [
+        "https://www.bezosearthfund.org/",
+        "https://www.bezosearthfund.org/who-we-are",
+        "https://www.bezosearthfund.org/who-we-are/our-people",
+        "https://www.bezosearthfund.org/our-programs",
+        "https://www.bezosearthfund.org/our-programs/decarbonizing-energy-industry",
+        "https://www.bezosearthfund.org/our-programs/environmental-justice",
+        "https://www.ucs.org/about/news/bezos-earth-fund-grant-advances-ucs-work-grid-and-truck-electrification"
+      ]
+    },
+    "Bloomberg Philanthropies": {
+      "about": "Bloomberg Philanthropies is the organization that houses the charitable giving of Michael R. Bloomberg, founder of Bloomberg L.P. and former New York City mayor. It is based in New York City.",
+      "size": "It distributed $3.7 billion in 2024, according to its Wikipedia entry (the foundation's own site blocked automated access, so this was not checked against its annual report).",
+      "hq": "New York, NY",
+      "programs": [
+        {
+          "name": "Beyond Carbon",
+          "focus": "Campaign to move the U.S. off coal and gas power, built on the earlier Beyond Coal campaign; Bloomberg committed a further $500 million in September 2023.",
+          "url": "https://www.bloomberg.org/environment/"
+        },
+        {
+          "name": "Beyond Petrochemicals",
+          "focus": "Campaign launched in September 2022 with an $85 million pledge to stop permits and construction for more than 120 planned plastics and petrochemical plants, centered on Louisiana, Texas and Appalachia.",
+          "url": "https://www.bloomberg.org/environment/"
+        }
+      ],
+      "people": [
+        {"name": "Patti Harris", "title": "CEO", "url": "https://en.wikipedia.org/wiki/Bloomberg_Philanthropies"},
+        {"name": "Antha N. Williams", "title": "Leads the Environment program", "url": "https://www.climateworks.org/people/antha-williams/"}
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bloomberg_Philanthropies",
+        "https://www.climateworks.org/people/antha-williams/",
+        "https://www.c40.org/our-team/antha-williams"
+      ]
+    },
+    "Climate Imperative Foundation": {
+      "about": "Climate Imperative Foundation is a San Francisco public charity, founded in 2020, that funds climate and energy policy work in major-emitting countries. Its board is chaired by venture capitalist John Doerr, and its largest listed funders for 2024 include the Sergey Brin Family Foundation and the Benificus Foundation.",
+      "size": "Its 2024 Form 990 shows $271.7 million in revenue, $356.9 million in expenses and $109.6 million in total assets.",
+      "hq": "San Francisco, CA",
+      "programs": [
+        {
+          "name": "U.S. Initiatives (including U.S. Electricity)",
+          "focus": "Funds U.S. policy work on clean electricity, clean heat, industry and transportation; the foundation's site lists initiatives by staff title rather than on separate program pages.",
+          "url": "https://climateimperative.org/programs-grantees/"
+        }
+      ],
+      "people": [
+        {"name": "Sonia Aggarwal", "title": "President", "url": "https://climateimperative.org/team/"},
+        {"name": "Bruce Nilles", "title": "Vice President", "url": "https://climateimperative.org/team/"},
+        {"name": "Mary Anne Hitt", "title": "Managing Director, U.S. Initiatives", "url": "https://climateimperative.org/team/"},
+        {"name": "Zach Pierce", "title": "Initiative Director, U.S. Electricity", "url": "https://climateimperative.org/team/"},
+        {"name": "Al Armendariz", "title": "Senior Initiative Director, Industry", "url": "https://climateimperative.org/team/"}
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.climateimperative.org/",
+        "https://climateimperative.org/team/",
+        "https://climateimperative.org/programs-grantees/",
+        "https://climateimperative.org/mission-values/",
+        "https://climateimperative.org/directors-advisors/",
+        "https://projects.propublica.org/nonprofits/organizations/845024713",
+        "https://causeiq.com/organizations/climate-imperative-foundation,845024713"
+      ]
+    },
+    "MacArthur Foundation": {
+      "about": "The John D. and Catherine T. MacArthur Foundation is a private foundation created from the estate of John D. MacArthur, who owned Bankers Life and Casualty and died in 1978. It is based in Chicago, with offices in Abuja and New Delhi.",
+      "size": "It paid out $561.6 million in grants and impact investments in 2025, per its financials page; Wikipedia lists its endowment at $9.2 billion in 2024.",
+      "hq": "Chicago, IL",
+      "programs": [
+        {
+          "name": "Climate Solutions (Big Bet)",
+          "focus": "Funds work to cut energy-related emissions, mainly through state and local policy in the U.S. and India; the program page reports $610.2 million across 427 grants since 2014.",
+          "url": "https://www.macfound.org/programs/bigbets/climate-solutions/"
+        }
+      ],
+      "people": [
+        {"name": "John Palfrey", "title": "President", "url": "https://en.wikipedia.org/wiki/MacArthur_Foundation"}
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.macfound.org/programs/climate/",
+        "https://www.macfound.org/programs/bigbets/climate-solutions/",
+        "https://www.macfound.org/programs/bigbets/climate-solutions/strategy",
+        "https://www.macfound.org/about/",
+        "https://www.macfound.org/about/financials/",
+        "https://en.wikipedia.org/wiki/MacArthur_Foundation"
+      ]
+    },
+    "William and Flora Hewlett Foundation": {
+      "about": "The William and Flora Hewlett Foundation is a private foundation established in 1966 by Hewlett-Packard co-founder Bill Hewlett and his wife, Flora. It is based in the San Francisco Bay Area.",
+      "size": "It held about $13.9 billion in assets as of December 31, 2024 and awarded $631 million in grants in 2024; its Environment program awarded $240.9 million through 289 grants that year.",
+      "hq": "Menlo Park, CA",
+      "programs": [
+        {
+          "name": "Environment Program: Climate Initiative",
+          "focus": "Funds work to cut emissions and build a clean energy economy in the U.S., Europe, China and India; much of the money goes through regranters.",
+          "url": "https://hewlett.org/programs/environment/"
+        },
+        {
+          "name": "Environment Program: Western Conservation",
+          "focus": "Funds conservation of land and water in the U.S. West.",
+          "url": "https://hewlett.org/programs/environment/"
+        }
+      ],
+      "people": [
+        {"name": "Amber D. Miller", "title": "President", "url": "https://hewlett.org/about-us/"},
+        {"name": "Dave Turk", "title": "Program Director, Environment", "url": "https://hewlett.org/programs/environment/"},
+        {"name": "Anup Bandivadekar", "title": "Program Officer, Environment", "url": "https://hewlett.org/programs/environment/"},
+        {"name": "Carrie Doyle", "title": "Program Officer, Environment", "url": "https://hewlett.org/programs/environment/"},
+        {"name": "Jim Stephenson", "title": "Program Officer, Environment", "url": "https://hewlett.org/programs/environment/"}
+      ],
+      "stance": "Its U.S. Climate Strategy 2024-2029 (August 2024) says much of the impact of recent federal climate law \"hangs on the nation's ability to site, permit, and build a massive expansion of energy infrastructure,\" and calls transmission \"a unique vulnerability.\" The same document says the infrastructure must be built \"while meeting the legitimate concerns of communities.\" No statement on the BAAJA bill was found.",
+      "stance_source": "https://hewlett.org/wp-content/uploads/2024/08/US-Climate-Strategy.pdf",
+      "sources": [
+        "https://hewlett.org/programs/environment/",
+        "https://hewlett.org/about-us/",
+        "https://hewlett.org/strategy/climate-and-energy/",
+        "https://hewlett.org/wp-content/uploads/2024/08/US-Climate-Strategy.pdf"
+      ]
+    },
+    "ClimateWorks Foundation": {
+      "about": "ClimateWorks Foundation is a San Francisco public charity that pools money from more than 80 funders and regrants it to climate groups worldwide. It says it has granted over $2 billion to more than 850 grantees in over 65 countries since 2008.",
+      "size": "Its 2024 Form 990 shows $350.6 million in revenue, $317.3 million in expenses and $533.1 million in total assets.",
+      "hq": "San Francisco, CA",
+      "programs": [
+        {
+          "name": "Power",
+          "focus": "Funds the shift to clean power, starting with 10 emerging economies in Africa, Asia and South America and coal-to-clean transitions in Japan, Australia and South Korea.",
+          "url": "https://www.climateworks.org/programs/power/"
+        },
+        {
+          "name": "Industry",
+          "focus": "Funds work to cut emissions from heavy industry.",
+          "url": "https://www.climateworks.org/programs/industry/"
+        }
+      ],
+      "people": [
+        {"name": "Helen Mountford", "title": "President & CEO", "url": "https://www.climateworks.org/our-staff/"},
+        {"name": "Michael Bosse", "title": "VP, Programs", "url": "https://www.climateworks.org/our-staff/"},
+        {"name": "Suman Sureshbabu", "title": "VP, Programs", "url": "https://www.climateworks.org/our-staff/"},
+        {"name": "Jason Anderson", "title": "Senior Program Director", "url": "https://www.climateworks.org/our-staff/"},
+        {"name": "Richard Harrison", "title": "Senior Director, Global Energy Transition Initiative", "url": "https://www.climateworks.org/our-staff/"}
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.climateworks.org/about-us/",
+        "https://www.climateworks.org/our-staff/",
+        "https://www.climateworks.org/programs/power/",
+        "https://www.climateworks.org/?s=permitting",
+        "https://projects.propublica.org/nonprofits/organizations/262303250"
+      ]
+    },
+    "Energy Foundation": {
+      "about": "The U.S. Energy Foundation is a San Francisco public charity, operating since 1991, that describes itself as a partnership of philanthropies and regrants their money to clean energy advocacy groups. Its listed partners include the Hewlett, MacArthur, McKnight and Packard foundations and ClimateWorks.",
+      "size": "Its 2024 Form 990 shows $261.4 million in revenue, $238.7 million in expenses and $215.7 million in total assets.",
+      "hq": "San Francisco, CA",
+      "programs": [
+        {
+          "name": "Power",
+          "focus": "Funds work to expand renewable energy and modernize the power grid.",
+          "url": "https://www.ef.org/our-work/"
+        },
+        {
+          "name": "Federal and regional policy",
+          "focus": "Funds policy advocacy at the federal level and in the West, Midwest, Northeast and Southeast.",
+          "url": "https://www.ef.org/our-work/"
+        }
+      ],
+      "people": [
+        {"name": "Jason Mark", "title": "Chief Executive Officer", "url": "https://www.ef.org/our-staff/"},
+        {"name": "Jessica Finn Coven", "title": "Senior Vice President, Programs", "url": "https://www.ef.org/our-staff/"},
+        {"name": "Aminah Zaghab", "title": "Vice President, Policy", "url": "https://www.ef.org/our-staff/"},
+        {"name": "Dustin Maghamfar", "title": "Senior Director, Federal", "url": "https://www.ef.org/our-staff/"},
+        {"name": "J.R. Tolbert", "title": "Senior Director, Power", "url": "https://www.ef.org/our-staff/"}
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.ef.org/about-us/",
+        "https://www.ef.org/our-staff/",
+        "https://www.ef.org/our-work/",
+        "https://www.ef.org/contact/",
+        "https://www.ef.org/?s=transmission",
+        "https://www.ef.org/?s=permitting",
+        "https://projects.propublica.org/nonprofits/organizations/831740146"
+      ]
+    },
+    "Sequoia Climate Foundation": {
+      "about": "Sequoia Climate Foundation is a private climate grantmaker founded in 2020 and based in Irvine, California. Its website does not name its donor; its tax filing lists C. Frederick Taylor as director and board chair.",
+      "size": "Its filing for the fiscal year ending November 2025 shows $359.0 million in charitable disbursements, $319.0 million in contributions received and $83.4 million in total assets.",
+      "hq": "Irvine, CA",
+      "programs": [
+        {
+          "name": "Climate grantmaking (no named programs)",
+          "focus": "Funds climate and energy policy groups worldwide, chosen for speed, scale, cost and probability of success; the site lists representative grants rather than programs.",
+          "url": "https://sequoiaclimate.org/what-we-do/"
+        }
+      ],
+      "people": [
+        {"name": "Christie Ulman", "title": "President", "url": "https://sequoiaclimate.org/who-we-are/"},
+        {"name": "Hannah McKinnon", "title": "Vice President, Programs", "url": "https://sequoiaclimate.org/who-we-are/"},
+        {"name": "Clay Stranger", "title": "Vice President, Programs", "url": "https://sequoiaclimate.org/who-we-are/"},
+        {"name": "James Jenkin", "title": "Chief Operating Officer", "url": "https://sequoiaclimate.org/who-we-are/"},
+        {"name": "Louise Glew", "title": "Chief Evidence and Learning Officer", "url": "https://sequoiaclimate.org/who-we-are/"}
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://sequoiaclimate.org/",
+        "https://sequoiaclimate.org/who-we-are/",
+        "https://sequoiaclimate.org/what-we-do/",
+        "https://projects.propublica.org/nonprofits/organizations/854095972"
+      ]
+    },
+    "David and Lucile Packard Foundation": {
+      "about": "The David and Lucile Packard Foundation is a family foundation set up in 1964 by Hewlett-Packard co-founder David Packard and his wife, Lucile. It is based in Los Altos, California.",
+      "size": "Its 2025 Impact Report lists $8.8 billion in total assets and $322 million awarded through 605 grants in 2025; its 2024 Form 990-PF shows $8.55 billion in assets and $404.6 million in charitable disbursements.",
+      "hq": "Los Altos, CA",
+      "programs": [
+        {
+          "name": "Global Climate Initiative",
+          "focus": "Funds work to end tropical deforestation, focused on the Congo Basin, Indonesia and the Brazilian Amazon.",
+          "url": "https://www.packard.org/initiative/global-climate-initiative/"
+        },
+        {
+          "name": "Ocean Initiative",
+          "focus": "Funds ocean habitat protection, sustainable fisheries, work against illegal fishing, and offshore wind.",
+          "url": "https://www.packard.org/initiative/ocean-initiative/"
+        }
+      ],
+      "people": [
+        {"name": "Nancy Lindborg", "title": "President and CEO", "url": "https://www.packard.org/about/our-people/"},
+        {"name": "Jennifer \"J.R.\" Littlejohn", "title": "Vice President, Environment and Science", "url": "https://www.packard.org/about/our-people/"},
+        {"name": "Nigel Sizer", "title": "Global Climate Initiative Director", "url": "https://www.packard.org/initiative/global-climate-initiative/"}
+      ],
+      "stance": null,
+      "stance_source": null,
+      "sources": [
+        "https://www.packard.org/about-the-foundation/",
+        "https://www.packard.org/approach/",
+        "https://www.packard.org/about/financials-and-governance/",
+        "https://www.packard.org/about/our-people/",
+        "https://www.packard.org/initiative/global-climate-initiative/",
+        "https://www.packard.org/initiative/ocean-initiative/",
+        "https://www.packard.org/2025-impact-report/",
+        "https://projects.propublica.org/nonprofits/organizations/942278431"
+      ]
+    }
+  }
+}

@@ -1,0 +1,118 @@
+// D: Congress, one portrait per member. California by default; the switch shows the full Senate, the full House or any state.
+(function () {
+  const svg = d3.select('#d'), el = document.getElementById('d-read'), det = document.getElementById('d-detail');
+  const titleEl = document.getElementById('d-title'), verdictEl = document.getElementById('d-verdict'), filt = document.getElementById('d-filters'), sel = document.getElementById('d-state');
+  const order = {'Opposes': 0, "Don't know": 1, 'Supports': 2};
+  const POS = {'Opposes': 'Against BAAJA', 'Supports': 'For BAAJA', "Don't know": "Don't know"};
+  const ROLL = 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.htm';
+  const VOTE = {Yea: 'Supports', Nay: 'Opposes'};
+  // California keeps its researched record; everyone else comes from the member list and the Senate roll call.
+  const ALL = DELEG.map((m) => ({...m, st: 'CA'})).concat(CONGRESS.map((m) => m.d === 'S'
+    ? {...m, pos: VOTE[m.v] || "Don't know", basis: (m.v === 'Yea' || m.v === 'Nay' ? 'Voted ' + m.v + ' on final passage' : 'Did not vote on final passage') + ', Senate Roll Call 270, November 19, 2026.', src: ROLL}
+    : {...m, pos: "Don't know", nr: true, basis: 'The House has not voted on the bill. Public statements by House members outside California have not been researched yet, so no position is shown.', src: ''}));
+  const stName = (st) => ST_NAMES[st] || st;
+  const seat = (m) => (m.d === 'S' ? 'Senate, ' + stName(m.st) : m.st + '-' + (+m.d === 0 ? 'AL' : String(m.d).padStart(2, '0')));
+  const state = {view: 'ca', all: false};
+  const q0 = new URLSearchParams(location.hash.startsWith('#congress') ? (location.hash.split('?')[1] || '') : '');
+  if (['senate', 'house'].includes(q0.get('view'))) state.view = q0.get('view'); else if (ST_NAMES[(q0.get('state') || '').toUpperCase()]) state.view = 'st:' + q0.get('state').toUpperCase();
+  if (state.view === 'st:CA') state.view = 'ca';
+  window.CONGRESS_HASH = () => (state.view === 'ca' ? '' : state.view.startsWith('st:') ? '#congress?state=' + state.view.slice(3) : '#congress?view=' + state.view);
+  for (const st of Object.keys(ST_NAMES).filter((s) => ALL.some((m) => m.st === s)).sort((a, b) => ST_NAMES[a].localeCompare(ST_NAMES[b]))) { const o = document.createElement('option'); o.value = st; o.textContent = ST_NAMES[st]; sel.append(o); }
+  const scope = () => {
+    const v = state.view, st = v === 'ca' ? 'CA' : v.startsWith('st:') ? v.slice(3) : null;
+    const set = st ? ALL.filter((m) => m.st === st) : ALL.filter((m) => (v === 'senate') === (m.d === 'S'));
+    const key = (a, b) => order[a.pos] - order[b.pos] || (st ? 0 : a.st.localeCompare(b.st)) || (+a.d || 0) - (+b.d || 0) || a.name.localeCompare(b.name);
+    return {st, set, arc: (st ? set.filter((m) => m.d !== 'S') : set).sort(key), mid: st ? set.filter((m) => m.d === 'S') : []};
+  };
+  const hover = (m) => { el.replaceChildren(); const b = document.createElement('b'); b.textContent = m.name; el.append(b, document.createTextNode(' · ' + seat(m) + ' · ' + m.party + ' · ' + POS[m.pos])); };
+  const open = (m, node) => {
+    svg.selectAll('g.seat').classed('on', false); d3.select(node).classed('on', true);
+    det.replaceChildren();
+    let pic;
+    if (m.img) { pic = document.createElement('img'); pic.src = 'faces/' + m.img + '.jpg'; pic.alt = 'Portrait of ' + m.name; } else { pic = document.createElement('div'); pic.className = 'noimg'; }
+    pic.style.borderColor = COLOR[m.pos];
+    const box = document.createElement('div');
+    const h = document.createElement('h3'); h.textContent = m.name;
+    const meta = document.createElement('div'); meta.className = 'meta'; meta.textContent = seat(m) + ' · ' + m.party;
+    const pill = document.createElement('span'); pill.className = 'pill'; pill.style.background = COLOR[m.pos]; pill.textContent = POS[m.pos]; meta.append(pill);
+    const basis = document.createElement('p'); basis.textContent = m.basis;
+    box.append(h, meta, basis);
+    if (/^https?:\/\//.test(m.src)) { const a = document.createElement('a'); a.href = m.src; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open the source'; box.append(a); }
+    det.append(pic, box); POP.show(det, node);
+  };
+  // Seats for n faces on a half circle: the largest face that fits, rows filled in proportion to their length.
+  const hemicycle = (n, cx, cy, maxR) => {
+    if (n === 52) { const rows = [10, 12, 14, 16], radii = [150, 200, 250, 300], seats = []; rows.forEach((k, ri) => { for (let i = 0; i < k; i++) { const t = Math.PI - (i + 0.5) * (Math.PI / k); seats.push({t, x: cx + radii[ri] * Math.cos(t), y: cy - radii[ri] * Math.sin(t)}); } }); return {R: 20, seats: seats.sort((a, b) => b.t - a.t)}; }
+    for (let R = 20; R >= 4; R -= 0.5) {
+      const pitch = 2 * R + (R >= 14 ? 10 : R >= 9 ? 5 : 3), r0 = Math.max(90, 7.5 * R), radii = [];
+      for (let r = r0; r <= maxR + 0.01; r += pitch) radii.push(r);
+      // take the fewest inner rows that hold everyone, so a small delegation is not stretched along the outer edge
+      let k = 0, cap = 0; while (k < radii.length && cap < n) { cap += Math.floor(Math.PI * radii[k] / pitch); k++; }
+      if (cap < n) continue;
+      const use = radii.slice(0, k), caps = use.map((r) => Math.floor(Math.PI * r / pitch)), sum = d3.sum(use), cnt = use.map((r, i) => Math.min(caps[i], Math.floor(n * r / sum)));
+      let left = n - d3.sum(cnt); for (let i = k - 1; left > 0; i = (i - 1 + k) % k) if (cnt[i] < caps[i]) { cnt[i]++; left--; }
+      const seats = []; use.forEach((r, ri) => { for (let i = 0; i < cnt[ri]; i++) { const t = Math.PI - (i + 0.5) * (Math.PI / cnt[ri]); seats.push({t, x: cx + r * Math.cos(t), y: cy - r * Math.sin(t)}); } });
+      return {R, seats: seats.sort((a, b) => b.t - a.t)};
+    }
+    return {R: 4, seats: []};
+  };
+  const drawD = () => {
+    POP.close(); svg.selectAll('*').remove();
+    const {st, set, arc, mid} = scope(), v = state.view, n = (p) => set.filter((m) => m.pos === p).length, nr = set.filter((m) => m.nr).length, dk = (k) => k + " don't know" + (nr ? ' (' + nr + ' not yet researched)' : '');
+    for (const b of filt.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.v === v));
+    sel.value = st && st !== 'CA' ? st : '';
+    titleEl.textContent = v === 'senate' ? 'The full Senate' : v === 'house' ? 'The full House' : stName(st) + "'s congressional delegation";
+    verdictEl.textContent = v === 'ca' ? 'One face per California member, seated in an arc and grouped by position, with the two senators set apart in the middle. A position counts only if the member cast a recorded vote or said it publicly. As of November 27, 2026. Click a face for the evidence behind the call.'
+      : v === 'senate' ? 'One face per senator, placed by the vote on final passage: Senate Roll Call 270 on November 19, 2026, which passed 62 to 33 with 5 not voting. Click a face for the record.'
+      : v === 'house' ? 'One face per House member, including the six non-voting delegates, grouped by position. The House has not voted. California members are placed by what they have said publicly; members from other states have not been researched yet and are shown as "don\'t know".'
+      : 'One face per member from ' + stName(st) + '. Senators are placed by their vote on final passage (Senate Roll Call 270, November 19, 2026). The House has not voted, and House members outside California have not been researched yet, so they are shown as "don\'t know".';
+    svg.attr('aria-label', set.length + ' portraits, one per member, ringed by position');
+    const phone = PHONE(); let R, pts, labels = [], VW, VH, more = null;
+    if (phone) {
+      // Phone: faces in a grid under three headings, big enough to tap.
+      VW = PHONE_W(); R = set.length > 120 ? 16 : 22; const cell = 2 * R + 10, per = Math.max(4, Math.floor(VW / cell)), x0 = (VW - per * cell) / 2 + cell / 2; let y = 0; pts = [];
+      for (const [p, word] of [['Opposes', 'against BAAJA'], ['Supports', 'for BAAJA'], ["Don't know", "don't know"]]) {
+        const mine = mid.filter((m) => m.pos === p).concat(arc.filter((m) => m.pos === p)); if (!mine.length) continue;
+        labels.push({x: 2, y: y + 20, a: 'start', p, t: p === "Don't know" ? dk(mine.length) : mine.length + ' ' + word}); y += 34;
+        const fold = p === "Don't know" && mine.length > 100 && !state.all, shown = fold ? mine.slice(0, per * 3) : mine;
+        shown.forEach((m, i) => pts.push({...m, x: x0 + (i % per) * cell, y: y + R + Math.floor(i / per) * (cell + 4)}));
+        y += Math.ceil(shown.length / per) * (cell + 4) + 14;
+        if (fold) { more = {y: y + 6, n: mine.length}; y += 44; }
+      }
+      VH = y;
+    } else {
+      const big = arc.length > 120, maxR = big ? 440 : 300, cx = 480, cy = maxR + 70; VW = 960; VH = cy + 70;
+      const h = hemicycle(arc.length, cx, cy, maxR); R = h.R;
+      pts = arc.map((m, i) => ({...m, x: h.seats[i].x, y: h.seats[i].y})).concat(mid.map((m, i) => ({...m, R: 20, x: cx - 28 * (mid.length - 1) + i * 56, y: cy - 30})));
+      labels = [['Opposes', 150, 'start', 'against BAAJA'], ["Don't know", 480, 'middle', "don't know"], ['Supports', 810, 'end', 'for BAAJA']].map(([p, x, a, word]) => ({x, y: VH - 16, a, p, t: p === "Don't know" ? dk(n(p)) : n(p) + ' ' + word}));
+      if (mid.length) svg.append('text').attr('class', 'sub').attr('x', 480).attr('y', cy - 64).attr('text-anchor', 'middle').text(mid.length === 1 ? 'Senator' : 'Senators');
+    }
+    svg.attr('viewBox', '0 0 ' + VW + ' ' + VH);
+    const rOf = (d) => d.R || R, defs = svg.append('defs');
+    for (const r of new Set(pts.map(rOf))) defs.append('clipPath').attr('id', 'face-clip-' + String(r).replace('.', '_')).append('circle').attr('r', r);
+    const g = svg.selectAll('g.seat').data(pts).join('g').attr('class', 'seat').attr('transform', (d) => 'translate(' + d.x + ',' + d.y + ')')
+      .attr('tabindex', 0).attr('role', 'button').attr('aria-label', (d) => d.name + ', ' + seat(d) + ', ' + POS[d.pos]);
+    g.append('circle').attr('r', rOf).attr('fill', (d) => COLOR[d.pos]);
+    g.filter((d) => !d.img && rOf(d) >= 14).append('text').attr('class', 'lab').attr('text-anchor', 'middle').attr('dy', '0.35em').style('fill', '#fff').text((d) => (d.d === 'S' ? 'Sen' : d.d));
+    /*SPRITE*/const SPRITE = {src: 'faces/sprite-v1.jpg', cols: 27, pw: 56, ph: 68, pad: 2, cw: 52, ch: 64, W: 1512, H: 1360, ids: 'A000055,A000148,A000369,A000370,A000371,A000372,A000375,A000379,A000380,A000381,A000382,B000490,B000668,B000740,B000825,B001230,B001236,B001243,B001257,B001260,B001261,B001267,B001277,B001278,B001281,B001282,B001285,B001287,B001288,B001291,B001292,B001295,B001296,B001298,B001299,B001300,B001301,B001302,B001303,B001305,B001306,B001307,B001309,B001313,B001314,B001315,B001316,B001317,B001318,B001319,B001321,B001322,B001323,B001324,B001325,B001326,B001327,B001328,C000059,C000127,C000537,C000880,C001035,C001039,C001047,C001051,C001053,C001055,C001056,C001059,C001061,C001063,C001066,C001067,C001068,C001069,C001072,C001075,C001080,C001087,C001088,C001091,C001095,C001096,C001098,C001101,C001103,C001108,C001110,C001112,C001113,C001114,C001115,C001116,C001117,C001118,C001119,C001120,C001121,C001123,C001125,C001126,C001129,C001130,C001131,C001132,C001133,C001136,C001137,D000032,D000096,D000197,D000216,D000230,D000399,D000530,D000563,D000594,D000600,D000616,D000617,D000618,D000622,D000623,D000624,D000626,D000628,D000629,D000631,D000634,D000635,E000071,E000235,E000246,E000294,E000295,E000296,E000297,E000298,E000299,E000300,E000301,F000110,F000246,F000446,F000450,F000454,F000459,F000462,F000463,F000466,F000468,F000469,F000470,F000471,F000472,F000474,F000475,F000476,F000477,F000478,F000479,F000480,F000481,F000482,F000483,F000484,F000485,G000386,G000546,G000553,G000555,G000558,G000559,G000565,G000568,G000574,G000576,G000581,G000583,G000585,G000586,G000587,G000589,G000591,G000592,G000593,G000597,G000598,G000599,G000600,G000601,G000602,G000603,G000604,G000605,G000606,G000607,G000608,H000273,H000601,H000874,H001042,H001046,H001047,H001052,H001058,H001061,H001066,H001067,H001068,H001072,H001076,H001077,H001079,H001081,H001082,H001085,H001086,H001089,H001090,H001091,H001093,H001094,H001095,H001096,H001098,H001099,H001100,H001101,H001102,H001103,H001104,I000056,I000058,J000288,J000289,J000293,J000294,J000295,J000298,J000299,J000301,J000302,J000304,J000305,J000307,J000309,J000310,J000311,J000312,K000009,K000367,K000375,K000376,K000377,K000383,K000384,K000385,K000388,K000389,K000391,K000392,K000393,K000394,K000397,K000398,K000399,K000400,K000401,K000402,K000403,K000404,K000405,L000273,L000397,L000491,L000557,L000560,L000562,L000566,L000570,L000571,L000575,L000577,L000582,L000583,L000585,L000590,L000593,L000595,L000596,L000597,L000598,L000599,L000600,L000601,L000602,L000603,L000606,L000607,M000133,M000194,M000312,M000317,M000355,M000687,M000871,M000934,M001111,M001136,M001137,M001143,M001153,M001157,M001160,M001163,M001169,M001176,M001177,M001184,M001188,M001194,M001196,M001198,M001199,M001204,M001205,M001206,M001208,M001210,M001211,M001212,M001213,M001214,M001215,M001216,M001217,M001218,M001219,M001220,M001222,M001223,M001224,M001225,M001226,M001227,M001228,M001229,M001230,M001231,M001232,M001233,M001234,M001235,M001236,M001237,M001238,M001239,M001240,M001241,M001242,M001243,M001244,M001245,M001246,N000002,N000015,N000026,N000147,N000188,N000189,N000190,N000191,N000193,O000019,O000086,O000172,O000173,O000174,O000175,O000176,O000177,P000034,P000048,P000145,P000197,P000595,P000597,P000603,P000605,P000607,P000608,P000609,P000610,P000613,P000614,P000617,P000620,P000621,P000622,Q000023,R000122,R000305,R000395,R000575,R000579,R000584,R000599,R000600,R000603,R000605,R000606,R000608,R000609,R000610,R000612,R000614,R000617,R000618,R000619,R000620,R000621,R000622,S000033,S000148,S000168,S000185,S000250,S000344,S000510,S000522,S000929,S001145,S001148,S001150,S001156,S001159,S001172,S001176,S001181,S001183,S001184,S001185,S001188,S001189,S001190,S001194,S001195,S001196,S001198,S001199,S001200,S001201,S001203,S001205,S001208,S001211,S001212,S001213,S001214,S001215,S001216,S001217,S001218,S001220,S001221,S001223,S001224,S001225,S001226,S001227,S001228,S001229,S001230,S001231,S001232,T000165,T000193,T000250,T000278,T000460,T000463,T000467,T000468,T000469,T000472,T000474,T000476,T000478,T000480,T000481,T000482,T000486,T000487,T000488,T000490,T000491,U000040,V000081,V000128,V000129,V000130,V000131,V000133,V000134,V000135,V000136,V000138,V000139,W000187,W000437,W000779,W000788,W000790,W000795,W000797,W000798,W000800,W000802,W000804,W000805,W000806,W000808,W000809,W000812,W000814,W000816,W000817,W000821,W000822,W000829,W000830,W000831,W000832,Y000064,Y000067,Z000018'.split(',')};/*END-SPRITE*/
+    // Small faces come out of one shared picture (the sprite), so a 439-face view is one download, not 439.
+    const spAt = {}; SPRITE.ids.forEach((b, i) => { spAt[b] = i; });
+    const inSp = (d) => rOf(d) < 18 && spAt[d.img] != null, clipOf = (d) => 'url(#face-clip-' + String(rOf(d)).replace('.', '_') + ')';
+    const sp = g.filter((d) => d.img && inSp(d)).append('g').attr('clip-path', clipOf).append('svg').attr('x', (d) => -rOf(d)).attr('y', (d) => -rOf(d)).attr('width', (d) => 2 * rOf(d)).attr('height', (d) => 2 * rOf(d) * 1.22)
+      .attr('viewBox', (d) => ((spAt[d.img] % SPRITE.cols) * SPRITE.pw + SPRITE.pad) + ' ' + (Math.floor(spAt[d.img] / SPRITE.cols) * SPRITE.ph + SPRITE.pad) + ' ' + SPRITE.cw + ' ' + SPRITE.ch).attr('preserveAspectRatio', 'xMidYMin slice');
+    sp.append('image').attr('href', SPRITE.src).attr('width', SPRITE.W).attr('height', SPRITE.H);
+    g.filter((d) => d.img && !inSp(d)).append('image').attr('href', (d) => (rOf(d) < 18 ? 'faces/s/' : 'faces/') + d.img + '.jpg').attr('x', (d) => -rOf(d)).attr('y', (d) => -rOf(d)).attr('width', (d) => 2 * rOf(d)).attr('height', (d) => 2 * rOf(d) * 1.22).attr('preserveAspectRatio', 'xMidYMin slice').attr('clip-path', (d) => 'url(#face-clip-' + String(rOf(d)).replace('.', '_') + ')');
+    g.append('circle').attr('class', 'ring').attr('r', rOf).attr('stroke', (d) => COLOR[d.pos]).style('stroke-width', (d) => (rOf(d) < 18 ? Math.max(1.5, rOf(d) * 0.2) + 'px' : null));
+    g.append('circle').attr('class', 'halo').attr('r', (d) => rOf(d) + (rOf(d) < 18 ? 2.5 : 4.5));
+    g.on('pointerenter focus', (ev, d) => hover(d))
+     .on('click', function (ev, d) { hover(d); open(d, this); })
+     .on('keydown', function (ev, d) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(d, this); } });
+    if (more) { const mg = svg.append('g').attr('class', 'd-more').attr('tabindex', 0).attr('role', 'button').style('cursor', 'pointer').on('click', () => { state.all = true; drawD(); }).on('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); state.all = true; drawD(); } }); mg.append('rect').attr('x', 1).attr('y', more.y).attr('width', VW - 2).attr('height', 30).attr('rx', 15).attr('fill', 'none').attr('stroke', 'var(--line)'); mg.append('text').attr('x', VW / 2).attr('y', more.y + 20).attr('text-anchor', 'middle').style('font-size', '13px').style('font-weight', 600).text('Show all ' + more.n); }
+    for (const l of labels) svg.append('text').attr('class', 'zone').attr('x', l.x).attr('y', l.y).attr('text-anchor', l.a).style('fill', COLOR[l.p]).text(l.t);
+  };
+  const go = (v) => { state.view = v; state.all = false; drawD(); el.textContent = 'Hover a face to read it; click one and the evidence opens beside it.'; if (!document.getElementById('opt-d').hidden) history.replaceState(null, '', window.CONGRESS_HASH() || location.pathname + location.search); };
+  for (const b of filt.querySelectorAll('button')) b.addEventListener('click', () => go(b.dataset.v));
+  sel.addEventListener('change', () => go(sel.value && sel.value !== 'CA' ? 'st:' + sel.value : 'ca'));
+  drawD();
+  onWidthChange(drawD);
+})();

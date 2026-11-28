@@ -1,0 +1,3875 @@
+[
+{
+"b": "C000127",
+"name": "Maria Cantwell",
+"st": "WA",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "K000367",
+"name": "Amy Klobuchar",
+"st": "MN",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "S000033",
+"name": "Bernard Sanders",
+"st": "VT",
+"party": "Independent",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "W000802",
+"name": "Sheldon Whitehouse",
+"st": "RI",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "B001261",
+"name": "John Barrasso",
+"st": "WY",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "W000437",
+"name": "Roger F. Wicker",
+"st": "MS",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "C001035",
+"name": "Susan M. Collins",
+"st": "ME",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "C001056",
+"name": "John Cornyn",
+"st": "TX",
+"party": "Republican",
+"d": "S",
+"v": "Not Voting"
+},
+{
+"b": "D000563",
+"name": "Richard J. Durbin",
+"st": "IL",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "M000355",
+"name": "Mitch McConnell",
+"st": "KY",
+"party": "Republican",
+"d": "S",
+"v": "Not Voting"
+},
+{
+"b": "M001176",
+"name": "Jeff Merkley",
+"st": "OR",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "R000122",
+"name": "Jack Reed",
+"st": "RI",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "R000584",
+"name": "James E. Risch",
+"st": "ID",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "S001181",
+"name": "Jeanne Shaheen",
+"st": "NH",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "W000805",
+"name": "Mark R. Warner",
+"st": "VA",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "G000555",
+"name": "Kirsten E. Gillibrand",
+"st": "NY",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "C001088",
+"name": "Christopher A. Coons",
+"st": "DE",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "A000055",
+"name": "Robert B. Aderholt",
+"st": "AL",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "B001230",
+"name": "Tammy Baldwin",
+"st": "WI",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "B001267",
+"name": "Michael F. Bennet",
+"st": "CO",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "B001257",
+"name": "Gus M. Bilirakis",
+"st": "FL",
+"party": "Republican",
+"d": 12
+},
+{
+"b": "B000490",
+"name": "Sanford D. Bishop, Jr.",
+"st": "GA",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "B001243",
+"name": "Marsha Blackburn",
+"st": "TN",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "B001277",
+"name": "Richard Blumenthal",
+"st": "CT",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "B001236",
+"name": "John Boozman",
+"st": "AR",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "B001260",
+"name": "Vern Buchanan",
+"st": "FL",
+"party": "Republican",
+"d": 16
+},
+{
+"b": "C000059",
+"name": "Ken Calvert",
+"st": "CA",
+"party": "Republican",
+"d": 41
+},
+{
+"b": "C001047",
+"name": "Shelley Moore Capito",
+"st": "WV",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "C001072",
+"name": "Andr\u00e9 Carson",
+"st": "IN",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "C001051",
+"name": "John R. Carter",
+"st": "TX",
+"party": "Republican",
+"d": 31
+},
+{
+"b": "C001075",
+"name": "Bill Cassidy",
+"st": "LA",
+"party": "Republican",
+"d": "S",
+"v": "Not Voting"
+},
+{
+"b": "C001066",
+"name": "Kathy Castor",
+"st": "FL",
+"party": "Democratic",
+"d": 14
+},
+{
+"b": "C001080",
+"name": "Judy Chu",
+"st": "CA",
+"party": "Democratic",
+"d": 28
+},
+{
+"b": "C001067",
+"name": "Yvette D. Clarke",
+"st": "NY",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "C001061",
+"name": "Emanuel Cleaver",
+"st": "MO",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "C000537",
+"name": "James E. Clyburn",
+"st": "SC",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "C001068",
+"name": "Steve Cohen",
+"st": "TN",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "C001053",
+"name": "Tom Cole",
+"st": "OK",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "C001059",
+"name": "Jim Costa",
+"st": "CA",
+"party": "Democratic",
+"d": 21
+},
+{
+"b": "C001069",
+"name": "Joe Courtney",
+"st": "CT",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "C000880",
+"name": "Mike Crapo",
+"st": "ID",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "C001087",
+"name": "Eric A. \"Rick\" Crawford",
+"st": "AR",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "C001063",
+"name": "Henry Cuellar",
+"st": "TX",
+"party": "Democratic",
+"d": 28
+},
+{
+"b": "D000096",
+"name": "Danny K. Davis",
+"st": "IL",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "D000197",
+"name": "Diana DeGette",
+"st": "CO",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "D000216",
+"name": "Rosa L. DeLauro",
+"st": "CT",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "D000616",
+"name": "Scott DesJarlais",
+"st": "TN",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "D000600",
+"name": "Mario Diaz-Balart",
+"st": "FL",
+"party": "Republican",
+"d": 26
+},
+{
+"b": "D000399",
+"name": "Lloyd Doggett",
+"st": "TX",
+"party": "Democratic",
+"d": 37
+},
+{
+"b": "F000459",
+"name": "Charles J. \"Chuck\" Fleischmann",
+"st": "TN",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "F000450",
+"name": "Virginia Foxx",
+"st": "NC",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "G000559",
+"name": "John Garamendi",
+"st": "CA",
+"party": "Democratic",
+"d": 8
+},
+{
+"b": "G000565",
+"name": "Paul A. Gosar",
+"st": "AZ",
+"party": "Republican",
+"d": 9
+},
+{
+"b": "G000386",
+"name": "Chuck Grassley",
+"st": "IA",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "G000546",
+"name": "Sam Graves",
+"st": "MO",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "G000553",
+"name": "Al Green",
+"st": "TX",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "G000568",
+"name": "H. Morgan Griffith",
+"st": "VA",
+"party": "Republican",
+"d": 9
+},
+{
+"b": "G000558",
+"name": "Brett Guthrie",
+"st": "KY",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "H001052",
+"name": "Andy Harris",
+"st": "MD",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "H001046",
+"name": "Martin Heinrich",
+"st": "NM",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "H001047",
+"name": "James A. Himes",
+"st": "CT",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "H001042",
+"name": "Mazie K. Hirono",
+"st": "HI",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "H001061",
+"name": "John Hoeven",
+"st": "ND",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "H000874",
+"name": "Steny H. Hoyer",
+"st": "MD",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "H001058",
+"name": "Bill Huizenga",
+"st": "MI",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "J000288",
+"name": "Henry C. \"Hank\" Johnson, Jr.",
+"st": "GA",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "J000293",
+"name": "Ron Johnson",
+"st": "WI",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "J000289",
+"name": "Jim Jordan",
+"st": "OH",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "K000009",
+"name": "Marcy Kaptur",
+"st": "OH",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "K000375",
+"name": "William R. Keating",
+"st": "MA",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "K000376",
+"name": "Mike Kelly",
+"st": "PA",
+"party": "Republican",
+"d": 16
+},
+{
+"b": "L000575",
+"name": "James Lankford",
+"st": "OK",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "L000560",
+"name": "Rick Larsen",
+"st": "WA",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "L000557",
+"name": "John B. Larson",
+"st": "CT",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "L000566",
+"name": "Robert E. Latta",
+"st": "OH",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "L000577",
+"name": "Mike Lee",
+"st": "UT",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "L000397",
+"name": "Zoe Lofgren",
+"st": "CA",
+"party": "Democratic",
+"d": 18
+},
+{
+"b": "L000491",
+"name": "Frank D. Lucas",
+"st": "OK",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "L000570",
+"name": "Ben Ray Luj\u00e1n",
+"st": "NM",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "L000562",
+"name": "Stephen F. Lynch",
+"st": "MA",
+"party": "Democratic",
+"d": 8
+},
+{
+"b": "M000133",
+"name": "Edward J. Markey",
+"st": "MA",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "M001163",
+"name": "Doris O. Matsui",
+"st": "CA",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "M001157",
+"name": "Michael T. McCaul",
+"st": "TX",
+"party": "Republican",
+"d": 10
+},
+{
+"b": "M001177",
+"name": "Tom McClintock",
+"st": "CA",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "M001143",
+"name": "Betty McCollum",
+"st": "MN",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "M000312",
+"name": "James P. McGovern",
+"st": "MA",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "M001137",
+"name": "Gregory W. Meeks",
+"st": "NY",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "M001160",
+"name": "Gwen Moore",
+"st": "WI",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "M000934",
+"name": "Jerry Moran",
+"st": "KS",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "M001153",
+"name": "Lisa Murkowski",
+"st": "AK",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "M001169",
+"name": "Christopher Murphy",
+"st": "CT",
+"party": "Democratic",
+"d": "S",
+"v": "Not Voting"
+},
+{
+"b": "M001111",
+"name": "Patty Murray",
+"st": "WA",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "N000002",
+"name": "Jerrold Nadler",
+"st": "NY",
+"party": "Democratic",
+"d": 12
+},
+{
+"b": "N000015",
+"name": "Richard E. Neal",
+"st": "MA",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "N000147",
+"name": "Eleanor Holmes Norton",
+"st": "DC",
+"party": "Democratic",
+"d": 0
+},
+{
+"b": "P000034",
+"name": "Frank Pallone, Jr.",
+"st": "NJ",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "P000603",
+"name": "Rand Paul",
+"st": "KY",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "P000197",
+"name": "Nancy Pelosi",
+"st": "CA",
+"party": "Democratic",
+"d": 11
+},
+{
+"b": "P000595",
+"name": "Gary C. Peters",
+"st": "MI",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "P000597",
+"name": "Chellie Pingree",
+"st": "ME",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "Q000023",
+"name": "Mike Quigley",
+"st": "IL",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "R000395",
+"name": "Harold Rogers",
+"st": "KY",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "R000575",
+"name": "Mike Rogers",
+"st": "AL",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "S001176",
+"name": "Steve Scalise",
+"st": "LA",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "S001145",
+"name": "Janice D. Schakowsky",
+"st": "IL",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "S001150",
+"name": "Adam B. Schiff",
+"st": "CA",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "S000148",
+"name": "Charles E. Schumer",
+"st": "NY",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "S001183",
+"name": "David Schweikert",
+"st": "AZ",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "S001189",
+"name": "Austin Scott",
+"st": "GA",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "S000185",
+"name": "Robert C. \"Bobby\" Scott",
+"st": "VA",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "S001184",
+"name": "Tim Scott",
+"st": "SC",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "S001185",
+"name": "Terri A. Sewell",
+"st": "AL",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "S000344",
+"name": "Brad Sherman",
+"st": "CA",
+"party": "Democratic",
+"d": 32
+},
+{
+"b": "S001148",
+"name": "Michael K. Simpson",
+"st": "ID",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "S000510",
+"name": "Adam Smith",
+"st": "WA",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "S001172",
+"name": "Adrian Smith",
+"st": "NE",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "S000522",
+"name": "Christopher H. Smith",
+"st": "NJ",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "S001156",
+"name": "Linda T. S\u00e1nchez",
+"st": "CA",
+"party": "Democratic",
+"d": 38
+},
+{
+"b": "T000193",
+"name": "Bennie G. Thompson",
+"st": "MS",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "T000460",
+"name": "Mike Thompson",
+"st": "CA",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "T000467",
+"name": "Glenn Thompson",
+"st": "PA",
+"party": "Republican",
+"d": 15
+},
+{
+"b": "T000250",
+"name": "John Thune",
+"st": "SD",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "T000469",
+"name": "Paul Tonko",
+"st": "NY",
+"party": "Democratic",
+"d": 20
+},
+{
+"b": "T000463",
+"name": "Michael R. Turner",
+"st": "OH",
+"party": "Republican",
+"d": 10
+},
+{
+"b": "V000128",
+"name": "Chris Van Hollen",
+"st": "MD",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "V000081",
+"name": "Nydia M. Vel\u00e1zquez",
+"st": "NY",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "W000798",
+"name": "Tim Walberg",
+"st": "MI",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "W000797",
+"name": "Debbie Wasserman Schultz",
+"st": "FL",
+"party": "Democratic",
+"d": 25
+},
+{
+"b": "W000187",
+"name": "Maxine Waters",
+"st": "CA",
+"party": "Democratic",
+"d": 43
+},
+{
+"b": "W000806",
+"name": "Daniel Webster",
+"st": "FL",
+"party": "Republican",
+"d": 11
+},
+{
+"b": "W000800",
+"name": "Peter Welch",
+"st": "VT",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "W000795",
+"name": "Joe Wilson",
+"st": "SC",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "W000808",
+"name": "Frederica S. Wilson",
+"st": "FL",
+"party": "Democratic",
+"d": 24
+},
+{
+"b": "W000804",
+"name": "Robert J. Wittman",
+"st": "VA",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "W000809",
+"name": "Steve Womack",
+"st": "AR",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "W000779",
+"name": "Ron Wyden",
+"st": "OR",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "Y000064",
+"name": "Todd Young",
+"st": "IN",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "A000369",
+"name": "Mark E. Amodei",
+"st": "NV",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "B001278",
+"name": "Suzanne Bonamici",
+"st": "OR",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "D000617",
+"name": "Suzan K. DelBene",
+"st": "WA",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "M001184",
+"name": "Thomas Massie",
+"st": "KY",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "S001194",
+"name": "Brian Schatz",
+"st": "HI",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "F000454",
+"name": "Bill Foster",
+"st": "IL",
+"party": "Democratic",
+"d": 11
+},
+{
+"b": "T000468",
+"name": "Dina Titus",
+"st": "NV",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "C001095",
+"name": "Tom Cotton",
+"st": "AR",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "H001068",
+"name": "Jared Huffman",
+"st": "CA",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "B001287",
+"name": "Ami Bera",
+"st": "CA",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "B001285",
+"name": "Julia Brownley",
+"st": "CA",
+"party": "Democratic",
+"d": 26
+},
+{
+"b": "R000599",
+"name": "Raul Ruiz",
+"st": "CA",
+"party": "Democratic",
+"d": 25
+},
+{
+"b": "T000472",
+"name": "Mark Takano",
+"st": "CA",
+"party": "Democratic",
+"d": 39
+},
+{
+"b": "V000130",
+"name": "Juan Vargas",
+"st": "CA",
+"party": "Democratic",
+"d": 52
+},
+{
+"b": "P000608",
+"name": "Scott H. Peters",
+"st": "CA",
+"party": "Democratic",
+"d": 50
+},
+{
+"b": "F000462",
+"name": "Lois Frankel",
+"st": "FL",
+"party": "Democratic",
+"d": 22
+},
+{
+"b": "D000622",
+"name": "Tammy Duckworth",
+"st": "IL",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "B001282",
+"name": "Andy Barr",
+"st": "KY",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "W000817",
+"name": "Elizabeth Warren",
+"st": "MA",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "K000383",
+"name": "Angus S. King, Jr.",
+"st": "ME",
+"party": "Independent",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "W000812",
+"name": "Ann Wagner",
+"st": "MO",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "D000618",
+"name": "Steve Daines",
+"st": "MT",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "H001067",
+"name": "Richard Hudson",
+"st": "NC",
+"party": "Republican",
+"d": 9
+},
+{
+"b": "C001096",
+"name": "Kevin Cramer",
+"st": "ND",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "F000463",
+"name": "Deb Fischer",
+"st": "NE",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "M001188",
+"name": "Grace Meng",
+"st": "NY",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "J000294",
+"name": "Hakeem S. Jeffries",
+"st": "NY",
+"party": "Democratic",
+"d": 8
+},
+{
+"b": "B001281",
+"name": "Joyce Beatty",
+"st": "OH",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "J000295",
+"name": "David P. Joyce",
+"st": "OH",
+"party": "Republican",
+"d": 14
+},
+{
+"b": "P000605",
+"name": "Scott Perry",
+"st": "PA",
+"party": "Republican",
+"d": 10
+},
+{
+"b": "C001098",
+"name": "Ted Cruz",
+"st": "TX",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "W000814",
+"name": "Randy K. Weber, Sr.",
+"st": "TX",
+"party": "Republican",
+"d": 14
+},
+{
+"b": "C001091",
+"name": "Joaquin Castro",
+"st": "TX",
+"party": "Democratic",
+"d": 20
+},
+{
+"b": "W000816",
+"name": "Roger Williams",
+"st": "TX",
+"party": "Republican",
+"d": 25
+},
+{
+"b": "V000131",
+"name": "Marc A. Veasey",
+"st": "TX",
+"party": "Democratic",
+"d": 33
+},
+{
+"b": "K000384",
+"name": "Tim Kaine",
+"st": "VA",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "P000607",
+"name": "Mark Pocan",
+"st": "WI",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "K000385",
+"name": "Robin L. Kelly",
+"st": "IL",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "S001195",
+"name": "Jason Smith",
+"st": "MO",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "B001288",
+"name": "Cory A. Booker",
+"st": "NJ",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "C001101",
+"name": "Katherine M. Clark",
+"st": "MA",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "N000188",
+"name": "Donald Norcross",
+"st": "NJ",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "A000370",
+"name": "Alma S. Adams",
+"st": "NC",
+"party": "Democratic",
+"d": 12
+},
+{
+"b": "P000609",
+"name": "Gary J. Palmer",
+"st": "AL",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "H001072",
+"name": "J. French Hill",
+"st": "AR",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "W000821",
+"name": "Bruce Westerman",
+"st": "AR",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "G000574",
+"name": "Ruben Gallego",
+"st": "AZ",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "D000623",
+"name": "Mark DeSaulnier",
+"st": "CA",
+"party": "Democratic",
+"d": 10
+},
+{
+"b": "A000371",
+"name": "Pete Aguilar",
+"st": "CA",
+"party": "Democratic",
+"d": 33
+},
+{
+"b": "L000582",
+"name": "Ted Lieu",
+"st": "CA",
+"party": "Democratic",
+"d": 36
+},
+{
+"b": "T000474",
+"name": "Norma J. Torres",
+"st": "CA",
+"party": "Democratic",
+"d": 35
+},
+{
+"b": "C001103",
+"name": "Earl L. \"Buddy\" Carter",
+"st": "GA",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "L000583",
+"name": "Barry Loudermilk",
+"st": "GA",
+"party": "Republican",
+"d": 11
+},
+{
+"b": "A000372",
+"name": "Rick W. Allen",
+"st": "GA",
+"party": "Republican",
+"d": 12
+},
+{
+"b": "B001295",
+"name": "Mike Bost",
+"st": "IL",
+"party": "Republican",
+"d": 12
+},
+{
+"b": "M001196",
+"name": "Seth Moulton",
+"st": "MA",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "M001194",
+"name": "John R. Moolenaar",
+"st": "MI",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "D000624",
+"name": "Debbie Dingell",
+"st": "MI",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "E000294",
+"name": "Tom Emmer",
+"st": "MN",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "R000603",
+"name": "David Rouzer",
+"st": "NC",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "W000822",
+"name": "Bonnie Watson Coleman",
+"st": "NJ",
+"party": "Democratic",
+"d": 12
+},
+{
+"b": "S001196",
+"name": "Elise M. Stefanik",
+"st": "NY",
+"party": "Republican",
+"d": 21
+},
+{
+"b": "B001296",
+"name": "Brendan F. Boyle",
+"st": "PA",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "B001291",
+"name": "Brian Babin",
+"st": "TX",
+"party": "Republican",
+"d": 36
+},
+{
+"b": "B001292",
+"name": "Donald S. Beyer, Jr.",
+"st": "VA",
+"party": "Democratic",
+"d": 8
+},
+{
+"b": "P000610",
+"name": "Stacey E. Plaskett",
+"st": "VI",
+"party": "Democratic",
+"d": 0
+},
+{
+"b": "N000189",
+"name": "Dan Newhouse",
+"st": "WA",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "G000576",
+"name": "Glenn Grothman",
+"st": "WI",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "R000600",
+"name": "Aumua Amata Coleman Radewagen",
+"st": "AS",
+"party": "Republican",
+"d": 0
+},
+{
+"b": "S001198",
+"name": "Dan Sullivan",
+"st": "AK",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "E000295",
+"name": "Joni Ernst",
+"st": "IA",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "T000476",
+"name": "Thom Tillis",
+"st": "NC",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "R000605",
+"name": "Mike Rounds",
+"st": "SD",
+"party": "Republican",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "K000388",
+"name": "Trent Kelly",
+"st": "MS",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "L000585",
+"name": "Darin LaHood",
+"st": "IL",
+"party": "Republican",
+"d": 16
+},
+{
+"b": "D000626",
+"name": "Warren Davidson",
+"st": "OH",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "C001108",
+"name": "James Comer",
+"st": "KY",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "E000296",
+"name": "Dwight Evans",
+"st": "PA",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "K000393",
+"name": "John Kennedy",
+"st": "LA",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "H001076",
+"name": "Margaret Wood Hassan",
+"st": "NH",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "C001113",
+"name": "Catherine Cortez Masto",
+"st": "NV",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "S001190",
+"name": "Bradley Scott Schneider",
+"st": "IL",
+"party": "Democratic",
+"d": 10
+},
+{
+"b": "B001302",
+"name": "Andy Biggs",
+"st": "AZ",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "K000389",
+"name": "Ro Khanna",
+"st": "CA",
+"party": "Democratic",
+"d": 17
+},
+{
+"b": "P000613",
+"name": "Jimmy Panetta",
+"st": "CA",
+"party": "Democratic",
+"d": 19
+},
+{
+"b": "C001112",
+"name": "Salud O. Carbajal",
+"st": "CA",
+"party": "Democratic",
+"d": 24
+},
+{
+"b": "B001300",
+"name": "Nanette Diaz Barrag\u00e1n",
+"st": "CA",
+"party": "Democratic",
+"d": 44
+},
+{
+"b": "C001110",
+"name": "J. Luis Correa",
+"st": "CA",
+"party": "Democratic",
+"d": 46
+},
+{
+"b": "B001303",
+"name": "Lisa Blunt Rochester",
+"st": "DE",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "D000628",
+"name": "Neal P. Dunn",
+"st": "FL",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "R000609",
+"name": "John H. Rutherford",
+"st": "FL",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "S001200",
+"name": "Darren Soto",
+"st": "FL",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "M001199",
+"name": "Brian J. Mast",
+"st": "FL",
+"party": "Republican",
+"d": 21
+},
+{
+"b": "K000391",
+"name": "Raja Krishnamoorthi",
+"st": "IL",
+"party": "Democratic",
+"d": 8
+},
+{
+"b": "B001299",
+"name": "Jim Banks",
+"st": "IN",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "M001198",
+"name": "Roger Marshall",
+"st": "KS",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "H001077",
+"name": "Clay Higgins",
+"st": "LA",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "J000299",
+"name": "Mike Johnson",
+"st": "LA",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "R000606",
+"name": "Jamie Raskin",
+"st": "MD",
+"party": "Democratic",
+"d": 8
+},
+{
+"b": "B001301",
+"name": "Jack Bergman",
+"st": "MI",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "B001305",
+"name": "Ted Budd",
+"st": "NC",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "B001298",
+"name": "Don Bacon",
+"st": "NE",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "G000583",
+"name": "Josh Gottheimer",
+"st": "NJ",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "R000608",
+"name": "Jacky Rosen",
+"st": "NV",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "E000297",
+"name": "Adriano Espaillat",
+"st": "NY",
+"party": "Democratic",
+"d": 13
+},
+{
+"b": "F000466",
+"name": "Brian K. Fitzpatrick",
+"st": "PA",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "S001199",
+"name": "Lloyd Smucker",
+"st": "PA",
+"party": "Republican",
+"d": 11
+},
+{
+"b": "K000392",
+"name": "David Kustoff",
+"st": "TN",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "G000581",
+"name": "Vicente Gonzalez",
+"st": "TX",
+"party": "Democratic",
+"d": 34
+},
+{
+"b": "A000375",
+"name": "Jodey C. Arrington",
+"st": "TX",
+"party": "Republican",
+"d": 19
+},
+{
+"b": "J000298",
+"name": "Pramila Jayapal",
+"st": "WA",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "E000298",
+"name": "Ron Estes",
+"st": "KS",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "N000190",
+"name": "Ralph Norman",
+"st": "SC",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "G000585",
+"name": "Jimmy Gomez",
+"st": "CA",
+"party": "Democratic",
+"d": 34
+},
+{
+"b": "C001114",
+"name": "John R. Curtis",
+"st": "UT",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "S001203",
+"name": "Tina Smith",
+"st": "MN",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "H001079",
+"name": "Cindy Hyde-Smith",
+"st": "MS",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "C001115",
+"name": "Michael Cloud",
+"st": "TX",
+"party": "Republican",
+"d": 27
+},
+{
+"b": "B001306",
+"name": "Troy Balderson",
+"st": "OH",
+"party": "Republican",
+"d": 12
+},
+{
+"b": "H001082",
+"name": "Kevin Hern",
+"st": "OK",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "M001206",
+"name": "Joseph D. Morelle",
+"st": "NY",
+"party": "Democratic",
+"d": 25
+},
+{
+"b": "S001205",
+"name": "Mary Gay Scanlon",
+"st": "PA",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "C001055",
+"name": "Ed Case",
+"st": "HI",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "H001066",
+"name": "Steven Horsford",
+"st": "NV",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "S001211",
+"name": "Greg Stanton",
+"st": "AZ",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "H001090",
+"name": "Josh Harder",
+"st": "CA",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "L000593",
+"name": "Mike Levin",
+"st": "CA",
+"party": "Democratic",
+"d": 49
+},
+{
+"b": "N000191",
+"name": "Joe Neguse",
+"st": "CO",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "C001121",
+"name": "Jason Crow",
+"st": "CO",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "H001081",
+"name": "Jahana Hayes",
+"st": "CT",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "S001214",
+"name": "W. Gregory Steube",
+"st": "FL",
+"party": "Republican",
+"d": 17
+},
+{
+"b": "M001208",
+"name": "Lucy McBath",
+"st": "GA",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "F000469",
+"name": "Russ Fulcher",
+"st": "ID",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "G000586",
+"name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
+"st": "IL",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "C001117",
+"name": "Sean Casten",
+"st": "IL",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "U000040",
+"name": "Lauren Underwood",
+"st": "IL",
+"party": "Democratic",
+"d": 14
+},
+{
+"b": "B001307",
+"name": "James R. Baird",
+"st": "IN",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "D000629",
+"name": "Sharice Davids",
+"st": "KS",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "T000482",
+"name": "Lori Trahan",
+"st": "MA",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "P000617",
+"name": "Ayanna Pressley",
+"st": "MA",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "S001208",
+"name": "Elissa Slotkin",
+"st": "MI",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "S001215",
+"name": "Haley M. Stevens",
+"st": "MI",
+"party": "Democratic",
+"d": 11
+},
+{
+"b": "T000481",
+"name": "Rashida Tlaib",
+"st": "MI",
+"party": "Democratic",
+"d": 12
+},
+{
+"b": "C001119",
+"name": "Angie Craig",
+"st": "MN",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "O000173",
+"name": "Ilhan Omar",
+"st": "MN",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "S001212",
+"name": "Pete Stauber",
+"st": "MN",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "G000591",
+"name": "Michael Guest",
+"st": "MS",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "P000614",
+"name": "Chris Pappas",
+"st": "NH",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "V000133",
+"name": "Jefferson Van Drew",
+"st": "NJ",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "K000394",
+"name": "Andy Kim",
+"st": "NJ",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "L000590",
+"name": "Susie Lee",
+"st": "NV",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "O000172",
+"name": "Alexandria Ocasio-Cortez",
+"st": "NY",
+"party": "Democratic",
+"d": 14
+},
+{
+"b": "D000631",
+"name": "Madeleine Dean",
+"st": "PA",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "H001085",
+"name": "Chrissy Houlahan",
+"st": "PA",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "M001204",
+"name": "Daniel Meuser",
+"st": "PA",
+"party": "Republican",
+"d": 9
+},
+{
+"b": "J000302",
+"name": "John Joyce",
+"st": "PA",
+"party": "Republican",
+"d": 13
+},
+{
+"b": "R000610",
+"name": "Guy Reschenthaler",
+"st": "PA",
+"party": "Republican",
+"d": 14
+},
+{
+"b": "T000480",
+"name": "William R. Timmons IV",
+"st": "SC",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "J000301",
+"name": "Dusty Johnson",
+"st": "SD",
+"party": "Republican",
+"d": 0
+},
+{
+"b": "B001309",
+"name": "Tim Burchett",
+"st": "TN",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "R000612",
+"name": "John W. Rose",
+"st": "TN",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "C001120",
+"name": "Dan Crenshaw",
+"st": "TX",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "G000589",
+"name": "Lance Gooden",
+"st": "TX",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "F000468",
+"name": "Lizzie Fletcher",
+"st": "TX",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "E000299",
+"name": "Veronica Escobar",
+"st": "TX",
+"party": "Democratic",
+"d": 16
+},
+{
+"b": "R000614",
+"name": "Chip Roy",
+"st": "TX",
+"party": "Republican",
+"d": 21
+},
+{
+"b": "G000587",
+"name": "Sylvia R. Garcia",
+"st": "TX",
+"party": "Democratic",
+"d": 29
+},
+{
+"b": "C001118",
+"name": "Ben Cline",
+"st": "VA",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "S001216",
+"name": "Kim Schrier",
+"st": "WA",
+"party": "Democratic",
+"d": 8
+},
+{
+"b": "S001213",
+"name": "Bryan Steil",
+"st": "WI",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "M001205",
+"name": "Carol D. Miller",
+"st": "WV",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "S001217",
+"name": "Rick Scott",
+"st": "FL",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "H001089",
+"name": "Josh Hawley",
+"st": "MO",
+"party": "Republican",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "G000592",
+"name": "Jared F. Golden",
+"st": "ME",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "M001210",
+"name": "Gregory F. Murphy",
+"st": "NC",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "M000687",
+"name": "Kweisi Mfume",
+"st": "MD",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "T000165",
+"name": "Thomas P. Tiffany",
+"st": "WI",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "K000377",
+"name": "Mark Kelly",
+"st": "AZ",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "L000571",
+"name": "Cynthia M. Lummis",
+"st": "WY",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "I000056",
+"name": "Darrell Issa",
+"st": "CA",
+"party": "Republican",
+"d": 48
+},
+{
+"b": "S000250",
+"name": "Pete Sessions",
+"st": "TX",
+"party": "Republican",
+"d": 17
+},
+{
+"b": "V000129",
+"name": "David G. Valadao",
+"st": "CA",
+"party": "Republican",
+"d": 22
+},
+{
+"b": "T000278",
+"name": "Tommy Tuberville",
+"st": "AL",
+"party": "Republican",
+"d": "S",
+"v": "Not Voting"
+},
+{
+"b": "H000273",
+"name": "John W. Hickenlooper",
+"st": "CO",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "H000601",
+"name": "Bill Hagerty",
+"st": "TN",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "M001212",
+"name": "Barry Moore",
+"st": "AL",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "O000019",
+"name": "Jay Obernolte",
+"st": "CA",
+"party": "Republican",
+"d": 23
+},
+{
+"b": "K000397",
+"name": "Young Kim",
+"st": "CA",
+"party": "Republican",
+"d": 40
+},
+{
+"b": "J000305",
+"name": "Sara Jacobs",
+"st": "CA",
+"party": "Democratic",
+"d": 51
+},
+{
+"b": "B000825",
+"name": "Lauren Boebert",
+"st": "CO",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "C001039",
+"name": "Kat Cammack",
+"st": "FL",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "F000472",
+"name": "Scott Franklin",
+"st": "FL",
+"party": "Republican",
+"d": 18
+},
+{
+"b": "D000032",
+"name": "Byron Donalds",
+"st": "FL",
+"party": "Republican",
+"d": 19
+},
+{
+"b": "G000593",
+"name": "Carlos A. Gimenez",
+"st": "FL",
+"party": "Republican",
+"d": 28
+},
+{
+"b": "S000168",
+"name": "Maria Elvira Salazar",
+"st": "FL",
+"party": "Republican",
+"d": 27
+},
+{
+"b": "W000788",
+"name": "Nikema Williams",
+"st": "GA",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "C001116",
+"name": "Andrew S. Clyde",
+"st": "GA",
+"party": "Republican",
+"d": 9
+},
+{
+"b": "H001091",
+"name": "Ashley Hinson",
+"st": "IA",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "M001215",
+"name": "Mariannette Miller-Meeks",
+"st": "IA",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "F000446",
+"name": "Randy Feenstra",
+"st": "IA",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "M001211",
+"name": "Mary E. Miller",
+"st": "IL",
+"party": "Republican",
+"d": 15
+},
+{
+"b": "M001214",
+"name": "Frank J. Mrvan",
+"st": "IN",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "S000929",
+"name": "Victoria Spartz",
+"st": "IN",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "M000871",
+"name": "Tracey Mann",
+"st": "KS",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "A000148",
+"name": "Jake Auchincloss",
+"st": "MA",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "M001136",
+"name": "Lisa C. McClain",
+"st": "MI",
+"party": "Republican",
+"d": 9
+},
+{
+"b": "F000470",
+"name": "Michelle Fischbach",
+"st": "MN",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "R000305",
+"name": "Deborah K. Ross",
+"st": "NC",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "L000273",
+"name": "Teresa Leger Fernandez",
+"st": "NM",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "G000597",
+"name": "Andrew R. Garbarino",
+"st": "NY",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "M000317",
+"name": "Nicole Malliotakis",
+"st": "NY",
+"party": "Republican",
+"d": 11
+},
+{
+"b": "T000486",
+"name": "Ritchie Torres",
+"st": "NY",
+"party": "Democratic",
+"d": 15
+},
+{
+"b": "B000740",
+"name": "Stephanie I. Bice",
+"st": "OK",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "B000668",
+"name": "Cliff Bentz",
+"st": "OR",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "M000194",
+"name": "Nancy Mace",
+"st": "SC",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "H001086",
+"name": "Diana Harshbarger",
+"st": "TN",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "F000246",
+"name": "Pat Fallon",
+"st": "TX",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "P000048",
+"name": "August Pfluger",
+"st": "TX",
+"party": "Republican",
+"d": 11
+},
+{
+"b": "J000304",
+"name": "Ronny Jackson",
+"st": "TX",
+"party": "Republican",
+"d": 13
+},
+{
+"b": "N000026",
+"name": "Troy E. Nehls",
+"st": "TX",
+"party": "Republican",
+"d": 22
+},
+{
+"b": "V000134",
+"name": "Beth Van Duyne",
+"st": "TX",
+"party": "Republican",
+"d": 24
+},
+{
+"b": "M001213",
+"name": "Blake D. Moore",
+"st": "UT",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "O000086",
+"name": "Burgess Owens",
+"st": "UT",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "S001159",
+"name": "Marilyn Strickland",
+"st": "WA",
+"party": "Democratic",
+"d": 10
+},
+{
+"b": "F000471",
+"name": "Scott Fitzgerald",
+"st": "WI",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "P000145",
+"name": "Alex Padilla",
+"st": "CA",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "O000174",
+"name": "Jon Ossoff",
+"st": "GA",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "W000790",
+"name": "Raphael G. Warnock",
+"st": "GA",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "T000478",
+"name": "Claudia Tenney",
+"st": "NY",
+"party": "Republican",
+"d": 24
+},
+{
+"b": "L000595",
+"name": "Julia Letlow",
+"st": "LA",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "C001125",
+"name": "Troy A. Carter",
+"st": "LA",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "S001218",
+"name": "Melanie A. Stansbury",
+"st": "NM",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "E000071",
+"name": "Jake Ellzey",
+"st": "TX",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "B001313",
+"name": "Shontel M. Brown",
+"st": "OH",
+"party": "Democratic",
+"d": 11
+},
+{
+"b": "C001126",
+"name": "Mike Carey",
+"st": "OH",
+"party": "Republican",
+"d": 15
+},
+{
+"b": "F000474",
+"name": "Mike Flood",
+"st": "NE",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "F000475",
+"name": "Brad Finstad",
+"st": "MN",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "R000579",
+"name": "Patrick Ryan",
+"st": "NY",
+"party": "Democratic",
+"d": 18
+},
+{
+"b": "Y000067",
+"name": "Rudy Yakym III",
+"st": "IN",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "Z000018",
+"name": "Ryan K. Zinke",
+"st": "MT",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "B001319",
+"name": "Katie Boyd Britt",
+"st": "AL",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "S001227",
+"name": "Eric Schmitt",
+"st": "MO",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "F000479",
+"name": "John Fetterman",
+"st": "PA",
+"party": "Democratic",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "S001220",
+"name": "Dale W. Strong",
+"st": "AL",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "C001132",
+"name": "Elijah Crane",
+"st": "AZ",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "C001133",
+"name": "Juan Ciscomani",
+"st": "AZ",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "K000401",
+"name": "Kevin Kiley",
+"st": "CA",
+"party": "Independent",
+"d": 3
+},
+{
+"b": "M001225",
+"name": "Kevin Mullin",
+"st": "CA",
+"party": "Democratic",
+"d": 15
+},
+{
+"b": "K000400",
+"name": "Sydney Kamlager-Dove",
+"st": "CA",
+"party": "Democratic",
+"d": 37
+},
+{
+"b": "G000598",
+"name": "Robert Garcia",
+"st": "CA",
+"party": "Democratic",
+"d": 42
+},
+{
+"b": "P000620",
+"name": "Brittany Pettersen",
+"st": "CO",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "B001314",
+"name": "Aaron Bean",
+"st": "FL",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "M001216",
+"name": "Cory Mills",
+"st": "FL",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "F000476",
+"name": "Maxwell Frost",
+"st": "FL",
+"party": "Democratic",
+"d": 10
+},
+{
+"b": "L000596",
+"name": "Anna Paulina Luna",
+"st": "FL",
+"party": "Republican",
+"d": 13
+},
+{
+"b": "L000597",
+"name": "Laurel M. Lee",
+"st": "FL",
+"party": "Republican",
+"d": 15
+},
+{
+"b": "M001217",
+"name": "Jared Moskowitz",
+"st": "FL",
+"party": "Democratic",
+"d": 23
+},
+{
+"b": "M001218",
+"name": "Richard McCormick",
+"st": "GA",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "C001129",
+"name": "Mike Collins",
+"st": "GA",
+"party": "Republican",
+"d": 10
+},
+{
+"b": "M001219",
+"name": "James C. Moylan",
+"st": "GU",
+"party": "Republican",
+"d": 0
+},
+{
+"b": "T000487",
+"name": "Jill N. Tokuda",
+"st": "HI",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "N000193",
+"name": "Zachary Nunn",
+"st": "IA",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "J000309",
+"name": "Jonathan L. Jackson",
+"st": "IL",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "R000617",
+"name": "Delia C. Ramirez",
+"st": "IL",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "B001315",
+"name": "Nikki Budzinski",
+"st": "IL",
+"party": "Democratic",
+"d": 13
+},
+{
+"b": "S001225",
+"name": "Eric Sorensen",
+"st": "IL",
+"party": "Democratic",
+"d": 17
+},
+{
+"b": "H001093",
+"name": "Erin Houchin",
+"st": "IN",
+"party": "Republican",
+"d": 9
+},
+{
+"b": "M001220",
+"name": "Morgan McGarvey",
+"st": "KY",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "I000058",
+"name": "Glenn Ivey",
+"st": "MD",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "S001221",
+"name": "Hillary J. Scholten",
+"st": "MI",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "J000307",
+"name": "John James",
+"st": "MI",
+"party": "Republican",
+"d": 10
+},
+{
+"b": "T000488",
+"name": "Shri Thanedar",
+"st": "MI",
+"party": "Democratic",
+"d": 13
+},
+{
+"b": "A000379",
+"name": "Mark Alford",
+"st": "MO",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "B001316",
+"name": "Eric Burlison",
+"st": "MO",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "E000235",
+"name": "Mike Ezell",
+"st": "MS",
+"party": "Republican",
+"d": 4
+},
+{
+"b": "D000230",
+"name": "Donald G. Davis",
+"st": "NC",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "F000477",
+"name": "Valerie P. Foushee",
+"st": "NC",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "E000246",
+"name": "Chuck Edwards",
+"st": "NC",
+"party": "Republican",
+"d": 11
+},
+{
+"b": "K000398",
+"name": "Thomas H. Kean, Jr.",
+"st": "NJ",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "M001226",
+"name": "Robert Menendez",
+"st": "NJ",
+"party": "Democratic",
+"d": 8
+},
+{
+"b": "V000136",
+"name": "Gabe Vasquez",
+"st": "NM",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "L000598",
+"name": "Nick LaLota",
+"st": "NY",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "G000599",
+"name": "Daniel S. Goldman",
+"st": "NY",
+"party": "Democratic",
+"d": 10
+},
+{
+"b": "L000599",
+"name": "Michael Lawler",
+"st": "NY",
+"party": "Republican",
+"d": 17
+},
+{
+"b": "L000600",
+"name": "Nicholas A. Langworthy",
+"st": "NY",
+"party": "Republican",
+"d": 23
+},
+{
+"b": "L000601",
+"name": "Greg Landsman",
+"st": "OH",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "M001222",
+"name": "Max L. Miller",
+"st": "OH",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "S001223",
+"name": "Emilia Strong Sykes",
+"st": "OH",
+"party": "Democratic",
+"d": 13
+},
+{
+"b": "B001317",
+"name": "Josh Brecheen",
+"st": "OK",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "H001094",
+"name": "Val T. Hoyle",
+"st": "OR",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "S001226",
+"name": "Andrea Salinas",
+"st": "OR",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "L000602",
+"name": "Summer L. Lee",
+"st": "PA",
+"party": "Democratic",
+"d": 12
+},
+{
+"b": "D000530",
+"name": "Christopher R. Deluzio",
+"st": "PA",
+"party": "Democratic",
+"d": 17
+},
+{
+"b": "M001223",
+"name": "Seth Magaziner",
+"st": "RI",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "F000478",
+"name": "Russell Fry",
+"st": "SC",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "O000175",
+"name": "Andrew Ogles",
+"st": "TN",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "M001224",
+"name": "Nathaniel Moran",
+"st": "TX",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "S001224",
+"name": "Keith Self",
+"st": "TX",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "L000603",
+"name": "Morgan Luttrell",
+"st": "TX",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "D000594",
+"name": "Monica De La Cruz",
+"st": "TX",
+"party": "Republican",
+"d": 15
+},
+{
+"b": "C001130",
+"name": "Jasmine Crockett",
+"st": "TX",
+"party": "Democratic",
+"d": 30
+},
+{
+"b": "C001131",
+"name": "Greg Casar",
+"st": "TX",
+"party": "Democratic",
+"d": 35
+},
+{
+"b": "H001095",
+"name": "Wesley Hunt",
+"st": "TX",
+"party": "Republican",
+"d": 38
+},
+{
+"b": "K000399",
+"name": "Jennifer A. Kiggans",
+"st": "VA",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "B001318",
+"name": "Becca Balint",
+"st": "VT",
+"party": "Democratic",
+"d": 0
+},
+{
+"b": "G000600",
+"name": "Marie Gluesenkamp Perez",
+"st": "WA",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "V000135",
+"name": "Derrick Van Orden",
+"st": "WI",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "H001096",
+"name": "Harriet M. Hageman",
+"st": "WY",
+"party": "Republican",
+"d": 0
+},
+{
+"b": "R000618",
+"name": "Pete Ricketts",
+"st": "NE",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "M001227",
+"name": "Jennifer L. McClellan",
+"st": "VA",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "A000380",
+"name": "Gabe Amo",
+"st": "RI",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "M001228",
+"name": "Celeste Maloy",
+"st": "UT",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "S001201",
+"name": "Thomas R. Suozzi",
+"st": "NY",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "K000402",
+"name": "Timothy M. Kennedy",
+"st": "NY",
+"party": "Democratic",
+"d": 26
+},
+{
+"b": "F000480",
+"name": "Vince Fong",
+"st": "CA",
+"party": "Republican",
+"d": 20
+},
+{
+"b": "R000619",
+"name": "Michael A. Rulli",
+"st": "OH",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "M001229",
+"name": "LaMonica McIver",
+"st": "NJ",
+"party": "Democratic",
+"d": 10
+},
+{
+"b": "W000829",
+"name": "Tony Wied",
+"st": "WI",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "F000110",
+"name": "Cleo Fields",
+"st": "LA",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "S001188",
+"name": "Marlin A. Stutzman",
+"st": "IN",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "C001123",
+"name": "Gilbert Ray Cisneros, Jr.",
+"st": "CA",
+"party": "Democratic",
+"d": 31
+},
+{
+"b": "A000382",
+"name": "Angela D. Alsobrooks",
+"st": "MD",
+"party": "Democratic",
+"d": "S",
+"v": "Nay"
+},
+{
+"b": "S001232",
+"name": "Tim Sheehy",
+"st": "MT",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "M001242",
+"name": "Bernie Moreno",
+"st": "OH",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "M001243",
+"name": "David McCormick",
+"st": "PA",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "B001323",
+"name": "Nicholas J. Begich III",
+"st": "AK",
+"party": "Republican",
+"d": 0
+},
+{
+"b": "F000481",
+"name": "Shomari Figures",
+"st": "AL",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "A000381",
+"name": "Yassamin Ansari",
+"st": "AZ",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "H001098",
+"name": "Abraham J. Hamadeh",
+"st": "AZ",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "S001231",
+"name": "Lateefah Simon",
+"st": "CA",
+"party": "Democratic",
+"d": 12
+},
+{
+"b": "G000605",
+"name": "Adam Gray",
+"st": "CA",
+"party": "Democratic",
+"d": 13
+},
+{
+"b": "L000607",
+"name": "Sam T. Liccardo",
+"st": "CA",
+"party": "Democratic",
+"d": 16
+},
+{
+"b": "W000830",
+"name": "George Whitesides",
+"st": "CA",
+"party": "Democratic",
+"d": 27
+},
+{
+"b": "R000620",
+"name": "Luz M. Rivas",
+"st": "CA",
+"party": "Democratic",
+"d": 29
+},
+{
+"b": "F000483",
+"name": "Laura Friedman",
+"st": "CA",
+"party": "Democratic",
+"d": 30
+},
+{
+"b": "T000491",
+"name": "Derek Tran",
+"st": "CA",
+"party": "Democratic",
+"d": 45
+},
+{
+"b": "M001241",
+"name": "Dave Min",
+"st": "CA",
+"party": "Democratic",
+"d": 47
+},
+{
+"b": "H001100",
+"name": "Jeff Hurd",
+"st": "CO",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "C001137",
+"name": "Jeff Crank",
+"st": "CO",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "E000300",
+"name": "Gabe Evans",
+"st": "CO",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "M001238",
+"name": "Sarah McBride",
+"st": "DE",
+"party": "Democratic",
+"d": 0
+},
+{
+"b": "H001099",
+"name": "Mike Haridopolos",
+"st": "FL",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "J000311",
+"name": "Brian Jack",
+"st": "GA",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "S001229",
+"name": "Jefferson Shreve",
+"st": "IN",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "M001233",
+"name": "Mark B. Messmer",
+"st": "IN",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "S001228",
+"name": "Derek Schmidt",
+"st": "KS",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "O000176",
+"name": "Johnny Olszewski, Jr.",
+"st": "MD",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "E000301",
+"name": "Sarah Elfreth",
+"st": "MD",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "M001232",
+"name": "April McClain Delaney",
+"st": "MD",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "B001321",
+"name": "Tom Barrett",
+"st": "MI",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "M001237",
+"name": "Kristen McDonald Rivet",
+"st": "MI",
+"party": "Democratic",
+"d": 8
+},
+{
+"b": "M001234",
+"name": "Kelly Morrison",
+"st": "MN",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "B001324",
+"name": "Wesley Bell",
+"st": "MO",
+"party": "Democratic",
+"d": 1
+},
+{
+"b": "O000177",
+"name": "Robert F. Onder, Jr.",
+"st": "MO",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "K000404",
+"name": "Kimberlyn King-Hinds",
+"st": "MP",
+"party": "Republican",
+"d": 0
+},
+{
+"b": "D000634",
+"name": "Troy Downing",
+"st": "MT",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "M001240",
+"name": "Addison P. McDowell",
+"st": "NC",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "H001102",
+"name": "Mark Harris",
+"st": "NC",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "H001101",
+"name": "Pat Harrigan",
+"st": "NC",
+"party": "Republican",
+"d": 10
+},
+{
+"b": "K000405",
+"name": "Brad Knott",
+"st": "NC",
+"party": "Republican",
+"d": 13
+},
+{
+"b": "M001236",
+"name": "Tim Moore",
+"st": "NC",
+"party": "Republican",
+"d": 14
+},
+{
+"b": "F000482",
+"name": "Julie Fedorchak",
+"st": "ND",
+"party": "Republican",
+"d": 0
+},
+{
+"b": "G000604",
+"name": "Maggie Goodlander",
+"st": "NH",
+"party": "Democratic",
+"d": 2
+},
+{
+"b": "C001136",
+"name": "Herbert C. Conaway, Jr.",
+"st": "NJ",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "P000621",
+"name": "Nellie Pou",
+"st": "NJ",
+"party": "Democratic",
+"d": 9
+},
+{
+"b": "G000602",
+"name": "Laura Gillen",
+"st": "NY",
+"party": "Democratic",
+"d": 4
+},
+{
+"b": "L000606",
+"name": "George Latimer",
+"st": "NY",
+"party": "Democratic",
+"d": 16
+},
+{
+"b": "R000622",
+"name": "Josh Riley",
+"st": "NY",
+"party": "Democratic",
+"d": 19
+},
+{
+"b": "M001231",
+"name": "John W. Mannion",
+"st": "NY",
+"party": "Democratic",
+"d": 22
+},
+{
+"b": "T000490",
+"name": "David J. Taylor",
+"st": "OH",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "D000635",
+"name": "Maxine Dexter",
+"st": "OR",
+"party": "Democratic",
+"d": 3
+},
+{
+"b": "B001326",
+"name": "Janelle S. Bynum",
+"st": "OR",
+"party": "Democratic",
+"d": 5
+},
+{
+"b": "M001230",
+"name": "Ryan Mackenzie",
+"st": "PA",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "B001327",
+"name": "Robert P. Bresnahan, Jr.",
+"st": "PA",
+"party": "Republican",
+"d": 8
+},
+{
+"b": "H001103",
+"name": "Pablo Jos\u00e9 Hern\u00e1ndez",
+"st": "PR",
+"party": "Democratic",
+"d": 0
+},
+{
+"b": "B001325",
+"name": "Sheri Biggs",
+"st": "SC",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "G000601",
+"name": "Craig A. Goldman",
+"st": "TX",
+"party": "Republican",
+"d": 12
+},
+{
+"b": "G000603",
+"name": "Brandon Gill",
+"st": "TX",
+"party": "Republican",
+"d": 26
+},
+{
+"b": "J000310",
+"name": "Julie Johnson",
+"st": "TX",
+"party": "Democratic",
+"d": 32
+},
+{
+"b": "K000403",
+"name": "Mike Kennedy",
+"st": "UT",
+"party": "Republican",
+"d": 3
+},
+{
+"b": "M001239",
+"name": "John J. McGuire III",
+"st": "VA",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "V000138",
+"name": "Eugene Simon Vindman",
+"st": "VA",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "S001230",
+"name": "Suhas Subramanyam",
+"st": "VA",
+"party": "Democratic",
+"d": 10
+},
+{
+"b": "B001322",
+"name": "Michael Baumgartner",
+"st": "WA",
+"party": "Republican",
+"d": 5
+},
+{
+"b": "R000621",
+"name": "Emily Randall",
+"st": "WA",
+"party": "Democratic",
+"d": 6
+},
+{
+"b": "M001235",
+"name": "Riley M. Moore",
+"st": "WV",
+"party": "Republican",
+"d": 2
+},
+{
+"b": "J000312",
+"name": "James C. Justice",
+"st": "WV",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "H001104",
+"name": "Jon Husted",
+"st": "OH",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "M001244",
+"name": "Ashley Moody",
+"st": "FL",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "P000622",
+"name": "Jimmy Patronis",
+"st": "FL",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "F000484",
+"name": "Randy Fine",
+"st": "FL",
+"party": "Republican",
+"d": 6
+},
+{
+"b": "W000831",
+"name": "James R. Walkinshaw",
+"st": "VA",
+"party": "Democratic",
+"d": 11
+},
+{
+"b": "G000606",
+"name": "Adelita S. Grijalva",
+"st": "AZ",
+"party": "Democratic",
+"d": 7
+},
+{
+"b": "V000139",
+"name": "Matt Van Epps",
+"st": "TN",
+"party": "Republican",
+"d": 7
+},
+{
+"b": "M001245",
+"name": "Christian D. Menefee",
+"st": "TX",
+"party": "Democratic",
+"d": 18
+},
+{
+"b": "A000383",
+"name": "Alan Armstrong",
+"st": "OK",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "F000485",
+"name": "Clay Fuller",
+"st": "GA",
+"party": "Republican",
+"d": 14
+},
+{
+"b": "M001246",
+"name": "Analilia Mejia",
+"st": "NJ",
+"party": "Democratic",
+"d": 11
+},
+{
+"b": "G000607",
+"name": "James Gallagher",
+"st": "CA",
+"party": "Republican",
+"d": 1
+},
+{
+"b": "G000608",
+"name": "Darline Graham",
+"st": "SC",
+"party": "Republican",
+"d": "S",
+"v": "Yea"
+},
+{
+"b": "B001328",
+"name": "Everton Blair Jr.",
+"st": "GA",
+"party": "Democratic",
+"d": 13
+},
+{
+"b": "W000832",
+"name": "Aisha Wahab",
+"st": "CA",
+"party": "Democratic",
+"d": 14
+}
+]

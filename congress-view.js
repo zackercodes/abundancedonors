@@ -58,11 +58,13 @@
     }
     return {R: 4, rOut: maxR, seats: []};
   };
+  // The House roll call on the bill, once there is one (build-house-vote.py); null until then.
+  const HR = typeof HOUSE_ROLL !== 'undefined' ? HOUSE_ROLL : null;
   const drawD = () => {
     POP.close(); svg.selectAll('*').remove();
     const {st, set, arc, mid} = scope(), v = state.view, n = (p) => set.filter((m) => m.pos === p).length,
       // The threshold to pass the House: a majority of the members who can vote. Delegates from DC and the territories cannot; vacant seats are not in the list.
-      voters = v === 'house' ? set.filter((m) => !NOVOTE.has(m.st)) : [], voting = voters.length, need = Math.floor(voting / 2) + 1, nr = set.filter((m) => m.nr).length, dk = (k) => v === 'senate' ? k + ' did not vote' : k + " don't know" + (nr ? ' (' + nr + ' not yet researched)' : '');
+      voters = v === 'house' ? set.filter((m) => !NOVOTE.has(m.st)) : [], voting = voters.length, need = Math.floor(voting / 2) + 1, nr = set.filter((m) => m.nr).length, dk = (k) => v === 'senate' || (v === 'house' && HR) ? k + ' did not vote' : k + " don't know" + (nr ? ' (' + nr + ' not yet researched)' : '');
     for (const b of filt.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.v === v));
     // Full House shows only the members for and against; one button adds the members with no known position.
     const nUnk = v === 'house' ? set.filter((m) => m.pos === "Don't know").length : 0;
@@ -72,7 +74,7 @@
     verdictEl.textContent = v === 'ca' ? 'One face per California member, grouped by position, with the two senators first and tagged. A position counts only if the member cast a recorded vote or said it publicly. As of November 27, 2026. Click a face for the evidence behind the call.'
       : v === 'senate' ? 'One face per senator, placed by the vote on final passage: Senate Roll Call 270 on November 19, 2026, which passed 62 to 33 with 5 not voting. Click a face for the record.'
       : v === 'house' ? ''
-      : 'One face per member from ' + stName(st) + '. Senators are placed by their vote on final passage (Senate Roll Call 270, November 19, 2026). The House has not voted. House members found on record for the bill are placed; the rest have not been researched one by one and are shown as "don\'t know".';
+      : 'One face per member from ' + stName(st) + '. Senators are placed by their vote on final passage (Senate Roll Call 270, November 19, 2026). ' + (HR ? 'House members are placed by their vote: House Roll Call ' + HR.roll + ', ' + HR.date + ' (' + HR.question + ', ' + HR.result.toLowerCase() + ').' : 'The House has not voted. House members found on record for the bill are placed; the rest have not been researched one by one and are shown as "don\'t know".');
     svg.attr('aria-label', set.length + ' portraits, one per member, ringed by position');
     // A state view also uses the stacked grid on a tablet: the three-column layout scaled down to that width makes the names too small.
     const phone = PHONE() || (!!st && window.innerWidth < 900); let R, pts, labels = [], VW, VH, more = null, capW = 104, bar = null;

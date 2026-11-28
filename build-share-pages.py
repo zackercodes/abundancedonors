@@ -37,10 +37,10 @@ def members():
     vote = {'Yea': 'Supports', 'Nay': 'Opposes'}
     out = []
     for m in deleg:
-        out.append(dict(b=m.get('b') or m.get('img'), img=m.get('img'), name=m['name'], st='CA', d=m['d'], party=m.get('party', ''), pos=m['pos'] if m['pos'] in COL else "Don't know"))
+        out.append(dict(b=m.get('b') or m.get('img'), img=m.get('img'), name=m['name'], st='CA', d=m['d'], party=m.get('party', ''), pos=m['pos'] if m['pos'] in COL else "Don't know", voted=m.get('voted')))
     for m in congress:
         pos = vote.get(m.get('v'), "Don't know") if m['d'] == 'S' else m.get('pos', "Don't know")
-        out.append(dict(b=m.get('b') or m.get('img'), img=m.get('img'), name=m['name'], st=m['st'], d=m['d'], party=m.get('party', ''), pos=pos))
+        out.append(dict(b=m.get('b') or m.get('img'), img=m.get('img'), name=m['name'], st=m['st'], d=m['d'], party=m.get('party', ''), pos=pos, voted=m.get('voted')))
     return out, names
 
 
@@ -63,13 +63,17 @@ def face(m, D):
 def role(m): return 'Sen.' if m['d'] == 'S' else ('Del.' if m['st'] in ('AS', 'DC', 'GU', 'MP', 'VI') else 'Res. Comm.' if m['st'] == 'PR' else 'Rep.')
 def seat(m, names): return 'Senate, ' + names.get(m['st'], m['st']) if m['d'] == 'S' else m['st'] + '-' + ('AL' if int(m['d']) == 0 else str(m['d']).zfill(2))
 def stance(m):
-    if m['pos'] == 'Supports': return 'voted for BAAJA' if m['d'] == 'S' else 'is for BAAJA'
-    if m['pos'] == 'Opposes': return 'voted against BAAJA' if m['d'] == 'S' else 'is against BAAJA'
+    voted = m['d'] == 'S' or m.get('voted') in ('Yea', 'Nay', 'Aye', 'No')
+    if m['pos'] == 'Supports': return 'voted for BAAJA' if voted else 'is for BAAJA'
+    if m['pos'] == 'Opposes': return 'voted against BAAJA' if voted else 'is against BAAJA'
     return 'has not said'
 def poss(name): return name + ("'" if name.endswith('s') else "'s")
 def tally(ms): return [sum(1 for m in ms if m['pos'] == p) for p in ('Supports', 'Opposes', "Don't know")]
 def tally_text(ms):
-    f, a, n = tally(ms); return '%d for, %d against, %d %s said' % (f, a, n, "hasn't" if n == 1 else "haven't")
+    f, a, n = tally(ms)
+    # After the House vote every member has a recorded vote or did not vote, so "haven't said" no longer fits.
+    if any(m.get('voted') for m in ms): return '%d for, %d against, %d did not vote' % (f, a, n)
+    return '%d for, %d against, %d %s said' % (f, a, n, "hasn't" if n == 1 else "haven't")
 
 
 def footer(d, path):
@@ -93,7 +97,8 @@ def state_card(st, name, ms, out):
         fn = font(30, M); d.text((x + 34 * S, 58 * S + D / 2 - 18 * S), '+%d more' % (len(ms) - len(show)), font=fn, fill=MUTED)
     head = name + ' on BAAJA'; d.text((64 * S, 214 * S), head, font=fit(d, head, 84, W - 128 * S), fill=INK)
     f_, a_, n_ = tally(ms); x = 64 * S; fn = font(52)
-    for txt, col in (('%d for' % f_, COL['Supports']), ('%d against' % a_, COL['Opposes']), ('%d %s said' % (n_, "hasn't" if n_ == 1 else "haven't"), MUTED)):
+    gone = 'did not vote' if any(m.get('voted') for m in ms) else ("hasn't said" if n_ == 1 else "haven't said")
+    for txt, col in (('%d for' % f_, COL['Supports']), ('%d against' % a_, COL['Opposes']), ('%d %s' % (n_, gone), MUTED)):
         d.text((x, 336 * S), txt, font=fn, fill=col); x += d.textlength(txt, font=fn) + 40 * S
     footer(d, '/' + st.lower())
     im.resize((1200, 630), Image.LANCZOS).save(out, quality=86, optimize=True, progressive=True)

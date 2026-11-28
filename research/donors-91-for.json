@@ -1,0 +1,829 @@
+{
+ "generated": "2026-11-28",
+ "method": "Funders' own IRS filings; amounts are 2021-2025 totals.",
+ "groups": [
+  {
+   "group": "Advanced Energy United",
+   "notes": "A clean-energy trade association family: Advanced Energy United (c6) runs on member dues and subscriptions; its c3 (Advanced Energy Institute) and c4 (Advanced Energy Works, now Counterspark Inc) take grants. Every gift below is read from the funder's own IRS filing. The biggest money comes through regranters and pass-throughs: the Energy Foundation, Arabella's Sixteen Thirty Fund (c4) and New Venture Fund (c3), and Multiplier. Sergey Brin's foundation gave $6.0M to the c3 in 2023-2024 for 'energy initiatives'. AEU itself does not publish member companies with amounts. Not listed: AEU's own $750,000 'program support' grant to Counterspark in 2024 (related-party). Below the top eight: Barr Foundation, $320K, 2021-2024.",
+   "donors": [
+    {
+     "name": "Energy Foundation (United States Energy Foundation)",
+     "type": "foundation",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 9363288,
+     "amount_text": "$9.36M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To Advanced Energy Institute (c3). By year: 2021 $2.06M, 2022 $2.45M, 2023 $2.88M, 2024 $1.97M. Stated purpose: \"TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.\" (other years: \"TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.\"; \"TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. GENERAL OPERATING SUPPOR\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Sixteen Thirty Fund",
+     "type": "other",
+     "city": "Washington",
+     "state": "DC",
+     "amount": 8990000,
+     "amount_text": "$8.99M over 2022-2024",
+     "years": "2022-2024",
+     "what": "To Advanced Energy United (c6); Advanced Energy Works / Counterspark (c4). By year: 2022 $550K, 2023 $2.53M, 2024 $5.91M. Stated purpose: \"ENVIRONMENTAL PROGRAMS\". Pass-through: Arabella-managed 501(c)(4) fiscal sponsor; regrants money from undisclosed donors Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/264486735/202533159349305888/full",
+     "confidence": "high"
+    },
+    {
+     "name": "New Venture Fund",
+     "type": "other",
+     "city": "Washington",
+     "state": "DC",
+     "amount": 6500000,
+     "amount_text": "$6.50M over 2023-2024",
+     "years": "2023-2024",
+     "what": "To Advanced Energy Institute (c3). By year: 2023 $3.00M, 2024 $3.50M. Stated purpose: \"CONSERVATION AND CLIMATE\". Pass-through: Arabella-managed 501(c)(3) fiscal sponsor; regrants money from undisclosed donors Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/205806345/202513159349305596/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Sergey Brin Family Foundation",
+     "type": "foundation",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 6027360,
+     "amount_text": "$6.03M over 2023-2024",
+     "years": "2023-2024",
+     "what": "To Advanced Energy Institute (c3). By year: 2023 $2.50M, 2024 $3.53M. Stated purpose: \"CLEAN ENERGY INITIATIVES\" (other years: \"ENERGY INITIATIVES\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Heising-Simons Foundation",
+     "type": "foundation",
+     "city": "Los Altos",
+     "state": "CA",
+     "amount": 3000000,
+     "amount_text": "$3.00M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To Advanced Energy Institute (c3); Advanced Energy Works / Counterspark (c4). By year: 2021 $500K, 2022 $800K, 2023 $800K, 2024 $900K. Stated purpose: \"TO ADVANCE WHOLESALE POWER MARKET REFORM, TRANSMISSION EXPANSION ($300,000) AND UTILITY REGULATORY REFORM ($200,000)\" (other years: \"TO ADVANCE WHOLESALE POWER MARKET REFORM, TRANSMISSION EXPANSION, AND UTILITY REGULATORY R\"; \"TO REFORM WHOLESALE POWER MARKETS, EXPAND TRANSMISSION, AND ENGAGE IN UTILITY PLANNING IN \")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/260799587/202543219349106499/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Energy Action Fund",
+     "type": "other",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 1514000,
+     "amount_text": "$1.51M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To Advanced Energy Works / Counterspark (c4). By year: 2021 $159K, 2022 $200K, 2023 $460K, 2024 $695K. Stated purpose: \"TO SUPPORT CLEAN ENERGY POLICY ADVANCEMENT IN THE STATES.\" (other years: \"TO SUPPORT CLEAN ENERGY POLICY ADVANCEMENT IN THE STATES. GENERAL OPERATING SUPPORT.\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/263390444/202533099349303248/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Multiplier",
+     "type": "other",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 1350000,
+     "amount_text": "$1.35M over 2023-2024",
+     "years": "2023-2024",
+     "what": "To Advanced Energy Institute (c3). By year: 2023 $750K, 2024 $600K. Stated purpose: \"TRANSMISSION SOLUTIONS FOR A CLEAN ENERGY FUTURE\". Pass-through: 501(c)(3) fiscal sponsor; the grants come from its sponsored project \"Transmission solutions for a clean energy future\", whose donors are not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/912166435/202523099349301702/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Breakthrough Energy Action",
+     "type": "other",
+     "city": "Kirkland",
+     "state": "WA",
+     "amount": 1250000,
+     "amount_text": "$1.25M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To Advanced Energy Works / Counterspark (c4). By year: FY2021 (07/2021-12/2021) $100K, 2022 $750K, 2024 $400K. Stated purpose: \"Federal Clean Energy Investments\" (other years: \"TRANSMISSION STATE ENGAGEMENT\"; \"POLICY DEVELOPMENT\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202523219349317202/full",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "group": "Corporate Energy Buyers Association",
+   "notes": "A trade association of large corporate energy buyers, funded mainly by membership ($6.9M of $12.1M in 2024); it does not publish members with amounts. Grants below go to CEBA (c6) or to its controlled c3, the CE Buyers Institute. Breakthrough Energy's two arms are the largest documented givers; donor-advised money (National Philanthropic Trust, Fidelity, Schwab) showed up in 2025. Below the top eight: Action Now (Arnold Ventures' c4) $750K (2022-2024, general operating support), Schwab Charitable $435K (2025), Energy Action Fund $200K (2024), American Online Giving Foundation $100K (2025). Breakthrough Energy Foundation's 2021 filing lists CEBA as a 501(c)(3); it is a c6.",
+   "donors": [
+    {
+     "name": "Breakthrough Energy Foundation",
+     "type": "foundation",
+     "city": "Kirkland",
+     "state": "WA",
+     "amount": 4010275,
+     "amount_text": "$4.01M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To CEBA (c6); CEBI (c3 controlled by CEBA). By year: FY2021 (07/2021-12/2021) $2.66M, 2023 $1.00M, 2024 $350K. Stated purpose: \"Industrial Innovation/Clean Procurement\" (other years: \"POLICY IMPLEMENTATION\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202543219349316849/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Breakthrough Energy Action",
+     "type": "other",
+     "city": "Kirkland",
+     "state": "WA",
+     "amount": 2600275,
+     "amount_text": "$2.60M over 2022-2024",
+     "years": "2022-2024",
+     "what": "To CEBA (c6). By year: 2022 $1.10M, 2023 $1.20M, 2024 $300K. Stated purpose: \"General operating support\" (other years: \"POLICY IMPLEMENTATION\"; \"POLICY DEVELOPMENT\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202523219349317202/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Energy Foundation (United States Energy Foundation)",
+     "type": "foundation",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 1830000,
+     "amount_text": "$1.83M over 2022-2024",
+     "years": "2022-2024",
+     "what": "To CEBA (c6). By year: 2022 $425K, 2023 $590K, 2024 $815K. Stated purpose: \"TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.\" (other years: \"TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+     "confidence": "high"
+    },
+    {
+     "name": "National Philanthropic Trust",
+     "type": "donor-advised fund",
+     "city": "Conshohocken",
+     "state": "PA",
+     "amount": 1804549,
+     "amount_text": "$1.80M",
+     "years": "2025",
+     "what": "To CEBI (c3 controlled by CEBA). By year: FY2025 (07/2024-06/2025) $1.80M. Stated purpose: \"ENVIRONMENT, ANIMALS\". Pass-through: donor-advised fund sponsor; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/237825575/202601289349302480/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Multiplier",
+     "type": "other",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 1300000,
+     "amount_text": "$1.30M",
+     "years": "2024",
+     "what": "To CEBI (c3 controlled by CEBA). By year: 2024 $1.30M. Stated purpose: \"TRANSMISSION SOLUTIONS FOR A CLEAN ENERGY FUTURE\". Pass-through: 501(c)(3) fiscal sponsor; the grants come from its sponsored project \"Transmission solutions for a clean energy future\", whose donors are not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/912166435/202523099349301702/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Fidelity Charitable",
+     "type": "donor-advised fund",
+     "city": "Boston",
+     "state": "MA",
+     "amount": 1250000,
+     "amount_text": "$1.25M",
+     "years": "2025",
+     "what": "To CEBI (c3 controlled by CEBA). By year: FY2025 (07/2024-06/2025) $1.25M. Stated purpose: \"For grant recipient's exempt purposes\". Pass-through: donor-advised fund sponsor (legal name Fidelity Investments Charitable Gift Fund); underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/110303001/202622879349301322/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Sixteen Thirty Fund",
+     "type": "other",
+     "city": "Washington",
+     "state": "DC",
+     "amount": 1025000,
+     "amount_text": "$1.02M over 2023-2024",
+     "years": "2023-2024",
+     "what": "To CEBA (c6). By year: 2023 $425K, 2024 $600K. Stated purpose: \"ENVIRONMENTAL PROGRAMS\" (other years: \"CIVIL RIGHTS, SOCIAL ACTION, ADVOCACY\"). Pass-through: Arabella-managed 501(c)(4) fiscal sponsor; regrants money from undisclosed donors Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/264486735/202533159349305888/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Tides Foundation",
+     "type": "donor-advised fund",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 1000000,
+     "amount_text": "$1.00M",
+     "years": "2022",
+     "what": "To CEBI (c3 controlled by CEBA). By year: 2022 $1.00M. Stated purpose: \"SUSTAINABLE ENVIRONMENT\". Pass-through: public charity that runs donor-advised funds and regrants; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/510198509/202333189349300213/full",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "group": "American Council on Renewable Energy",
+   "notes": "A 501(c)(3) renewable-energy membership group: member dues ($1.3M) and conferences ($0.8M) sit alongside $7.0M of contributions in 2024. It does not publish members with amounts. Multiplier (a fiscal sponsor whose grants came from its 'Transmission solutions for a clean energy future' project, donors unnamed) is the largest documented source; Breakthrough Energy Action's $2.5M in 2022 was for the Macro Grid Initiative. Only six funders were found in the filings checked.",
+   "donors": [
+    {
+     "name": "Multiplier",
+     "type": "other",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 4798663,
+     "amount_text": "$4.80M over 2023-2024",
+     "years": "2023-2024",
+     "what": "To ACORE (c3). By year: 2023 $2.41M, 2024 $2.39M. Stated purpose: \"TRANSMISSION SOLUTIONS FOR A CLEAN ENERGY FUTURE\". Pass-through: 501(c)(3) fiscal sponsor; the grants come from its sponsored project \"Transmission solutions for a clean energy future\", whose donors are not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/912166435/202523099349301702/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Breakthrough Energy Action",
+     "type": "other",
+     "city": "Kirkland",
+     "state": "WA",
+     "amount": 2585000,
+     "amount_text": "$2.58M over 2021-2022",
+     "years": "2021-2022",
+     "what": "To ACORE (c3). By year: FY2021 (07/2021-12/2021) $85K, 2022 $2.50M. Stated purpose: \"Renewable Energy Communications\" (other years: \"SUPPORT FOR MACRO GRID INITIATIVE (MGI)\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202303199349324285/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Energy Foundation (United States Energy Foundation)",
+     "type": "foundation",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 1488000,
+     "amount_text": "$1.49M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To ACORE (c3). By year: 2021 $563K, 2022 $375K, 2023 $325K, 2024 $225K. Stated purpose: \"TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Breakthrough Energy Foundation",
+     "type": "foundation",
+     "city": "Kirkland",
+     "state": "WA",
+     "amount": 450000,
+     "amount_text": "$450K over 2023-2024",
+     "years": "2023-2024",
+     "what": "To ACORE (c3). By year: 2023 $225K, 2024 $225K. Stated purpose: \"POLICY IMPLEMENTATION\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202543219349316849/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Heising-Simons Foundation",
+     "type": "foundation",
+     "city": "Los Altos",
+     "state": "CA",
+     "amount": 350000,
+     "amount_text": "$350K",
+     "years": "2021",
+     "what": "To ACORE (c3). By year: 2021 $350K. Stated purpose: \"TO ADVANCE FEDERAL CLEAN ENERGY POLICY\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/260799587/202243139349101934/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Fidelity Charitable",
+     "type": "donor-advised fund",
+     "city": "Boston",
+     "state": "MA",
+     "amount": 10000,
+     "amount_text": "$10K",
+     "years": "2022",
+     "what": "To ACORE (c3). By year: FY2022 (07/2021-06/2022) $10K. Stated purpose: \"For grant recipient's exempt purposes\". Pass-through: donor-advised fund sponsor (legal name Fidelity Investments Charitable Gift Fund); underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/110303001/202430459349302913/full",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "group": "C3 Solutions",
+   "notes": "A small conservative climate group (c3) with a tiny c4 arm. Breakthrough Energy Foundation is the largest documented funder; much of the rest arrives through donor-advised funds (Schwab, National Philanthropic Trust, DonorsTrust, SVCF) whose donors are not named. The c4's entire 2021-2023 revenue came from Breakthrough Energy Action and the Energy Action Fund. Mott also awarded $250,000 for 2025-2026 (Mott grants database, not yet in a filing).",
+   "donors": [
+    {
+     "name": "Breakthrough Energy Foundation",
+     "type": "foundation",
+     "city": "Kirkland",
+     "state": "WA",
+     "amount": 1200000,
+     "amount_text": "$1.20M over 2022-2024",
+     "years": "2022-2024",
+     "what": "To C3 (c3). By year: 2022 $450K, 2023 $400K, 2024 $350K. Stated purpose: \"Clean Energy Communications\" (other years: \"POLICY IMPLEMENTATION\"; \"POLICY DEVELOPMENT\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202543219349316849/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Schwab Charitable (DAFgiving360)",
+     "type": "donor-advised fund",
+     "city": "Lone Tree",
+     "state": "CO",
+     "amount": 711000,
+     "amount_text": "$711K over 2021-2025",
+     "years": "2021-2025",
+     "what": "To C3 (c3). By year: FY2021 (07/2020-06/2021) $225K, FY2022 (07/2021-06/2022) $90K, FY2023 (07/2022-06/2023) $201K, FY2024 (07/2023-06/2024) $135K, FY2025 (07/2024-06/2025) $60K. Stated purpose: \"ENVIRONMENTAL AND ANIMALS\". Pass-through: donor-advised fund sponsor; files as Schwab Charitable Fund, renamed Donor Advised Charitable Giving, Inc.; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/311640316/202611199349300601/full",
+     "confidence": "high"
+    },
+    {
+     "name": "National Philanthropic Trust",
+     "type": "donor-advised fund",
+     "city": "Conshohocken",
+     "state": "PA",
+     "amount": 400000,
+     "amount_text": "$400K over 2022-2023",
+     "years": "2022-2023",
+     "what": "To C3 (c3). By year: FY2022 (07/2021-06/2022) $300K, FY2023 (07/2022-06/2023) $100K. Stated purpose: \"ENVIRONMENT, ANIMALS\". Pass-through: donor-advised fund sponsor; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/237825575/202431429349301368/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Charles Stewart Mott Foundation",
+     "type": "foundation",
+     "city": "Flint",
+     "state": "MI",
+     "amount": 225000,
+     "amount_text": "$225K over 2023-2024",
+     "years": "2023-2024",
+     "what": "To C3 (c3). By year: 2023 $125K, 2024 $100K. Stated purpose: \"To advance durable policy solutions based on free-market principles in the areas of energy security, technological innovation and environmental stewardship.\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/381211227/202513179349100631/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Breakthrough Energy Action",
+     "type": "other",
+     "city": "Kirkland",
+     "state": "WA",
+     "amount": 200000,
+     "amount_text": "$200K over 2021-2023",
+     "years": "2021-2023",
+     "what": "To C3 Solutions Action (c4). By year: FY2021 (07/2021-12/2021) $100K, 2022 $50K, 2023 $50K. Stated purpose: \"General Operating Support\" (other years: \"US CLEAN ENERGY INNOVATION POLICIES\"; \"POLICY IMPLEMENTATION\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Energy Action Fund",
+     "type": "other",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 100000,
+     "amount_text": "$100K",
+     "years": "2023",
+     "what": "To C3 Solutions Action (c4). By year: 2023 $100K. Stated purpose: \"TO SUPPORT CLEAN ENERGY POLICY ADVANCEMENT IN THE STATES.\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/263390444/202413189349301936/full",
+     "confidence": "high"
+    },
+    {
+     "name": "DonorsTrust",
+     "type": "donor-advised fund",
+     "city": "Alexandria",
+     "state": "VA",
+     "amount": 80000,
+     "amount_text": "$80K over 2023-2024",
+     "years": "2023-2024",
+     "what": "To C3 (c3). By year: 2023 $40K, 2024 $40K. Stated purpose: \"for general operations\". Pass-through: donor-advised fund sponsor; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/522166327/202513179349312256/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Silicon Valley Community Foundation",
+     "type": "donor-advised fund",
+     "city": "Mountain View",
+     "state": "CA",
+     "amount": 25000,
+     "amount_text": "$25K",
+     "years": "2022",
+     "what": "To C3 (c3). By year: 2022 $25K. Stated purpose: \"Environment\". Pass-through: community foundation; these are donor-advised grants, underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/205205488/202333189349318948/full",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "group": "Nuclear Innovation Alliance",
+   "notes": "A small nuclear-policy think tank (c3). Its website says only that it is funded by grants and philanthropic donations and names no funders. Documented gifts: Breakthrough Energy Foundation, Hewlett (part of a $300,000 two-year award made Sept 2024) and donor-advised funds (Fidelity, Vanguard, Schwab), whose donors are not named. The Pritzker Innovation Fund lists NIA as a partner without an amount (not counted). Only five funders were found.",
+   "donors": [
+    {
+     "name": "Breakthrough Energy Foundation",
+     "type": "foundation",
+     "city": "Kirkland",
+     "state": "WA",
+     "amount": 950000,
+     "amount_text": "$950K over 2022-2024",
+     "years": "2022-2024",
+     "what": "To NIA (c3). By year: 2022 $300K, 2023 $350K, 2024 $300K. Stated purpose: \"ADVANCED NUCLEAR ENERGY POLICY\" (other years: \"POLICY DEVELOPMENT\"; \"POLICY IMPLEMENTATION\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202543219349316849/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Fidelity Charitable",
+     "type": "donor-advised fund",
+     "city": "Boston",
+     "state": "MA",
+     "amount": 946000,
+     "amount_text": "$946K over 2021-2024",
+     "years": "2021-2024",
+     "what": "To NIA (c3). By year: FY2021 (07/2020-06/2021) $45K, FY2023 (07/2022-06/2023) $450K, FY2024 (07/2023-06/2024) $451K. Stated purpose: \"For grant recipient's exempt purposes\". Pass-through: donor-advised fund sponsor (legal name Fidelity Investments Charitable Gift Fund); underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/110303001/202521349349310887/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Vanguard Charitable",
+     "type": "donor-advised fund",
+     "city": "Malvern",
+     "state": "PA",
+     "amount": 555682,
+     "amount_text": "$556K over 2021-2025",
+     "years": "2021-2025",
+     "what": "To NIA (c3). By year: FY2021 (07/2020-06/2021) $146K, FY2022 (07/2021-06/2022) $10K, FY2024 (07/2023-06/2024) $150K, FY2025 (07/2024-06/2025) $250K. Stated purpose: \"FOR RECIPIENT'S EXEMPT PURPOSE\" (other years: \"For recipient's exempt purpose\"). Pass-through: donor-advised fund sponsor; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/232888152/202621329349306657/full",
+     "confidence": "high"
+    },
+    {
+     "name": "William and Flora Hewlett Foundation",
+     "type": "foundation",
+     "city": "Menlo Park",
+     "state": "CA",
+     "amount": 150000,
+     "amount_text": "$150K",
+     "years": "2024",
+     "what": "To NIA (c3). By year: 2024 $150K. Stated purpose: \"FOR GENERAL OPERATING SUPPORT\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/941655673/202523189349102727/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Schwab Charitable (DAFgiving360)",
+     "type": "donor-advised fund",
+     "city": "Lone Tree",
+     "state": "CO",
+     "amount": 135900,
+     "amount_text": "$136K over 2022-2025",
+     "years": "2022-2025",
+     "what": "To NIA (c3). By year: FY2022 (07/2021-06/2022) $50K, FY2023 (07/2022-06/2023) $50K, FY2024 (07/2023-06/2024) $15K, FY2025 (07/2024-06/2025) $20K. Stated purpose: \"EDUCATION\". Pass-through: donor-advised fund sponsor; files as Schwab Charitable Fund, renamed Donor Advised Charitable Giving, Inc.; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/311640316/202611199349300601/full",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "group": "Club for Growth",
+   "notes": "Club for Growth (c4) does not disclose its donors and its website names none. The only gifts found in other groups' filings to the c4 itself are from the Concord Fund, a c4 that also hides its donors. The other rows went to the sister Club for Growth Foundation (c3), mostly through donor-advised funds and the 85 Fund. Its super PACs (Club for Growth Action and others) report donors to the FEC; those are separate committees and were not researched here. Own statement on the bill: yes, Nov 20, 2026.",
+   "donors": [
+    {
+     "name": "The 85 Fund",
+     "type": "foundation",
+     "city": "Fort Worth",
+     "state": "TX",
+     "amount": 3250000,
+     "amount_text": "$3.25M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To Club for Growth Foundation (c3 sister). By year: 2021 $250K, 2023 $1.50M, 2024 $1.50M. Stated purpose: \"General Support\". Pass-through: 501(c)(3) public charity that regrants money from undisclosed donors Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/202466871/202533219349303288/full",
+     "confidence": "high"
+    },
+    {
+     "name": "DonorsTrust",
+     "type": "donor-advised fund",
+     "city": "Alexandria",
+     "state": "VA",
+     "amount": 2958000,
+     "amount_text": "$2.96M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To Club for Growth Foundation (c3 sister). By year: 2021 $400K, 2022 $2.15M, 2023 $250K, 2024 $158K. Stated purpose: \"for general operations\". Pass-through: donor-advised fund sponsor; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/522166327/202513179349312256/full",
+     "confidence": "high"
+    },
+    {
+     "name": "The Concord Fund",
+     "type": "other",
+     "city": "Vienna",
+     "state": "VA",
+     "amount": 2650000,
+     "amount_text": "$2.65M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To Club for Growth (c4). By year: FY2021 (07/2020-06/2021) $1.10M, FY2022 (07/2021-06/2022) $300K, FY2023 (07/2022-06/2023) $250K, FY2024 (07/2023-06/2024) $1.00M. Stated purpose: \"General Operating\". Pass-through: 501(c)(4) (also known as Judicial Crisis Network) that does not disclose its own donors Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/202303252/202541359349307549/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Schwab Charitable (DAFgiving360)",
+     "type": "donor-advised fund",
+     "city": "Lone Tree",
+     "state": "CO",
+     "amount": 613400,
+     "amount_text": "$613K over 2021-2024",
+     "years": "2021-2024",
+     "what": "To Club for Growth Foundation (c3 sister). By year: FY2021 (07/2020-06/2021) $305K, FY2022 (07/2021-06/2022) $250K, FY2024 (07/2023-06/2024) $58K. Stated purpose: \"PUBLIC, SOCIETAL BENEFIT\". Pass-through: donor-advised fund sponsor; files as Schwab Charitable Fund, renamed Donor Advised Charitable Giving, Inc.; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/311640316/202541069349300729/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Vanguard Charitable",
+     "type": "donor-advised fund",
+     "city": "Malvern",
+     "state": "PA",
+     "amount": 166500,
+     "amount_text": "$166K over 2022-2025",
+     "years": "2022-2025",
+     "what": "To Club for Growth Foundation (c3 sister). By year: FY2022 (07/2021-06/2022) $36K, FY2023 (07/2022-06/2023) $26K, FY2024 (07/2023-06/2024) $26K, FY2025 (07/2024-06/2025) $80K. Stated purpose: \"For recipient's exempt purpose\" (other years: \"FOR RECIPIENT'S EXEMPT PURPOSE\"). Pass-through: donor-advised fund sponsor; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/232888152/202621329349306657/full",
+     "confidence": "high"
+    },
+    {
+     "name": "National Philanthropic Trust",
+     "type": "donor-advised fund",
+     "city": "Conshohocken",
+     "state": "PA",
+     "amount": 97000,
+     "amount_text": "$97K over 2022-2023",
+     "years": "2022-2023",
+     "what": "To Club for Growth Foundation (c3 sister). By year: FY2022 (07/2021-06/2022) $22K, FY2023 (07/2022-06/2023) $75K. Stated purpose: \"PUBLIC, SOCIETAL BENEFIT\". Pass-through: donor-advised fund sponsor; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/237825575/202431429349301368/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Fidelity Charitable",
+     "type": "donor-advised fund",
+     "city": "Boston",
+     "state": "MA",
+     "amount": 49900,
+     "amount_text": "$50K over 2024-2025",
+     "years": "2024-2025",
+     "what": "To Club for Growth Foundation (c3 sister). By year: FY2024 (07/2023-06/2024) $6K, FY2025 (07/2024-06/2025) $44K. Stated purpose: \"For grant recipient's exempt purposes\". Pass-through: donor-advised fund sponsor (legal name Fidelity Investments Charitable Gift Fund); underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/110303001/202622879349301322/full",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "group": "Chamber of Progress",
+   "notes": "No documented donors found. Chamber of Progress is a c6 tech-industry group whose revenue is 'partnership dues' ($3.24M) and project income ($1.67M) for Jan-Sep 2025, with no contributions reported. It does not publish partners with amounts. Its name was searched in every funder filing listed in 'method', and no grant to it was found.",
+   "donors": []
+  },
+  {
+   "group": "Climate Leadership Council",
+   "notes": "A c3 think tank backed by corporate 'founding members' (ExxonMobil, BP, Shell, ConocoPhillips, GM, Microsoft, JPMorgan and others). Its partners page names them but gives no amounts, so they are not listed. Foundation gifts found are modest; several paid for trade or finance work (the Center for Climate and Trade), shown but not counted. A c4 at the Council's address, the Cleaner Economy Coalition (EIN 99-2948277), got $150,000 (2024) and $100,000 (2025) from Action Now and $75,000 (2024) from the Sixteen Thirty Fund. Its tie to the Council was not confirmed, so it is not listed. Own statement on the bill: yes, Nov 20, 2026.",
+   "donors": [
+    {
+     "name": "Breakthrough Energy Foundation",
+     "type": "foundation",
+     "city": "Kirkland",
+     "state": "WA",
+     "amount": 795000,
+     "amount_text": "$795K over 2022-2023",
+     "years": "2022-2023",
+     "what": "To CLC (c3). By year: 2022 $315K, 2023 $480K. Stated purpose: \"CARBON ACCOUNTING\" (other years: \"POLICY IMPLEMENTATION ($330,000); POLICY DEVELOPMENT ($150,000)\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Charles Stewart Mott Foundation",
+     "type": "foundation",
+     "city": "Flint",
+     "state": "MI",
+     "amount": 500000,
+     "amount_text": "$500K over 2021-2022",
+     "years": "2021-2022",
+     "what": "To CLC (c3). By year: 2021 $250K, 2022 $250K. Stated purpose: \"To support an organization focused on effective and equitable climate change solutions.\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/381211227/202323179349101022/full",
+     "confidence": "high"
+    },
+    {
+     "name": "William and Flora Hewlett Foundation",
+     "type": "foundation",
+     "city": "Menlo Park",
+     "state": "CA",
+     "amount": 500000,
+     "amount_text": "$500K over 2023-2024",
+     "years": "2023-2024",
+     "what": "To CLC (c3). By year: 2023 $250K, 2024 $250K. Stated purpose: \"FOR THE CENTER FOR CLIMATE AND TRADE\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/941655673/202523189349102727/full",
+     "confidence": "high",
+     "count": false,
+     "count_why": true
+    },
+    {
+     "name": "Charles Stewart Mott Foundation",
+     "type": "foundation",
+     "city": "Flint",
+     "state": "MI",
+     "amount": 250000,
+     "amount_text": "$250K",
+     "years": "2023",
+     "what": "To CLC (c3). By year: 2023 $250K. Stated purpose: \"To address the problem of climate change through improvements in global trade policy and practice.\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/381211227/202423179349102547/full",
+     "confidence": "high",
+     "count": false,
+     "count_why": true
+    },
+    {
+     "name": "ClimateWorks Foundation",
+     "type": "foundation",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 200000,
+     "amount_text": "$200K",
+     "years": "2024",
+     "what": "To CLC (c3). By year: 2024 $200K. Stated purpose: \"TO SUPPORT THE TRANSITION TO A SUSTAINABLE FINANCIAL SYSTEM\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/262303250/202512959349301466/full",
+     "confidence": "high",
+     "count": false,
+     "count_why": true
+    },
+    {
+     "name": "Silicon Valley Community Foundation",
+     "type": "donor-advised fund",
+     "city": "Mountain View",
+     "state": "CA",
+     "amount": 200000,
+     "amount_text": "$200K",
+     "years": "2021",
+     "what": "To CLC (c3). By year: 2021 $200K. Stated purpose: \"Environment\". Pass-through: community foundation; these are donor-advised grants, underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/205205488/202223199349318287/full",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "group": "YIMBY Action",
+   "notes": "YIMBY Action (c4) publishes no funder list with amounts; its 2025 impact report gives only totals by source. Most documented money went to its sister c3, YIMBY Law (Yes In My Back Yard), which then gave YIMBY Action $1,084,492 in 2024 (related-party, not listed). Gifts to the c4 itself: Chan Zuckerberg Initiative Advocacy ($250,000, 2021) and two grants Open Philanthropy recommended ($300,000 in June 2022 for LA housing advocacy; $120,000 in June 2024 for California). The paying entity for those two is not in Good Ventures' 990-PF. This replaces the InfluenceWatch-sourced entry in donors-8.json; that entry's $500,000 'Coefficient Giving' and $500,000 'Good Ventures' lines are the same Good Ventures payments.",
+   "donors": [
+    {
+     "name": "Silicon Valley Community Foundation",
+     "type": "donor-advised fund",
+     "city": "Mountain View",
+     "state": "CA",
+     "amount": 1507867,
+     "amount_text": "$1.51M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To YIMBY Law (c3 sister). By year: 2021 $60K, 2022 $110K, 2023 $736K, 2024 $600K. Stated purpose: \"Housing and Transportation\". Pass-through: community foundation; these are donor-advised grants, underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/205205488/202543149349305759/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Schwab Charitable (DAFgiving360)",
+     "type": "donor-advised fund",
+     "city": "Lone Tree",
+     "state": "CO",
+     "amount": 1356335,
+     "amount_text": "$1.36M over 2021-2025",
+     "years": "2021-2025",
+     "what": "To YIMBY Law (c3 sister). By year: FY2021 (07/2020-06/2021) $148K, FY2022 (07/2021-06/2022) $505K, FY2023 (07/2022-06/2023) $222K, FY2024 (07/2023-06/2024) $261K, FY2025 (07/2024-06/2025) $220K. Stated purpose: \"PUBLIC, SOCIETAL BENEFIT\". Pass-through: donor-advised fund sponsor; files as Schwab Charitable Fund, renamed Donor Advised Charitable Giving, Inc.; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/311640316/202611199349300601/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Good Ventures Foundation (Open Philanthropy / Coefficient Giving)",
+     "type": "foundation",
+     "city": "Palo Alto",
+     "state": "CA",
+     "amount": 1180000,
+     "amount_text": "$1.18M over 2021-2024",
+     "years": "2021-2024",
+     "what": "To YIMBY Law (c3 sister). By year: FY2021 (07/2020-06/2021) $500K, FY2023 (07/2022-06/2023) $500K, FY2024 (07/2023-06/2024) $180K. Stated purpose: \"GENERAL SUPPORT\" (other years: \"LEGAL AND ADVOCACY WORK IN CALIFORNIA TO PROMOTE MORE HOUSING\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/461008520/202501349349105365/full",
+     "confidence": "high"
+    },
+    {
+     "name": "American Online Giving Foundation",
+     "type": "donor-advised fund",
+     "city": "Newark",
+     "state": "DE",
+     "amount": 666444,
+     "amount_text": "$666K over 2021-2025",
+     "years": "2021-2025",
+     "what": "To YIMBY Law (c3 sister). By year: FY2021 (04/2020-03/2021) $111K, FY2022 (04/2021-03/2022) $171K, FY2023 (04/2022-03/2023) $113K, FY2024 (04/2023-03/2024) $144K, FY2025 (04/2024-03/2025) $127K. Stated purpose: \"GENERAL SUPPORT\". Pass-through: donor-advised / giving-platform sponsor; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/810739440/202533509349301608/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Fidelity Charitable",
+     "type": "donor-advised fund",
+     "city": "Boston",
+     "state": "MA",
+     "amount": 499575,
+     "amount_text": "$500K over 2022-2025",
+     "years": "2022-2025",
+     "what": "To YIMBY Law (c3 sister). By year: FY2022 (07/2021-06/2022) $35K, FY2023 (07/2022-06/2023) $82K, FY2024 (07/2023-06/2024) $104K, FY2025 (07/2024-06/2025) $279K. Stated purpose: \"For grant recipient's exempt purposes\". Pass-through: donor-advised fund sponsor (legal name Fidelity Investments Charitable Gift Fund); underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/110303001/202622879349301322/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Open Philanthropy (now Coefficient Giving), recommended grants",
+     "type": "foundation",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 420000,
+     "amount_text": "$420K over 2022-2024",
+     "years": "2022-2024",
+     "what": "To YIMBY Action (c4): $300,000 over two years, June 2022, for \"housing policy advocacy in Los Angeles, in collaboration with Abundant Housing Los Angeles\"; $120,000 over three years, June 2024, for \"housing policy advocacy in California\". From Open Philanthropy's own grants pages (archived copies; the live pages now redirect). The paying entity is not named and the grants are not in Good Ventures' 990-PF.",
+     "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/yimby-action-housing-advocacy-in-los-angeles/",
+     "confidence": "medium"
+    },
+    {
+     "name": "Laura and John Arnold Foundation (Arnold Ventures)",
+     "type": "foundation",
+     "city": "Houston",
+     "state": "TX",
+     "amount": 299700,
+     "amount_text": "$300K",
+     "years": "2024",
+     "what": "To YIMBY Law (c3 sister). By year: 2024 $300K. Stated purpose: \"TO SUPPORT GRANTEE'S EFFORTS TO CONDUCT HOUSING ENFORCEMENT IN THREE STATES THROUGH LEGAL PARTNERSHIPS, LEGAL ANALYSIS, AND HOUSING PROJECT PARTNERSHIPS.\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/263241764/202513219349102841/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Chan Zuckerberg Initiative Advocacy",
+     "type": "other",
+     "city": "Palo Alto",
+     "state": "CA",
+     "amount": 250000,
+     "amount_text": "$250K",
+     "years": "2021",
+     "what": "To YIMBY Action (c4). By year: 2021 $250K. Stated purpose: \"GENERAL OPERATING SUPPORT\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/813742328/202213199349321066/full",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "group": "VoteVets",
+   "notes": "VoteVets Action Fund (c4) raised $18.1M in its year to June 2025 and does not disclose donors. Gifts found in other groups' filings come from progressive c4s and pass-throughs: Fair Democracy, Open Society's c4, Tides, Hopewell, New Venture Fund and the Sixteen Thirty Fund. Open Society's 2023-2024 grants were for foreign-policy work and are shown but not counted. No own statement on the bill was found.",
+   "donors": [
+    {
+     "name": "Fair Democracy",
+     "type": "other",
+     "city": "Washington",
+     "state": "DC",
+     "amount": 2000000,
+     "amount_text": "$2.00M",
+     "years": "2024",
+     "what": "To VoteVets Action Fund (c4). By year: FY2024 (07/2023-06/2024) $2.00M. Stated purpose: \"ADVOCACY\". Pass-through: 501(c)(4) that does not disclose its own donors Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/822747849/202501439349300230/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Open Society Action Fund (formerly Open Society Policy Center)",
+     "type": "other",
+     "city": "New York",
+     "state": "NY",
+     "amount": 1200000,
+     "amount_text": "$1.20M over 2023-2024",
+     "years": "2023-2024",
+     "what": "To VoteVets Action Fund (c4). By year: 2023 $600K, 2024 $600K. Stated purpose: \"TO SUPPORT THE GRANTEE'S WORK ON PROGRESSIVE, DIPLOMACY-FIRST FOREIGN POLICY\" (other years: \"TO SUPPORT GRANTEE'S NONPARTISAN POLICY ADVOCACY AND CIVIC ENGAGEMENT ON ISSUES RELATING T\")",
+     "source": "https://projects.propublica.org/nonprofits/organizations/522028955/202523209349302257/full",
+     "confidence": "high",
+     "count": false,
+     "count_why": true
+    },
+    {
+     "name": "Tides Foundation",
+     "type": "donor-advised fund",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 1175000,
+     "amount_text": "$1.18M over 2022-2024",
+     "years": "2022-2024",
+     "what": "To VoteVets Action Fund (c4). By year: 2022 $625K, 2023 $150K, 2024 $400K. Stated purpose: \"HEALTHY INDIVIDUALS AND COMMUNITIES\". Pass-through: public charity that runs donor-advised funds and regrants; underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/510198509/202523189349301347/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Open Society Action Fund (formerly Open Society Policy Center)",
+     "type": "other",
+     "city": "New York",
+     "state": "NY",
+     "amount": 880000,
+     "amount_text": "$880K over 2021-2022",
+     "years": "2021-2022",
+     "what": "To VoteVets Action Fund (c4). By year: 2021 $480K, 2022 $400K. Stated purpose: \"SUPPORT POLICY ADVOCACY\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/522028955/202303199349322785/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Hopewell Fund",
+     "type": "other",
+     "city": "Washington",
+     "state": "DC",
+     "amount": 395000,
+     "amount_text": "$395K",
+     "years": "2024",
+     "what": "To VoteVets Action Fund (c4). By year: 2024 $395K. Stated purpose: \"CIVIL RIGHTS, SOCIAL ACTION, ADVOCACY\". Pass-through: Arabella-managed 501(c)(3) fiscal sponsor; regrants money from undisclosed donors Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/473681860/202543159349305889/full",
+     "confidence": "high"
+    },
+    {
+     "name": "New Venture Fund",
+     "type": "other",
+     "city": "Washington",
+     "state": "DC",
+     "amount": 95000,
+     "amount_text": "$95K",
+     "years": "2021",
+     "what": "To VoteVets Action Fund (c4). By year: 2021 $95K. Stated purpose: \"CIVIL RIGHTS, SOCIAL ACTION, ADVOCACY\". Pass-through: Arabella-managed 501(c)(3) fiscal sponsor; regrants money from undisclosed donors Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/205806345/202243139349303999/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Sixteen Thirty Fund",
+     "type": "other",
+     "city": "Washington",
+     "state": "DC",
+     "amount": 95000,
+     "amount_text": "$95K",
+     "years": "2023",
+     "what": "To VoteVets Action Fund (c4). By year: 2023 $95K. Stated purpose: \"CIVIL RIGHTS, SOCIAL ACTION, ADVOCACY\". Pass-through: Arabella-managed 501(c)(4) fiscal sponsor; regrants money from undisclosed donors Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/264486735/202413169349305461/full",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

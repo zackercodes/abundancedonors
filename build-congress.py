@@ -23,6 +23,10 @@ CSS = '.d-pick { display: inline-flex; align-items: center; gap: 8px; font-size:
 
 def main():
     members = json.load(open('research/congress-members.json'))
+    # The House roll call, once there is one (build-house-vote.py). A recorded vote replaces every statement.
+    HV = json.load(open('research/house-vote.json')) if os.path.exists('research/house-vote.json') else None
+    HV_DATE = datetime.datetime.strptime(HV['date'], '%d-%b-%Y').strftime('%B %-d, %Y') if HV else ''
+    HV_WORD = {'Yea': 'Supports', 'Aye': 'Supports', 'Nay': 'Opposes', 'No': 'Opposes'}
     SKIP = {'J000299', 'F000482', 'P000609'}  # support known only through a reporter's post
     FOR = {x['bioguide']: x for x in json.load(open('research/house-supporters.json'))['for'] if x['bioguide'] not in SKIP and x['state'] != 'CA'} if os.path.exists('research/house-supporters.json') else {}
     # Second pass (research/house-positions-*.json): each member was re-checked against a primary source and given a class.
@@ -80,11 +84,28 @@ def main():
             said = ' In their words: \u201c' + x['quote'].strip().strip('"\u201c\u201d').rstrip('.') + '.\u201d' if m['b'] in AGAINST and x.get('quote') else ''
             r['basis'] = x['what'].rstrip('.') + '.' + said + ' ' + (x.get('form', 'statement').capitalize() + (', ' + when if when else '') + '.')
             r['src'] = x.get('url', '')
+        if HV and m['d'] != 'S':
+            v = HV['votes'].get(m['b'])
+            r['pos'] = HV_WORD.get(v, "Don't know"); r['voted'] = v or 'Not a member at the time'
+            r['basis'] = ('Voted ' + v if v in HV_WORD else 'Did not vote' if v else 'Not on the roll call') + ' on the ' + re.sub(r'^On\s+', '', HV['question']).lower() + ' (House Roll Call ' + str(HV['roll']) + ', ' + HV_DATE + ').'
+            r['src'] = HV['url']
         rows.append(r)
     s = open(PAGE).read()
     consts = 'const CONGRESS = ' + json.dumps(rows, separators=(',', ':'), ensure_ascii=False) + ';\nconst ST_NAMES = ' + json.dumps(NAMES, separators=(',', ':')) + ';\n'
+    roll = {k: HV[k] for k in ('roll', 'url', 'question', 'result', 'date', 'tally')} if HV else None
+    consts += 'const HOUSE_ROLL = ' + json.dumps(roll, separators=(',', ':')) + ';\n'
+    # California's members live in DELEG; after the House vote their recorded votes replace their statements there too.
+    if HV:
+        dm = re.search(r'const DELEG = (\[.*?\]);\n', s, re.S); deleg = json.loads(dm.group(1))
+        for d in deleg:
+            if d['d'] == 'S' or not d.get('img'): continue
+            v = HV['votes'].get(d['img'])
+            d['pos'] = HV_WORD.get(v, "Don't know"); d['voted'] = v or 'Not a member at the time'
+            d['basis'] = ('Voted ' + v if v in HV_WORD else 'Did not vote' if v else 'Not on the roll call') + ' on the ' + re.sub(r'^On\s+', '', HV['question']).lower() + ' (House Roll Call ' + str(HV['roll']) + ', ' + HV_DATE + ').'
+            d['src'] = HV['url']
+        s = s[:dm.start(1)] + json.dumps(deleg, separators=(',', ':'), ensure_ascii=False) + s[dm.end(1):]
     if 'const CONGRESS = ' in s:
-        s = re.sub(r'const CONGRESS = \[.*?\];\nconst ST_NAMES = \{.*?\};\n', lambda m: consts, s, count=1, flags=re.S)
+        s = re.sub(r'const CONGRESS = \[.*?\];\nconst ST_NAMES = \{.*?\};\n(?:const HOUSE_ROLL = .*?;\n)?', lambda m: consts, s, count=1, flags=re.S)
     else:
         m = re.search(r'const DELEG = \[.*?\];\n', s, re.S)
         s = s[:m.end()] + consts + s[m.end():]

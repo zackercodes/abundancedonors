@@ -1,4 +1,4 @@
-// D: Congress, one portrait per member. California by default; the switch shows the full Senate, the full House or any state.
+// D: Congress, one portrait per member. One State selector (California to start with) plus Full Senate and Full House.
 (function () {
   const svg = d3.select('#d'), el = document.getElementById('d-read'), det = document.getElementById('d-detail');
   const titleEl = document.getElementById('d-title'), verdictEl = document.getElementById('d-verdict'), filt = document.getElementById('d-filters'), sel = document.getElementById('d-state');
@@ -60,7 +60,7 @@
     POP.close(); svg.selectAll('*').remove();
     const {st, set, arc, mid} = scope(), v = state.view, n = (p) => set.filter((m) => m.pos === p).length, nr = set.filter((m) => m.nr).length, dk = (k) => k + " don't know" + (nr ? ' (' + nr + ' not yet researched)' : '');
     for (const b of filt.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.v === v));
-    sel.value = st && st !== 'CA' ? st : '';
+    sel.value = st || ''; sel.parentNode.classList.toggle('on', !!st);
     titleEl.textContent = v === 'senate' ? 'The full Senate' : v === 'house' ? 'The full House' : stName(st) + "'s congressional delegation";
     verdictEl.textContent = v === 'ca' ? 'One face per California member, seated in an arc and grouped by position, with the two senators set apart in the middle. A position counts only if the member cast a recorded vote or said it publicly. As of November 27, 2026. Click a face for the evidence behind the call.'
       : v === 'senate' ? 'One face per senator, placed by the vote on final passage: Senate Roll Call 270 on November 19, 2026, which passed 62 to 33 with 5 not voting. Click a face for the record.'
@@ -112,7 +112,8 @@
   };
   const go = (v) => { state.view = v; state.all = false; drawD(); el.textContent = 'Hover a face to read it; click one and the evidence opens beside it.'; if (!document.getElementById('opt-d').hidden) history.replaceState(null, '', window.CONGRESS_HASH() || location.pathname + location.search); };
   for (const b of filt.querySelectorAll('button')) b.addEventListener('click', () => go(b.dataset.v));
-  sel.addEventListener('change', () => go(sel.value && sel.value !== 'CA' ? 'st:' + sel.value : 'ca'));
+  // Picking the blank line while a state is showing keeps that state; California is the 'ca' view.
+  sel.addEventListener('change', () => { if (!sel.value) { drawD(); return; } go(sel.value === 'CA' ? 'ca' : 'st:' + sel.value); });
   drawD();
   onWidthChange(drawD);
 })();

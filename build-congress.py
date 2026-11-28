@@ -13,13 +13,12 @@ PAGE = 'public/index.html'
 NAMES = {'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California', 'CO': 'Colorado', 'CT': 'Connecticut', 'DE': 'Delaware', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho', 'IL': 'Illinois', 'IN': 'Indiana', 'IA': 'Iowa', 'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Louisiana', 'ME': 'Maine', 'MD': 'Maryland', 'MA': 'Massachusetts', 'MI': 'Michigan', 'MN': 'Minnesota', 'MS': 'Mississippi', 'MO': 'Missouri', 'MT': 'Montana', 'NE': 'Nebraska', 'NV': 'Nevada', 'NH': 'New Hampshire', 'NJ': 'New Jersey', 'NM': 'New Mexico', 'NY': 'New York', 'NC': 'North Carolina', 'ND': 'North Dakota', 'OH': 'Ohio', 'OK': 'Oklahoma', 'OR': 'Oregon', 'PA': 'Pennsylvania', 'RI': 'Rhode Island', 'SC': 'South Carolina', 'SD': 'South Dakota', 'TN': 'Tennessee', 'TX': 'Texas', 'UT': 'Utah', 'VT': 'Vermont', 'VA': 'Virginia', 'WA': 'Washington', 'WV': 'West Virginia', 'WI': 'Wisconsin', 'WY': 'Wyoming', 'DC': 'District of Columbia', 'PR': 'Puerto Rico', 'GU': 'Guam', 'VI': 'U.S. Virgin Islands', 'AS': 'American Samoa', 'MP': 'Northern Mariana Islands'}
 MARKUP = '''    <div class="opt-head"><h2 id="d-title">California's congressional delegation</h2></div>
     <div class="f-filters" id="d-filters" role="group" aria-label="Choose which members to show">
-      <button type="button" class="btn" data-v="ca" aria-pressed="true">California</button>
+      <label class="d-pick">State <select id="d-state" aria-label="Choose a state"><option value="">Choose a state</option></select></label>
       <button type="button" class="btn" data-v="senate" aria-pressed="false">Full Senate</button>
       <button type="button" class="btn" data-v="house" aria-pressed="false">Full House</button>
-      <label class="d-pick">Another state <select id="d-state"><option value="">Choose a state</option></select></label>
     </div>
     <p class="verdict" id="d-verdict"></p>'''
-CSS = '.d-pick { display: inline-flex; align-items: center; gap: 8px; font-size: 0.88rem; color: var(--muted); font-weight: 500; }\n.d-pick select { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }\n'
+CSS = '.d-pick { display: inline-flex; align-items: center; gap: 8px; font-size: 0.88rem; color: var(--muted); font-weight: 500; }\n.d-pick select { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }\n.d-pick.on { color: var(--fg); }\n.d-pick.on select { border-color: var(--fg); font-weight: 600; }\n'
 
 
 def main():

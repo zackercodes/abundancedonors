@@ -170,14 +170,17 @@
     var b = btn('shr-open', 'Share', function () {
       if (openMenu && openMenu._for === b) { closeMenu(); return; }
       closeMenu();
-      var i = info(); if (!i) return; var text = i.text || (i.title + ' · BAAJA vote count'), file = slug(i.title) + '.png', shot = null, get = function () { return shot || (shot = snapshot(node, i.title)); };
+      var i = info(); if (!i) return; var text = i.text || (i.title + ' · BAAJA vote count'), file = slug(i.title) + '.png', shot = null, blob0 = null, get = function () { return shot || (shot = snapshot(node, i.title).then(function (bl) { blob0 = bl; return bl; })); };
       var m = mk('div', 'shr-menu'); m._for = b; m.setAttribute('data-noshot', ''); m.setAttribute('role', 'menu');
       m.addEventListener('pointerdown', function (ev) { ev.stopPropagation(); });  // a floating card closes on any click outside it
       m.append(mk('div', 'shr-h', i.title));
       m.append(item(btn('', 'Copy link', function () { var me = this; (navigator.clipboard ? navigator.clipboard.writeText(i.url) : Promise.reject()).then(function () { say(me, 'Link copied'); }, function () { say(me, 'Copy failed'); }); setTimeout(function () { say(me, 'Copy link'); }, 1800); }), 'link', true));
       var canFile = NATIVE && PHONE && navigator.canShare && (function () { try { return navigator.canShare({files: [new File([''], 'a.png', {type: 'image/png'})]}); } catch (e) { return false; } })();
       var save = btn('', canFile ? 'Share as a picture' : 'Save as a picture', function () {
-        var me = this; say(me, 'Making the picture…');
+        var me = this;
+        // Picture already made: hand it to the share sheet inside this tap, which iOS requires.
+        if (canFile && blob0) { navigator.share({files: [new File([blob0], file, {type: 'image/png'})], text: text + ' ' + i.url}).catch(function () {}); return; }
+        say(me, 'Making the picture…');
         get().then(function (blob) {
           if (!blob) throw 0;
           if (canFile) { say(me, 'Share as a picture'); return navigator.share({files: [new File([blob], file, {type: 'image/png'})], text: text + ' ' + i.url}).catch(function () { say(me, 'Picture ready: tap again'); }); }
@@ -191,7 +194,9 @@
       var em = link('', 'Email', mailUrl(i.title, text, i.url)); em.removeAttribute('target'); m.append(item(em, 'mail'));
       document.body.append(m);
       var r = b.getBoundingClientRect(), mw = m.offsetWidth;
-      m.style.top = r.bottom + window.scrollY + 6 + 'px'; m.style.left = Math.max(8, Math.min(document.documentElement.clientWidth - mw - 8, r.right - mw)) + window.scrollX + 'px';
+      var mh = m.offsetHeight, vh = window.innerHeight, top = r.bottom + 6;
+      if (top + mh > vh - 8) top = r.top - 6 - mh >= 8 ? r.top - 6 - mh : Math.max(8, vh - 8 - mh);
+      m.style.top = top + window.scrollY + 'px'; m.style.left = Math.max(8, Math.min(document.documentElement.clientWidth - mw - 8, r.right - mw)) + window.scrollX + 'px';
       openMenu = m; var f1 = m.querySelector('.shr-i'); if (f1) f1.focus({preventScroll: true});
       if (canFile) get().catch(function () {});   // start early, so the share sheet can open straight from the tap
     });

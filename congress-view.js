@@ -67,12 +67,13 @@
       : v === 'house' ? 'One face per House member, including the six non-voting delegates, grouped by position. The House has not voted. California members are placed by what they have said publicly; members from other states have not been researched yet and are shown as "don\'t know".'
       : 'One face per member from ' + stName(st) + '. Senators are placed by their vote on final passage (Senate Roll Call 270, November 19, 2026). The House has not voted, and House members outside California have not been researched yet, so they are shown as "don\'t know".';
     svg.attr('aria-label', set.length + ' portraits, one per member, ringed by position');
-    const phone = PHONE(); let R, pts, labels = [], VW, VH, more = null, capW = 104;
+    // A state view also uses the stacked grid on a tablet: the three-column layout scaled down to that width makes the names too small.
+    const phone = PHONE() || (!!st && window.innerWidth < 900); let R, pts, labels = [], VW, VH, more = null, capW = 104;
     if (phone) {
       // Phone: faces in a grid under three headings, big enough to tap.
       // A state with 20 or fewer members gets large faces, three to a row, with names; bigger sets get a tighter grid.
-      const capP = !!st && set.length <= 20; VW = PHONE_W(); R = set.length > 120 ? 16 : capP ? Math.min(36, Math.floor(VW / 3 / 2) - 12) : 22;
-      const cell = capP ? Math.floor(VW / 3) : 2 * R + 10, rowH = capP ? 2 * R + 58 : cell + 4, per = capP ? 3 : Math.max(4, Math.floor(VW / cell)), x0 = (VW - per * cell) / 2 + cell / 2; let y = 0; pts = []; capW = cell;
+      const capP = !!st && set.length <= 20; VW = PHONE_W(); const perCap = Math.max(3, Math.floor(VW / 112)); R = set.length > 120 ? 16 : capP ? Math.min(36, Math.floor(VW / perCap / 2) - 12) : 22;
+      const cell = capP ? Math.floor(VW / perCap) : 2 * R + 10, rowH = capP ? 2 * R + 58 : cell + 4, per = capP ? perCap : Math.max(4, Math.floor(VW / cell)), x0 = (VW - per * cell) / 2 + cell / 2; let y = 0; pts = []; capW = cell;
       for (const [p, word] of [['Opposes', 'against BAAJA'], ['Supports', 'for BAAJA'], ["Don't know", "don't know"]]) {
         const mine = mid.filter((m) => m.pos === p).concat(arc.filter((m) => m.pos === p)); if (!mine.length) continue;
         labels.push({x: 2, y: y + 20, a: 'start', p, t: p === "Don't know" ? dk(mine.length) : mine.length + ' ' + word}); y += 34;
@@ -130,8 +131,8 @@
     // Captions under each face in the small-delegation layout: the name on two lines (first name, then the rest), then the seat.
     const nameLines = (nm) => { const w = nm.split(' '); let k = 1; while (k < w.length - 1 && /^[A-Z]\.$/.test(w[k])) k++; return w.length < 2 ? [nm, ''] : [w.slice(0, k).join(' '), w.slice(k).join(' ')]; };
     // A long name shrinks a little, and is cut with "…" past that, so it never runs into the next face or off the edge.
-    const capG = g.filter((d) => d.cap), capBase = phone ? 11.5 : 12.5, capMax = Math.floor((capW - 4) / (9.5 * 0.56));
-    const capTxt = (t) => (t.length > capMax ? t.slice(0, capMax - 1).trimEnd() + '…' : t), capFs = (d, i) => Math.max(9.5, Math.min(capBase, (capW - 4) / (Math.max(1, nameLines(d.name)[i].length) * 0.56))) + 'px';
+    const capG = g.filter((d) => d.cap), capBase = phone ? 11.5 : 12.5, capMax = Math.floor((capW - 6) / (9.5 * 0.6));
+    const capTxt = (t) => (t.length > capMax ? t.slice(0, capMax - 1).trimEnd() + '…' : t), capFs = (d, i) => Math.max(9.5, Math.min(capBase, (capW - 6) / (Math.max(1, nameLines(d.name)[i].length) * 0.6))) + 'px';
     capG.append('text').attr('class', 'lab').attr('text-anchor', 'middle').attr('y', (d) => rOf(d) + 19).style('fill', 'var(--fg)').style('font-size', (d) => capFs(d, 0)).style('font-weight', 500).text((d) => capTxt(nameLines(d.name)[0]));
     capG.append('text').attr('class', 'lab').attr('text-anchor', 'middle').attr('y', (d) => rOf(d) + 34).style('fill', 'var(--fg)').style('font-size', (d) => capFs(d, 1)).text((d) => capTxt(nameLines(d.name)[1]));
     capG.append('text').attr('class', 'sub').attr('text-anchor', 'middle').attr('y', (d) => rOf(d) + 50).style('font-size', '11.5px').text((d) => (d.d === 'S' ? 'Senator' : seat(d)));

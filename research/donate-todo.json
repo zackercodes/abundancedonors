@@ -1,0 +1,374 @@
+[
+ {
+  "state": "AL",
+  "name": "Katie Boyd Britt",
+  "bioguide": "B001319",
+  "role": "Sen."
+ },
+ {
+  "state": "AK",
+  "name": "Lisa Murkowski",
+  "bioguide": "M001153",
+  "role": "Sen."
+ },
+ {
+  "state": "AK",
+  "name": "Dan Sullivan",
+  "bioguide": "S001198",
+  "role": "Sen."
+ },
+ {
+  "state": "AZ",
+  "name": "Ruben Gallego",
+  "bioguide": "G000574",
+  "role": "Sen."
+ },
+ {
+  "state": "AR",
+  "name": "John Boozman",
+  "bioguide": "B001236",
+  "role": "Sen."
+ },
+ {
+  "state": "AR",
+  "name": "Tom Cotton",
+  "bioguide": "C001095",
+  "role": "Sen."
+ },
+ {
+  "state": "CO",
+  "name": "John W. Hickenlooper",
+  "bioguide": "H000273",
+  "role": "Sen."
+ },
+ {
+  "state": "DE",
+  "name": "Christopher A. Coons",
+  "bioguide": "C001088",
+  "role": "Sen."
+ },
+ {
+  "state": "FL",
+  "name": "Rick Scott",
+  "bioguide": "S001217",
+  "role": "Sen."
+ },
+ {
+  "state": "FL",
+  "name": "Ashley Moody",
+  "bioguide": "M001244",
+  "role": "Sen."
+ },
+ {
+  "state": "HI",
+  "name": "Brian Schatz",
+  "bioguide": "S001194",
+  "role": "Sen."
+ },
+ {
+  "state": "ID",
+  "name": "James E. Risch",
+  "bioguide": "R000584",
+  "role": "Sen."
+ },
+ {
+  "state": "ID",
+  "name": "Mike Crapo",
+  "bioguide": "C000880",
+  "role": "Sen."
+ },
+ {
+  "state": "IN",
+  "name": "Todd Young",
+  "bioguide": "Y000064",
+  "role": "Sen."
+ },
+ {
+  "state": "IN",
+  "name": "Jim Banks",
+  "bioguide": "B001299",
+  "role": "Sen."
+ },
+ {
+  "state": "IA",
+  "name": "Chuck Grassley",
+  "bioguide": "G000386",
+  "role": "Sen."
+ },
+ {
+  "state": "IA",
+  "name": "Joni Ernst",
+  "bioguide": "E000295",
+  "role": "Sen."
+ },
+ {
+  "state": "KS",
+  "name": "Jerry Moran",
+  "bioguide": "M000934",
+  "role": "Sen."
+ },
+ {
+  "state": "KS",
+  "name": "Roger Marshall",
+  "bioguide": "M001198",
+  "role": "Sen."
+ },
+ {
+  "state": "KY",
+  "name": "Rand Paul",
+  "bioguide": "P000603",
+  "role": "Sen."
+ },
+ {
+  "state": "LA",
+  "name": "John Kennedy",
+  "bioguide": "K000393",
+  "role": "Sen."
+ },
+ {
+  "state": "ME",
+  "name": "Susan M. Collins",
+  "bioguide": "C001035",
+  "role": "Sen."
+ },
+ {
+  "state": "ME",
+  "name": "Angus S. King, Jr.",
+  "bioguide": "K000383",
+  "role": "Sen."
+ },
+ {
+  "state": "MI",
+  "name": "Gary C. Peters",
+  "bioguide": "P000595",
+  "role": "Sen."
+ },
+ {
+  "state": "MI",
+  "name": "Elissa Slotkin",
+  "bioguide": "S001208",
+  "role": "Sen."
+ },
+ {
+  "state": "MN",
+  "name": "Amy Klobuchar",
+  "bioguide": "K000367",
+  "role": "Sen."
+ },
+ {
+  "state": "MS",
+  "name": "Roger F. Wicker",
+  "bioguide": "W000437",
+  "role": "Sen."
+ },
+ {
+  "state": "MS",
+  "name": "Cindy Hyde-Smith",
+  "bioguide": "H001079",
+  "role": "Sen."
+ },
+ {
+  "state": "MO",
+  "name": "Eric Schmitt",
+  "bioguide": "S001227",
+  "role": "Sen."
+ },
+ {
+  "state": "MT",
+  "name": "Steve Daines",
+  "bioguide": "D000618",
+  "role": "Sen."
+ },
+ {
+  "state": "MT",
+  "name": "Tim Sheehy",
+  "bioguide": "S001232",
+  "role": "Sen."
+ },
+ {
+  "state": "NE",
+  "name": "Deb Fischer",
+  "bioguide": "F000463",
+  "role": "Sen."
+ },
+ {
+  "state": "NE",
+  "name": "Pete Ricketts",
+  "bioguide": "R000618",
+  "role": "Sen."
+ },
+ {
+  "state": "NV",
+  "name": "Jacky Rosen",
+  "bioguide": "R000608",
+  "role": "Sen."
+ },
+ {
+  "state": "NM",
+  "name": "Martin Heinrich",
+  "bioguide": "H001046",
+  "role": "Sen."
+ },
+ {
+  "state": "NY",
+  "name": "Charles E. Schumer",
+  "bioguide": "S000148",
+  "role": "Sen."
+ },
+ {
+  "state": "NC",
+  "name": "Thom Tillis",
+  "bioguide": "T000476",
+  "role": "Sen."
+ },
+ {
+  "state": "NC",
+  "name": "Ted Budd",
+  "bioguide": "B001305",
+  "role": "Sen."
+ },
+ {
+  "state": "ND",
+  "name": "John Hoeven",
+  "bioguide": "H001061",
+  "role": "Sen."
+ },
+ {
+  "state": "ND",
+  "name": "Kevin Cramer",
+  "bioguide": "C001096",
+  "role": "Sen."
+ },
+ {
+  "state": "OH",
+  "name": "Bernie Moreno",
+  "bioguide": "M001242",
+  "role": "Sen."
+ },
+ {
+  "state": "OH",
+  "name": "Jon Husted",
+  "bioguide": "H001104",
+  "role": "Sen."
+ },
+ {
+  "state": "OK",
+  "name": "James Lankford",
+  "bioguide": "L000575",
+  "role": "Sen."
+ },
+ {
+  "state": "OK",
+  "name": "Alan Armstrong",
+  "bioguide": "A000383",
+  "role": "Sen."
+ },
+ {
+  "state": "PA",
+  "name": "John Fetterman",
+  "bioguide": "F000479",
+  "role": "Sen."
+ },
+ {
+  "state": "PA",
+  "name": "David McCormick",
+  "bioguide": "M001243",
+  "role": "Sen."
+ },
+ {
+  "state": "RI",
+  "name": "Sheldon Whitehouse",
+  "bioguide": "W000802",
+  "role": "Sen."
+ },
+ {
+  "state": "RI",
+  "name": "Jack Reed",
+  "bioguide": "R000122",
+  "role": "Sen."
+ },
+ {
+  "state": "SC",
+  "name": "Tim Scott",
+  "bioguide": "S001184",
+  "role": "Sen."
+ },
+ {
+  "state": "SC",
+  "name": "Darline Graham",
+  "bioguide": "G000608",
+  "role": "Sen."
+ },
+ {
+  "state": "SD",
+  "name": "John Thune",
+  "bioguide": "T000250",
+  "role": "Sen."
+ },
+ {
+  "state": "TN",
+  "name": "Marsha Blackburn",
+  "bioguide": "B001243",
+  "role": "Sen."
+ },
+ {
+  "state": "TN",
+  "name": "Bill Hagerty",
+  "bioguide": "H000601",
+  "role": "Sen."
+ },
+ {
+  "state": "TX",
+  "name": "Ted Cruz",
+  "bioguide": "C001098",
+  "role": "Sen."
+ },
+ {
+  "state": "UT",
+  "name": "Mike Lee",
+  "bioguide": "L000577",
+  "role": "Sen."
+ },
+ {
+  "state": "UT",
+  "name": "John R. Curtis",
+  "bioguide": "C001114",
+  "role": "Sen."
+ },
+ {
+  "state": "VA",
+  "name": "Mark R. Warner",
+  "bioguide": "W000805",
+  "role": "Sen."
+ },
+ {
+  "state": "WV",
+  "name": "Shelley Moore Capito",
+  "bioguide": "C001047",
+  "role": "Sen."
+ },
+ {
+  "state": "WV",
+  "name": "James C. Justice",
+  "bioguide": "J000312",
+  "role": "Sen."
+ },
+ {
+  "state": "WI",
+  "name": "Ron Johnson",
+  "bioguide": "J000293",
+  "role": "Sen."
+ },
+ {
+  "state": "WY",
+  "name": "John Barrasso",
+  "bioguide": "B001261",
+  "role": "Sen."
+ },
+ {
+  "state": "WY",
+  "name": "Cynthia M. Lummis",
+  "bioguide": "L000571",
+  "role": "Sen."
+ }
+]

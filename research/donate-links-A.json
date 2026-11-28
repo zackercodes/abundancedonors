@@ -1,0 +1,242 @@
+{
+ "generated": "2026-11-27",
+ "method": "For each senator the campaign home page was fetched once over plain HTTP (curl) and the href of its Donate/Contribute button read from the HTML; campaign domains were confirmed by the page title and 'Paid for by' footer, and for hard cases by Ballotpedia's campaign-website link or the state/FEC filing surfaced in search. Where the live site was blocked, down or stripped, the most recent usable Internet Archive copy was read instead. Tracking parameters (refcode, utm_*, sc, amount, express_lane, recurring) were stripped. The processor pages themselves were not opened, so whether each page is still accepting donations, and the exact recipient named on it, is not verified.",
+ "links": {
+  "B001319": {
+   "name": "Katie Boyd Britt",
+   "state": "AL",
+   "campaign_site": "https://www.katiebrittforsenate.com/",
+   "donate_url": "https://secure.winred.com/britt-for-alabama-inc/contribute",
+   "read_from": "live site"
+  },
+  "M001153": {
+   "name": "Lisa Murkowski",
+   "state": "AK",
+   "campaign_site": "https://lisamurkowski.com/",
+   "donate_url": "https://secure.anedot.com/lisamurkowski/website",
+   "read_from": "live site"
+  },
+  "S001198": {
+   "name": "Dan Sullivan",
+   "state": "AK",
+   "campaign_site": "https://dansullivanforalaska.com/",
+   "donate_url": "https://secure.winred.com/alaskans-for-dan-sullivan/donate",
+   "read_from": "live site",
+   "note": "Site footer: Paid for by Alaskans for Dan Sullivan. sullivanforalaska.com is NOT his site (parked domain). Only the apex domain answers; www. fails."
+  },
+  "G000574": {
+   "name": "Ruben Gallego",
+   "state": "AZ",
+   "campaign_site": "https://gallegoforarizona.com/",
+   "donate_url": "https://secure.actblue.com/donate/ruben-website",
+   "read_from": "live site"
+  },
+  "B001236": {
+   "name": "John Boozman",
+   "state": "AR",
+   "campaign_site": "https://www.boozmanforarkansas.com/",
+   "donate_url": "https://secure.winred.com/boozman-for-arkansas/website",
+   "read_from": "live site"
+  },
+  "C001095": {
+   "name": "Tom Cotton",
+   "state": "AR",
+   "campaign_site": "https://tomcotton.com/",
+   "donate_url": "https://winred.tomcotton.com/tom-cotton/website-donation-button",
+   "read_from": "live site",
+   "note": "Donate button uses the campaign's own WinRed subdomain (winred.tomcotton.com), not secure.winred.com."
+  },
+  "H000273": {
+   "name": "John W. Hickenlooper",
+   "state": "CO",
+   "campaign_site": "https://hickenlooper.com/",
+   "donate_url": "https://secure.actblue.com/donate/giddy-up-pac-website",
+   "read_from": "live site",
+   "note": "The page slug says 'giddy-up-pac' (Giddy Up PAC is his leadership PAC) although the site footer says Paid for by Hickenlooper for Colorado. The recipient named on the ActBlue page was not checked; confirm before use."
+  },
+  "C001088": {
+   "name": "Christopher A. Coons",
+   "state": "DE",
+   "campaign_site": "https://www.chriscoons.com/",
+   "donate_url": "https://secure.actblue.com/contribute/page/chriscoons.com",
+   "read_from": "live site"
+  },
+  "S001217": {
+   "name": "Rick Scott",
+   "state": "FL",
+   "campaign_site": "https://rickscott.com/",
+   "donate_url": "https://secure.winred.com/teamrickscott/donate-website/",
+   "read_from": "live site",
+   "note": "rickscottforflorida.com redirects to rickscott.com. Footer: Paid for by Rick Scott for Florida; button text 'Donate to Rick Scott for Senate'. The WinRed account slug is 'teamrickscott', not the committee name; recipient on the WinRed page not checked."
+  },
+  "M001244": {
+   "name": "Ashley Moody",
+   "state": "FL",
+   "campaign_site": "https://ashleymoody.com/",
+   "donate_url": "https://secure.winred.com/moody-for-florida/donate-now",
+   "read_from": "live site"
+  },
+  "S001194": {
+   "name": "Brian Schatz",
+   "state": "HI",
+   "campaign_site": "https://www.brianschatz.com/",
+   "donate_url": "https://secure.actblue.com/donate/brian-schatz-3",
+   "read_from": "live site"
+  },
+  "R000584": {
+   "name": "James E. Risch",
+   "state": "ID",
+   "campaign_site": "https://senatorrisch.com/",
+   "donate_url": "https://secure.winred.com/risch/support-jim-risch",
+   "read_from": "live site",
+   "note": "Footer: Paid for by Jim Risch for U.S. Senate Committee. Beware jimrisch.com: it is an opposition/parody site ('Serving the Epstein Class') whose donate link goes to an anti-Risch group."
+  },
+  "C000880": {
+   "name": "Mike Crapo",
+   "state": "ID",
+   "campaign_site": "https://crapoforsenate.com/",
+   "donate_url": "https://crapoforsenate.com/donations/",
+   "read_from": "live site",
+   "note": "Donate button goes to an on-site page, not directly to a processor."
+  },
+  "Y000064": {
+   "name": "Todd Young",
+   "state": "IN",
+   "campaign_site": "https://toddyoung.org/",
+   "donate_url": "https://secure.winred.com/todd-young/toddyoung",
+   "read_from": "live site",
+   "note": "This is the nav-menu Donate link. A second DONATE button in the top bar goes to https://secure.winred.com/todd-young/homepage (same WinRed account)."
+  },
+  "B001299": {
+   "name": "Jim Banks",
+   "state": "IN",
+   "campaign_site": "https://banksforsenate.com/",
+   "donate_url": "https://secure.winred.com/banksforsenate/homepagesenate-tag",
+   "read_from": "live site",
+   "note": "Main DONATE NOW buttons. One other button on the page goes to a different account, secure.winred.com/team-banks/46130webhome (likely a joint committee); not used."
+  },
+  "G000386": {
+   "name": "Chuck Grassley",
+   "state": "IA",
+   "campaign_site": "https://grassleyworks.com/",
+   "donate_url": "https://secure.winred.com/grassley/donate/",
+   "read_from": "live site"
+  },
+  "E000295": {
+   "name": "Joni Ernst",
+   "state": "IA",
+   "campaign_site": "https://joniernst.com/",
+   "donate_url": "https://secure.winred.com/joni-ernst/website",
+   "read_from": "live site",
+   "note": "Ernst did not seek re-election in 2026; site and donate link were still live on 2026-11-27."
+  },
+  "M000934": {
+   "name": "Jerry Moran",
+   "state": "KS",
+   "campaign_site": "https://moranforkansas.com/",
+   "donate_url": "https://secure.winred.com/moran-for-kansas/website",
+   "read_from": "live site"
+  },
+  "M001198": {
+   "name": "Roger Marshall",
+   "state": "KS",
+   "campaign_site": "https://kansansformarshall.com/",
+   "donate_url": "https://secure.anedot.com/kansans-for-marshall/donate",
+   "read_from": "Internet Archive 20261104045906",
+   "note": "Domain (from Ballotpedia's campaign-website link) no longer resolves in DNS as of 2026-11-27, so the link was read from the Nov 4, 2026 archive copy (footer: Paid for by Kansans for Marshall). He was on the Nov 2026 ballot; a search result suggested he lost, not verified. The Anedot page may be closed."
+  },
+  "P000603": {
+   "name": "Rand Paul",
+   "state": "KY",
+   "campaign_site": "https://randpaul.com/",
+   "donate_url": "https://secure.winred.com/randpaul/donate/",
+   "read_from": "live site"
+  },
+  "K000393": {
+   "name": "John Kennedy",
+   "state": "LA",
+   "campaign_site": "https://johnkennedy.com/",
+   "donate_url": "https://secure.winred.com/kennedy/homepage",
+   "read_from": "live site"
+  },
+  "C001035": {
+   "name": "Susan M. Collins",
+   "state": "ME",
+   "campaign_site": "https://susancollins.com/",
+   "donate_url": "https://secure.winred.com/susan-collins/donate-contributebutton-2026",
+   "read_from": "Internet Archive 20261103123858",
+   "note": "The LIVE site has no donate button any more: since about Nov 5, 2026 it shows only a concession statement (she says she called Troy Jackson to congratulate him). The link is from the last pre-election archive copy and is probably no longer wanted; consider treating as null."
+  },
+  "K000383": {
+   "name": "Angus S. King, Jr.",
+   "state": "ME",
+   "campaign_site": "https://angusformaine.com/",
+   "donate_url": null,
+   "read_from": "live site",
+   "note": "Null. The live home page returns a 404 'Thank You' shell with no links, and every Internet Archive capture since 2025 is a bot-check page ('One moment, please...'), so no donate link could be read. Not up until 2030."
+  },
+  "P000595": {
+   "name": "Gary C. Peters",
+   "state": "MI",
+   "campaign_site": "https://petersformichigan.com/",
+   "donate_url": "https://secure.actblue.com/donate/gary-peters-2",
+   "read_from": "live site",
+   "note": "Peters did not seek re-election in 2026; site and donate link were still live on 2026-11-27."
+  },
+  "S001208": {
+   "name": "Elissa Slotkin",
+   "state": "MI",
+   "campaign_site": "https://elissaslotkin.org/",
+   "donate_url": "https://secure.actblue.com/donate/ebs-website",
+   "read_from": "live site"
+  },
+  "K000367": {
+   "name": "Amy Klobuchar",
+   "state": "MN",
+   "campaign_site": "https://www.amyklobuchar.com/",
+   "donate_url": null,
+   "read_from": "live site",
+   "note": "Null. amyklobuchar.com is now 'Amy Klobuchar for Governor' (footer: paid for by Minnesotans for Klobuchar committee, a state committee). Its Donate button goes to the on-site page https://www.amyklobuchar.com/donate, which funds the governor campaign, not a Senate principal campaign committee. No Senate campaign site found."
+  },
+  "W000437": {
+   "name": "Roger F. Wicker",
+   "state": "MS",
+   "campaign_site": "https://wickerforsenate.com/",
+   "donate_url": "https://secure.anedot.com/wickerforsenate/wfs2024",
+   "read_from": "live site",
+   "note": "Nav 'Contribute' link; the slug is left over from the 2024 cycle but is what the live site uses."
+  },
+  "H001079": {
+   "name": "Cindy Hyde-Smith",
+   "state": "MS",
+   "campaign_site": "https://cindyhydesmith.com/",
+   "donate_url": "https://secure.winred.com/cindy-hyde-smith/donate",
+   "read_from": "Internet Archive 20261112015824",
+   "note": "Live site is down as of 2026-11-27 (hosting default page, 'domain not yet pointed'); the Nov 13 archive copy shows the same. Link read from the Nov 12, 2026 archive copy: header Contribute button. The nav menu's Contribute item went to the on-site page https://cindyhydesmith.com/donate/."
+  },
+  "S001227": {
+   "name": "Eric Schmitt",
+   "state": "MO",
+   "campaign_site": "https://www.schmittforsenate.com/",
+   "donate_url": "https://secure.winred.com/schmitt-for-senate/donate-today",
+   "read_from": "live site",
+   "note": "The fixed Donate buttons use this page; the nav-menu Donate link goes to https://secure.winred.com/schmitt-for-senate/homepage (same account)."
+  },
+  "D000618": {
+   "name": "Steve Daines",
+   "state": "MT",
+   "campaign_site": "https://stevedaines.com/",
+   "donate_url": "https://secure.winred.com/daines-senate-majority-fund/website",
+   "read_from": "Internet Archive 20261107200939",
+   "note": "Live site blocks fetches (Cloudflare 403). CAUTION: the Donate button goes to a WinRed account named 'daines-senate-majority-fund', which by its name is a joint fundraising committee, not Steve Daines for Montana alone (the site footer says Paid for by Steve Daines for Montana). No link to a campaign-committee-only page was on the home page. Daines did not run in 2026."
+  },
+  "S001232": {
+   "name": "Tim Sheehy",
+   "state": "MT",
+   "campaign_site": "https://timformt.com/",
+   "donate_url": "https://secure.winred.com/tim-sheehy-for-mt/website",
+   "read_from": "Internet Archive 20261107044524",
+   "note": "Live site blocks fetches (Cloudflare 403); read from archive copy. Footer: Paid for by Tim Sheehy for Montana."
+  }
+ }
+}

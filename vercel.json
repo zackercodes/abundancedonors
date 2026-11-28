@@ -10,6 +10,21 @@
       ],
       "destination": "https://abundancedonors.org/$1",
       "permanent": true
+    },
+    {
+      "source": "/dashboard(/.*)?",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/share-cards(/.*)?",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/union-designs(/.*)?",
+      "destination": "/",
+      "permanent": false
     }
   ],
   "headers": [
@@ -58,7 +73,7 @@
       ]
     },
     {
-      "source": "/(analysis|share-cards|union-designs|dashboard)/(.*)",
+      "source": "/analysis/(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",

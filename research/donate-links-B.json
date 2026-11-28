@@ -1,0 +1,238 @@
+{
+ "generated": "2026-11-27",
+ "method": "For each senator, fetched the home page of the official campaign website (one plain HTTP GET; Internet Archive copy where the live site returned a Cloudflare 403) and read the href of its Donate/Contribute button. Tracking parameters (refcode, utm, amount, recurring, express_lane, source codes) stripped. Campaign sites identified by known domain or web search and confirmed by the page's own title/disclaimer. No URL was guessed or taken from search results.",
+ "links": {
+  "F000463": {
+   "name": "Deb Fischer",
+   "state": "NE",
+   "campaign_site": "https://debfornebraska.com/",
+   "donate_url": "https://secure.winred.com/debfischer/pg-website-donate",
+   "read_from": "live site",
+   "note": "debfischer.com is not hers (an archived copy is a real-estate agent's page); the campaign site is debfornebraska.com."
+  },
+  "R000618": {
+   "name": "Pete Ricketts",
+   "state": "NE",
+   "campaign_site": "https://petericketts.com/",
+   "donate_url": "https://secure.anedot.com/pete-ricketts-for-senate/33c2056e-4e94-4c9a-8596-31eeeb032b4b",
+   "read_from": "live site"
+  },
+  "R000608": {
+   "name": "Jacky Rosen",
+   "state": "NV",
+   "campaign_site": "https://www.rosenfornevada.com/",
+   "donate_url": "https://secure.actblue.com/donate/rosenfornevada_website",
+   "read_from": "live site"
+  },
+  "H001046": {
+   "name": "Martin Heinrich",
+   "state": "NM",
+   "campaign_site": "https://www.martinheinrich.com/",
+   "donate_url": "https://secure.actblue.com/contribute/page/mh4s",
+   "read_from": "live site"
+  },
+  "S000148": {
+   "name": "Charles E. Schumer",
+   "state": "NY",
+   "campaign_site": "https://www.chuckschumer.com/",
+   "donate_url": "https://secure.actblue.com/donate/chuck-schumer",
+   "read_from": "live site",
+   "note": "The Donate button points to chuckschumer.com/donate, which 301-redirects to this ActBlue page (refcode stripped)."
+  },
+  "T000476": {
+   "name": "Thom Tillis",
+   "state": "NC",
+   "campaign_site": "https://thomtillis.com/",
+   "donate_url": null,
+   "read_from": "live site",
+   "note": "Not running again; the site is a single 'Thank you, North Carolina' farewell page with no donate link."
+  },
+  "B001305": {
+   "name": "Ted Budd",
+   "state": "NC",
+   "campaign_site": "https://tedbudd.com/",
+   "donate_url": "https://secure.winred.com/tedbudd/become-a-supporter-website",
+   "read_from": "live site"
+  },
+  "H001061": {
+   "name": "John Hoeven",
+   "state": "ND",
+   "campaign_site": "https://hoevenforsenate.com/",
+   "donate_url": "https://secure.anedot.com/hoeven-for-senate/donate",
+   "read_from": "live site"
+  },
+  "C001096": {
+   "name": "Kevin Cramer",
+   "state": "ND",
+   "campaign_site": "https://kevincramer.org/",
+   "donate_url": "https://secure.winred.com/cramer-for-senate/contribute",
+   "read_from": "live site"
+  },
+  "M001242": {
+   "name": "Bernie Moreno",
+   "state": "OH",
+   "campaign_site": "https://berniemoreno.com/",
+   "donate_url": "https://secure.winred.com/bernie-moreno-for-senate/donate",
+   "read_from": "Internet Archive 20261107044537",
+   "note": "Live site returns a Cloudflare 403 to plain fetches."
+  },
+  "H001104": {
+   "name": "Jon Husted",
+   "state": "OH",
+   "campaign_site": "https://www.jonhustedforsenate.com/",
+   "donate_url": "https://secure.winred.com/husted-for-senate/donate-today",
+   "read_from": "live site",
+   "note": "jonhusted.com redirects to jonhustedforsenate.com."
+  },
+  "L000575": {
+   "name": "James Lankford",
+   "state": "OK",
+   "campaign_site": "https://jameslankford.com/",
+   "donate_url": "https://secure.winred.com/families-for-james-lankford/donate",
+   "read_from": "live site"
+  },
+  "A000383": {
+   "name": "Alan Armstrong",
+   "state": "OK",
+   "campaign_site": null,
+   "donate_url": null,
+   "read_from": null,
+   "note": "No campaign site found. Appointed March 2026 to finish Markwayne Mullin's term through the end of the year and, per news reports, pledged under state law not to run for the seat."
+  },
+  "F000479": {
+   "name": "John Fetterman",
+   "state": "PA",
+   "campaign_site": "https://www.johnfetterman.com/",
+   "donate_url": "https://secure.anedot.com/fetterman-for-pa/fetterman-fundraising",
+   "read_from": "live site",
+   "note": "Unusual for a Democrat: the site's Donate buttons go to Anedot, not ActBlue."
+  },
+  "M001243": {
+   "name": "David McCormick",
+   "state": "PA",
+   "campaign_site": "https://www.davemccormickpa.com/",
+   "donate_url": "https://secure.winred.com/mccormick-pa/home-page",
+   "read_from": "live site"
+  },
+  "W000802": {
+   "name": "Sheldon Whitehouse",
+   "state": "RI",
+   "campaign_site": "https://whitehouseforsenate.com/",
+   "donate_url": "https://secure.actblue.com/contribute/page/whitehouse_website",
+   "read_from": "live site"
+  },
+  "R000122": {
+   "name": "Jack Reed",
+   "state": "RI",
+   "campaign_site": "https://jackreed.com/",
+   "donate_url": "https://secure.actblue.com/donate/contribute-to-jack-reed",
+   "read_from": "live site"
+  },
+  "S001184": {
+   "name": "Tim Scott",
+   "state": "SC",
+   "campaign_site": "https://votetimscott.com/",
+   "donate_url": "https://secure.winred.com/vote-tim-scott/join-tims-team-today/",
+   "read_from": "Internet Archive 20261009173918",
+   "note": "Live site returns a Cloudflare 403 to plain fetches."
+  },
+  "G000608": {
+   "name": "Darline Graham",
+   "state": "SC",
+   "campaign_site": "https://www.darlinegraham.com/",
+   "donate_url": null,
+   "read_from": "live site",
+   "note": "Site is a single concession page ('this campaign has ended', paid for by Darline for Senate) with no donate link; darlineforsenate.com redirects to it."
+  },
+  "T000250": {
+   "name": "John Thune",
+   "state": "SD",
+   "campaign_site": "https://www.johnthune.com/",
+   "donate_url": "https://secure.winred.com/friends-of-john-thune/donate",
+   "read_from": "live site",
+   "note": "The nav Contribute link (johnthune.com/contribute) 301-redirects to the same WinRed page."
+  },
+  "B001243": {
+   "name": "Marsha Blackburn",
+   "state": "TN",
+   "campaign_site": "https://marshablackburn.com/",
+   "donate_url": null,
+   "read_from": "live site",
+   "note": "Her site is now 'Marsha Blackburn for Governor'; its Donate button goes to a state governor committee page, https://secure.winred.com/marsha-for-governor/website, not a Senate committee. No Senate campaign donate link found."
+  },
+  "H000601": {
+   "name": "Bill Hagerty",
+   "state": "TN",
+   "campaign_site": "https://teamhagerty.com/",
+   "donate_url": "https://secure.winred.com/teamhagerty/website",
+   "read_from": "Internet Archive 20260920235306",
+   "note": "Live site returns a Cloudflare 403 to plain fetches."
+  },
+  "C001098": {
+   "name": "Ted Cruz",
+   "state": "TX",
+   "campaign_site": "https://www.tedcruz.org/",
+   "donate_url": "https://secure.winred.com/ted-cruz/homepage-link",
+   "read_from": "live site"
+  },
+  "L000577": {
+   "name": "Mike Lee",
+   "state": "UT",
+   "campaign_site": "https://leeforsenate.com/",
+   "donate_url": "https://secure.winred.com/mikelee/c823abb6-62cf-4a3a-b65a-fff4fadc0dc7",
+   "read_from": "live site"
+  },
+  "C001114": {
+   "name": "John R. Curtis",
+   "state": "UT",
+   "campaign_site": "https://www.johncurtis.org/",
+   "donate_url": "https://secure.anedot.com/johncurtis/contribute",
+   "read_from": "live site"
+  },
+  "W000805": {
+   "name": "Mark R. Warner",
+   "state": "VA",
+   "campaign_site": "https://www.markwarnerva.com/",
+   "donate_url": "https://secure.actblue.com/donate/web_2025",
+   "read_from": "live site"
+  },
+  "C001047": {
+   "name": "Shelley Moore Capito",
+   "state": "WV",
+   "campaign_site": "https://shelleymoorecapito.com/",
+   "donate_url": "https://secure.winred.com/shelley-moore-capito/donate",
+   "read_from": "live site",
+   "note": "capitoforwv.com redirects to shelleymoorecapito.com."
+  },
+  "J000312": {
+   "name": "James C. Justice",
+   "state": "WV",
+   "campaign_site": "https://jimjusticewv.com/",
+   "donate_url": "https://secure.winred.com/jim-justice-for-us-senate/website",
+   "read_from": "live site",
+   "note": "jimjustice.com is an unrelated person's site; the campaign site is jimjusticewv.com."
+  },
+  "J000293": {
+   "name": "Ron Johnson",
+   "state": "WI",
+   "campaign_site": "https://www.ronjohnsonforsenate.com/",
+   "donate_url": "https://secure.winred.com/ron-johnson/website",
+   "read_from": "live site"
+  },
+  "B001261": {
+   "name": "John Barrasso",
+   "state": "WY",
+   "campaign_site": "https://barrassoforwyoming.com/",
+   "donate_url": "https://secure.winred.com/barrasso/website-donation/",
+   "read_from": "live site",
+   "note": "Button is labeled 'Chip In'."
+  },
+  "L000571": {
+   "name": "Cynthia M. Lummis",
+   "state": "WY",
+   "campaign_site": "https://lummisforwyoming.com/",
+   "donate_url": "https://secure.winred.com/lummis-for-wyoming/donate",
+   "read_from": "live site"
+  }
+ }
+}

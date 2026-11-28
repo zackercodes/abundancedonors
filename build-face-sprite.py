@@ -16,7 +16,7 @@ for i, b in enumerate(ids):
     x, y = (i % COLS) * PW, (i // COLS) * PH
     # Stretch the edge pixels into the gutter so neighbours never bleed in.
     sheet.paste(im.resize((PW, PH), Image.BILINEAR), (x, y)); sheet.paste(im, (x + PAD, y + PAD))
-sheet.save('public/faces/sprite-v1.jpg', quality=82, optimize=True, progressive=True)
+sheet.save('public/faces/sprite-v1.jpg', quality=68, optimize=True, progressive=True)  # faces draw at 36px or less, so 68 is visually the same at about a quarter less weight
 const = "/*SPRITE*/const SPRITE = {src: 'faces/sprite-v1.jpg', cols: %d, pw: %d, ph: %d, pad: %d, cw: %d, ch: %d, W: %d, H: %d, ids: '%s'.split(',')};/*END-SPRITE*/" % (
     COLS, PW, PH, PAD, CW, CH, sheet.width, sheet.height, ','.join(ids))
 for path in ('public/index.html', 'congress-view.js'):

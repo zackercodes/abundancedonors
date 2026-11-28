@@ -18,8 +18,24 @@ Made by [Zack Rosen](https://www.linkedin.com/in/zacharyrosen/) and Claude.
 python3 build-analysis.py && python3 build-analysis-tab.py
 ```
 
+## Contributing
+
+Edits and pull requests are welcome from anyone: fork the repo, make the change, and open a pull request. Good pull requests:
+
+- Fix a number, a name or a side, with a link to the public record that supports it.
+- Add a funder, group or grant that is missing, with its source.
+- Improve the charts, the layout or the build scripts.
+
+Data lives in `research/`; the pages in `public/` are built from it, so change the data and rerun the build rather than editing the built page. If you are not sure, open an issue instead.
+
+Please do not add people on the strength of a name match alone, and do not add home addresses.
+
 ## Corrections
 
 We want the data to be as accurate as possible. Use the form at the bottom of the [Analysis tab](https://abundancedonors.org/#analysis), or open an issue.
 
 People named in the research files appear only where a public record or a second source supports it.
+
+## License
+
+The code and the compiled data are released under the [MIT License](LICENSE). Logos and photographs of people and organizations belong to their owners and are not covered by it.

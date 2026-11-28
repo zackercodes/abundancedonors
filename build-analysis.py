@@ -563,7 +563,7 @@ def main():
     s = re.sub(r'<h2 id="web">4\. .*?</h2><p class="sub">.*?</p>', '<h2 id="web">4. Lobbying, statements and other public records</h2><p class="sub">Records beyond grants and tax filings: who lobbies, who advertises, who sits on whose board, and when each side spoke up.</p>', s, flags=re.S)
     s = s.replace('<a href="#web">Web research</a>', '<a href="#web">Public records</a>')
     s = re.sub(r'<p class="by">.*?</p>', '', s)
-    s = s.replace('</main>', '<p class="by">Made by <a href="https://www.linkedin.com/in/zacharyrosen/" target="_blank" rel="noopener">Zack Rosen</a> and Claude. <a href="/">Back to the site</a> · <a href="/#analysis">Methodology and corrections</a></p></main>', 1)
+    s = s.replace('</main>', '<p class="by">Made by <a href="https://www.linkedin.com/in/zacharyrosen/" target="_blank" rel="noopener">Zack Rosen</a> and Claude. The code and data are open source <a href="https://github.com/zackercodes/abundancedonors" target="_blank" rel="noopener">on GitHub</a>. Edits and pull requests are welcome. <a href="/">Back to the site</a> · <a href="/#analysis">Methodology and corrections</a></p></main>', 1)
 
     built, waiting = [], []
     # "How dependent each group is" and "Dollars per member" were removed at Zack's request (too sensitive); do not re-add.

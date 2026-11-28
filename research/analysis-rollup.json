@@ -97,9 +97,9 @@
   "city": "Boston",
   "state": "MA",
   "opp": 77115185,
-  "sup": 32064454,
+  "sup": 32746973,
   "non": 16981239,
-  "total": 126160878,
+  "total": 126843397,
   "gifts": [
    {
     "grp": "NRDC",
@@ -510,11 +510,21 @@
     "source": "https://projects.propublica.org/nonprofits/organizations/110303001/202622879349301322/full",
     "conf": "high",
     "soft": false
+   },
+   {
+    "grp": "Center for Public Enterprise",
+    "k": "sup",
+    "amount": 682519,
+    "years": "2024-2025",
+    "what": "To Center for Public Enterprise (c3 sister of the Action Fund). By year: FY2024 (07/2023-06/2024) $295K, FY2025 (07/2024-06/2025) $388K. Stated purpose: \"For grant recipient's exempt purposes\". Pass-through: donor-advised fund sponsor (legal name Fidelity Investments Charitable Gift Fund); underlying donors not named Pass-through: the original donors are not named.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/110303001/202622879349301322/full",
+    "conf": "high",
+    "soft": false
    }
   ],
   "cat": "pass-through",
   "people": [],
-  "sided": 109179639
+  "sided": 109862158
  },
  {
   "name": "Foundation For The Carolinas",
@@ -1419,9 +1429,9 @@
   "city": "San Francisco",
   "state": "CA",
   "opp": 21003873,
-  "sup": 10734800,
+  "sup": 11034800,
   "non": 2782458,
-  "total": 34521131,
+  "total": 34821131,
   "gifts": [
    {
     "grp": "NRDC",
@@ -1752,11 +1762,21 @@
     "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
     "conf": "high",
     "soft": false
+   },
+   {
+    "grp": "Center for Public Enterprise",
+    "k": "sup",
+    "amount": 300000,
+    "years": "2023-2024",
+    "what": "To Center for Public Enterprise (c3 sister of the Action Fund). By year: 2023 $100K, 2024 $200K. Stated purpose: \"TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.\"",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
    }
   ],
   "cat": "pass-through",
   "people": [],
-  "sided": 31738673
+  "sided": 32038673
  },
  {
   "name": "MacArthur Foundation",

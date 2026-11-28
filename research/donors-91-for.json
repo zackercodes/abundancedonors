@@ -824,6 +824,36 @@
      "confidence": "high"
     }
    ]
+  },
+  {
+   "group": "Center for Public Enterprise",
+   "notes": "The Action Fund, which signed the letter, has no IRS filing, so no gifts to it can be documented. These gifts went to its sister charity, the Center for Public Enterprise (EIN 88-2707214), and are counted under the family rule.",
+   "donors": [
+    {
+     "name": "Fidelity Charitable",
+     "type": "donor-advised fund",
+     "city": "Boston",
+     "state": "MA",
+     "amount": 682519,
+     "amount_text": "$683K over 2024-2025",
+     "years": "2024-2025",
+     "what": "To Center for Public Enterprise (c3 sister of the Action Fund). By year: FY2024 (07/2023-06/2024) $295K, FY2025 (07/2024-06/2025) $388K. Stated purpose: \"For grant recipient's exempt purposes\". Pass-through: donor-advised fund sponsor (legal name Fidelity Investments Charitable Gift Fund); underlying donors not named Pass-through: the original donors are not named.",
+     "source": "https://projects.propublica.org/nonprofits/organizations/110303001/202622879349301322/full",
+     "confidence": "high"
+    },
+    {
+     "name": "Energy Foundation (United States Energy Foundation)",
+     "type": "foundation",
+     "city": "San Francisco",
+     "state": "CA",
+     "amount": 300000,
+     "amount_text": "$300K over 2023-2024",
+     "years": "2023-2024",
+     "what": "To Center for Public Enterprise (c3 sister of the Action Fund). By year: 2023 $100K, 2024 $200K. Stated purpose: \"TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.\"",
+     "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+     "confidence": "high"
+    }
+   ]
   }
  ]
 }

@@ -33,7 +33,7 @@
    "party": "Democratic",
    "member_position": "No position",
    "opp": 21003873,
-   "sup": 10734800,
+   "sup": 11034800,
    "address_source": "https://projects.propublica.org/nonprofits/organizations/943126848",
    "note": "Census geocoder matched the street address (50 California St, San Francisco, CA 94111).",
    "filing_address": "50 California St Ste 1500",
@@ -933,7 +933,7 @@
    "member_position": "No position",
    "n_funders": 14,
    "opp": 115361093,
-   "sup": 33589660,
+   "sup": 33889660,
    "names": [
     "Climate Imperative Foundation",
     "Energy Foundation",

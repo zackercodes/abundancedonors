@@ -15,7 +15,9 @@
           "years": "2023",
           "what": "Grant announced Feb. 1, 2023 for local units and branches, national policy work and a new national headquarters; the NAACP calls it the largest donation it has received from a corporation.",
           "source": "https://naacp.org/articles/wells-fargo-announces-50-million-grant-naacp",
-          "confidence": "high"
+          "confidence": "high",
+          "count": false,
+          "count_why": "it paid for local branches and a new national headquarters, not work on the bill"
         },
         {
           "name": "Fidelity Investments Charitable Gift Fund (Fidelity Charitable)",
@@ -560,11 +562,11 @@
           "city": "Washington",
           "state": "DC",
           "ca": false,
-          "amount": 25000000,
-          "amount_text": "$25M",
+          "amount": 8798141,
+          "amount_text": "$8.8M paid as of November 2026, of $25M awarded; about $20M of the award is to be regranted",
           "years": "2023",
           "what": "Urban and Community Forestry award announced Sept. 2023, about $20M of it to be regranted to Latino community groups; GreenLatinos says the funds were frozen in January 2025.",
-          "source": "https://www.greenlatinos.org/?p=854",
+          "source": "https://www.usaspending.gov/award/ASST_NON_24CA11132544013_012",
           "confidence": "high"
         },
         {

@@ -7,7 +7,7 @@
   "A gift to a joint fundraising committee is counted once, at the joint committee; its later split among candidates and parties is not shown.",
   "Party labels describe the recipient, not the donor. Cross-partisan groups (Unite America PAC, The Bipartisan Network PAC, With Honor Fund, Center Forward, corporate PACs such as Amazon PAC) are \"other\". The Lincoln Project and Independence USA PAC are labelled Democratic-aligned on the basis of their spending in these cycles.",
   "Michael Bloomberg's roughly $1.09 billion to his own 2020 presidential campaign is reported separately as self_funding_own_campaign and is not in dem, n or top.",
-  "Several people appear under more than one funder (John and Laura Arnold; Bill Gates; Melinda French Gates), so household rows must not be added together. The Gates Foundation row combines three separate people (Bill Gates, Melinda French Gates, Warren Buffett) who are not one household.",
+  "Several people appear under more than one funder (John and Laura Arnold; Bill Gates; Melinda French Gates), so household rows must not be added together. The Gates Foundation row counts Bill Gates alone: Melinda French Gates left the foundation in 2024 and appears under Pivotal Philanthropies, and Warren Buffett ended his giving to it in July 2026.",
   "Records that could not be tied to the right person were dropped, which can undercount: see match_basis for Sam R. Walton (Bentonville AR records), Eric Schmidt (West Hollywood CA records) and Daniel R. Lewis (Miami Beach FL records).",
   "n counts positive contribution records after de-duplication; refunds reduce the dollar totals but are not counted in n.",
   "Hansjorg Wyss, Lisbet Rausing, Alan Parker and Jette Parker are reported to be non-US nationals living abroad or (Wyss) a Swiss citizen; foreign nationals without US permanent residency cannot legally give in federal elections, which is consistent with no records being found.",
@@ -151,7 +151,7 @@
     "Sergey Brin"
    ],
    "grants_against": 10196403,
-   "grants_for": 32942701,
+   "grants_for": 6027360,
    "dem": 0,
    "rep": 443000,
    "other": 0,
@@ -195,7 +195,7 @@
     "Laura Arnold"
    ],
    "grants_against": 220000,
-   "grants_for": 34311923,
+   "grants_for": 3756957,
    "dem": 2501125,
    "rep": 3312278,
    "other": 6537697,
@@ -299,7 +299,7 @@
     "Cari Tuna"
    ],
    "grants_against": 0,
-   "grants_for": 31195552,
+   "grants_for": 11627660,
    "dem": 123205400,
    "rep": 0,
    "other": 1950000,
@@ -402,7 +402,7 @@
     "Bill Gates"
    ],
    "grants_against": 14960047,
-   "grants_for": 14428008,
+   "grants_for": 8122307,
    "dem": 981600,
    "rep": 650800,
    "other": 32300,
@@ -473,7 +473,7 @@
     "Bill Gates"
    ],
    "grants_against": 5412042,
-   "grants_for": 20673009,
+   "grants_for": 12215262,
    "dem": 981600,
    "rep": 650800,
    "other": 32300,
@@ -545,7 +545,7 @@
     "Mark Heising"
    ],
    "grants_against": 11535000,
-   "grants_for": 10160000,
+   "grants_for": 4150000,
    "dem": 35415525,
    "rep": 0,
    "other": 542829,
@@ -869,7 +869,7 @@
     "Laura Baxter-Simons"
    ],
    "grants_against": 5650000,
-   "grants_for": 912500,
+   "grants_for": 562500,
    "dem": 7787734,
    "rep": 18400,
    "other": 122100,
@@ -1445,40 +1445,38 @@
   {
    "funder": "Gates Foundation",
    "people": [
-    "Bill Gates",
-    "Melinda French Gates",
-    "Warren Buffett"
+    "Bill Gates"
    ],
    "grants_against": 0,
    "grants_for": 1999898,
-   "dem": 4417499,
-   "rep": 1535400,
-   "other": 168640,
-   "n": 1242,
+   "dem": 981600,
+   "rep": 650800,
+   "other": 32300,
+   "n": 436,
    "top": [
     {
-     "recipient": "Biden Victory Fund / Harris Victory Fund",
-     "committee_id": "C00744946",
-     "party": "dem",
-     "party_basis": "well-known Democratic-aligned committee",
-     "amount": 919600
-    },
-    {
-     "recipient": "DCCC",
-     "committee_id": "C00000935",
-     "party": "dem",
-     "party_basis": "committee party DEM",
-     "amount": 248500
-    },
-    {
-     "recipient": "Maggie's List",
-     "committee_id": "C00469023",
+     "recipient": "Nooga PAC",
+     "committee_id": "C00686402",
      "party": "rep",
      "party_basis": "100% of its reported candidate spending backed Republicans",
-     "amount": 51000
+     "amount": 15000
+    },
+    {
+     "recipient": "Do Right Bayou PAC",
+     "committee_id": "C00635557",
+     "party": "rep",
+     "party_basis": "100% of its reported candidate spending backed Republicans",
+     "amount": 15000
+    },
+    {
+     "recipient": "Defense, Economic Renewal, Education And Knowledge PAC",
+     "committee_id": "C00531632",
+     "party": "dem",
+     "party_basis": "100% of its reported candidate spending backed Democrats",
+     "amount": 15000
     }
    ],
-   "match_basis": "Bill Gates: Name William H. Gates III / Bill Gates, Kirkland, Redmond or Medina WA, employer Gates Foundation, Breakthrough Energy, Microsoft or philanthropist; | Melinda French Gates: Name Melinda French Gates / Melinda Gates, Redmond, Kirkland or Medina WA, employer Pivotal Ventures or Gates Foundation. | Warren Buffett: Name Warren (E.) Buffett, Omaha NE, employer Berkshire Hathaway, CEO.",
+   "match_basis": "Bill Gates: Name William H. Gates III / Bill Gates, Kirkland, Redmond or Medina WA, employer Gates Foundation, Breakthrough Energy, Microsoft or philanthropist;",
    "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Gates%2C+William&contributor_name=Gates%2C+Bill&contributor_name=French+Gates%2C+Melinda&contributor_name=Gates%2C+Melinda&contributor_name=Buffett%2C+Warren&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
    "members": [
     {
@@ -1512,63 +1510,6 @@
      ],
      "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Gates%2C+William&contributor_name=Gates%2C+Bill&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
      "match_basis": "Name William H. Gates III / Bill Gates, Kirkland, Redmond or Medina WA, employer Gates Foundation, Breakthrough Energy, Microsoft or philanthropist;"
-    },
-    {
-     "person": "Melinda French Gates",
-     "dem": 3181799,
-     "rep": 884600,
-     "other": 136340,
-     "n": 801,
-     "top": [
-      {
-       "recipient": "Biden Victory Fund / Harris Victory Fund",
-       "committee_id": "C00744946",
-       "party": "dem",
-       "party_basis": "well-known Democratic-aligned committee",
-       "amount": 919600
-      },
-      {
-       "recipient": "Maggie's List",
-       "committee_id": "C00469023",
-       "party": "rep",
-       "party_basis": "100% of its reported candidate spending backed Republicans",
-       "amount": 51000
-      },
-      {
-       "recipient": "Rightnow Women PAC",
-       "committee_id": "C00551366",
-       "party": "rep",
-       "party_basis": "100% of its reported candidate spending backed Republicans",
-       "amount": 35000
-      }
-     ],
-     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=French+Gates%2C+Melinda&contributor_name=Gates%2C+Melinda&contributor_state=WA&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
-     "match_basis": "Name Melinda French Gates / Melinda Gates, Redmond, Kirkland or Medina WA, employer Pivotal Ventures or Gates Foundation."
-    },
-    {
-     "person": "Warren Buffett",
-     "dem": 254100,
-     "rep": 0,
-     "other": 0,
-     "n": 5,
-     "top": [
-      {
-       "recipient": "DCCC",
-       "committee_id": "C00000935",
-       "party": "dem",
-       "party_basis": "committee party DEM",
-       "amount": 248500
-      },
-      {
-       "recipient": "Mark Kelly For Senate",
-       "committee_id": "C00696526",
-       "party": "dem",
-       "party_basis": "candidate party DEM",
-       "amount": 5600
-      }
-     ],
-     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Buffett%2C+Warren&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026&min_date=01%2F01%2F2019",
-     "match_basis": "Name Warren (E.) Buffett, Omaha NE, employer Berkshire Hathaway, CEO."
     }
    ]
   },

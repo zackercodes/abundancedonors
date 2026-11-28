@@ -12038,30 +12038,6 @@
    "cross_kind": null
   },
   {
-   "person": "Ben Jealous",
-   "seats": [
-    {
-     "org": "Sierra Club",
-     "entity": "Sierra Club (c4)",
-     "role": "group",
-     "side": "against",
-     "title": "EXECUTIVE DIRECTOR"
-    },
-    {
-     "org": "The Wilderness Society",
-     "entity": "The Wilderness Society (c3)",
-     "role": "group",
-     "side": "against",
-     "title": "GOV COUNCIL MEMBER"
-    }
-   ],
-   "status": "confirmed",
-   "basis": "The Wilderness Society's Governing Council page lists Ben Jealous (joined 2021); the Sierra Club filing lists him as executive director.",
-   "tie_type": "group-group",
-   "crosses_sides": false,
-   "cross_kind": null
-  },
-  {
    "person": "Daniel Cordalis",
    "seats": [
     {
@@ -12511,32 +12487,6 @@
    "cross_kind": "funder-on-group"
   },
   {
-   "person": "David Rockefeller Jr.",
-   "seats": [
-    {
-     "org": "Oceana",
-     "entity": "Oceana (c3)",
-     "role": "group",
-     "side": "against",
-     "title": "DIRECTOR"
-    },
-    {
-     "org": "Rockefeller Brothers Fund",
-     "entity": "Rockefeller Brothers Fund",
-     "role": "funder",
-     "side": "n/a",
-     "title": "TRUSTEE (UNTIL OCTOBER 23, 2024)",
-     "funder_opp": 450000,
-     "funder_sup": 0
-    }
-   ],
-   "status": "confirmed",
-   "basis": "Oceana's site lists David Rockefeller, Jr. on its board; the Rockefeller Brothers Fund filing lists the same name with the 'Jr.' suffix as trustee until October 23, 2024.",
-   "tie_type": "funder-group",
-   "crosses_sides": true,
-   "cross_kind": "funder-on-group"
-  },
-  {
    "person": "Derek Johnson",
    "seats": [
     {
@@ -12671,32 +12621,6 @@
    "cross_kind": "funder-on-group"
   },
   {
-   "person": "Kristian Parker",
-   "seats": [
-    {
-     "org": "Oceana",
-     "entity": "Oceana (c3)",
-     "role": "group",
-     "side": "against",
-     "title": "DIRECTOR"
-    },
-    {
-     "org": "ClimateWorks Foundation",
-     "entity": "ClimateWorks Foundation",
-     "role": "funder",
-     "side": "n/a",
-     "title": "BOARD DIRECTOR",
-     "funder_opp": 9203520,
-     "funder_sup": 150000
-    }
-   ],
-   "status": "confirmed",
-   "basis": "Oceana's bio describes Dr. Kristian Parker as an Oak Foundation trustee and founding Oceana board member; profiles list him on both the Oceana and ClimateWorks boards.",
-   "tie_type": "funder-group",
-   "crosses_sides": true,
-   "cross_kind": "funder-on-group"
-  },
-  {
    "person": "Lee Saunders",
    "seats": [
     {
@@ -12811,33 +12735,6 @@
    "cross_kind": "funder-on-group"
   },
   {
-   "person": "Rose McKinney-James",
-   "seats": [
-    {
-     "org": "Ceres",
-     "entity": "Ceres (c3)",
-     "role": "group",
-     "side": "for",
-     "title": "DIRECTOR (AS OF 10/07/25)"
-    },
-    {
-     "org": "Energy Foundation",
-     "entity": "Energy Foundation",
-     "role": "funder",
-     "side": "n/a",
-     "title": "BOARD MEMBER (THRU MARCH 2024)",
-     "funder_opp": 16449873,
-     "funder_sup": 41142130,
-     "comp": 1875
-    }
-   ],
-   "status": "confirmed",
-   "basis": "U.S. Energy Foundation announced Rose McKinney-James as board chair; ESG Dive reports her joining the Ceres board in 2025. Her Energy Foundation term ended March 2024, before the Ceres seat began.",
-   "tie_type": "funder-group",
-   "crosses_sides": true,
-   "cross_kind": "funder-on-group"
-  },
-  {
    "person": "Sarah Jaffe",
    "seats": [
     {
@@ -12871,7 +12768,7 @@
      "entity": "Earthjustice (c3)",
      "role": "group",
      "side": "against",
-     "title": "TRUSTEE, V CHAIR AT LRG (FROM 06/24)"
+     "title": "TRUSTEE"
     },
     {
      "org": "Sandler Foundation",
@@ -16065,6 +15962,115 @@
   {
    "name": "American Online Giving Foundation (Benevity)",
    "reason": "donor-advised fund sponsor"
+  }
+ ],
+ "overlaps_ended": [
+  {
+   "person": "Ben Jealous",
+   "seats": [
+    {
+     "org": "Sierra Club",
+     "entity": "Sierra Club (c4)",
+     "role": "group",
+     "side": "against",
+     "title": "EXECUTIVE DIRECTOR"
+    },
+    {
+     "org": "The Wilderness Society",
+     "entity": "The Wilderness Society (c3)",
+     "role": "group",
+     "side": "against",
+     "title": "GOV COUNCIL MEMBER"
+    }
+   ],
+   "status": "ended",
+   "basis": "The Wilderness Society's Governing Council page lists Ben Jealous (joined 2021); the Sierra Club filing lists him as executive director.",
+   "tie_type": "group-group",
+   "crosses_sides": false,
+   "cross_kind": null,
+   "ended_note": "Removed as Sierra Club executive director in 2025; only the Wilderness Society seat is current."
+  },
+  {
+   "person": "David Rockefeller Jr.",
+   "seats": [
+    {
+     "org": "Oceana",
+     "entity": "Oceana (c3)",
+     "role": "group",
+     "side": "against",
+     "title": "DIRECTOR"
+    },
+    {
+     "org": "Rockefeller Brothers Fund",
+     "entity": "Rockefeller Brothers Fund",
+     "role": "funder",
+     "side": "n/a",
+     "title": "TRUSTEE (UNTIL OCTOBER 23, 2024)",
+     "funder_opp": 450000,
+     "funder_sup": 0
+    }
+   ],
+   "status": "ended",
+   "basis": "Oceana's site lists David Rockefeller, Jr. on its board; the Rockefeller Brothers Fund filing lists the same name with the 'Jr.' suffix as trustee until October 23, 2024.",
+   "tie_type": "funder-group",
+   "crosses_sides": true,
+   "cross_kind": "funder-on-group",
+   "ended_note": "His Rockefeller Brothers Fund seat ended October 23, 2024."
+  },
+  {
+   "person": "Kristian Parker",
+   "seats": [
+    {
+     "org": "Oceana",
+     "entity": "Oceana (c3)",
+     "role": "group",
+     "side": "against",
+     "title": "DIRECTOR"
+    },
+    {
+     "org": "ClimateWorks Foundation",
+     "entity": "ClimateWorks Foundation",
+     "role": "funder",
+     "side": "n/a",
+     "title": "BOARD DIRECTOR",
+     "funder_opp": 9203520,
+     "funder_sup": 150000
+    }
+   ],
+   "status": "ended",
+   "basis": "Oceana's bio describes Dr. Kristian Parker as an Oak Foundation trustee and founding Oceana board member; profiles list him on both the Oceana and ClimateWorks boards.",
+   "tie_type": "funder-group",
+   "crosses_sides": true,
+   "cross_kind": "funder-on-group",
+   "ended_note": "No longer listed on the Oceana or ClimateWorks board rosters."
+  },
+  {
+   "person": "Rose McKinney-James",
+   "seats": [
+    {
+     "org": "Ceres",
+     "entity": "Ceres (c3)",
+     "role": "group",
+     "side": "for",
+     "title": "DIRECTOR (AS OF 10/07/25)"
+    },
+    {
+     "org": "Energy Foundation",
+     "entity": "Energy Foundation",
+     "role": "funder",
+     "side": "n/a",
+     "title": "BOARD MEMBER (THRU MARCH 2024)",
+     "funder_opp": 16449873,
+     "funder_sup": 41142130,
+     "comp": 1875
+    }
+   ],
+   "status": "ended",
+   "basis": "U.S. Energy Foundation announced Rose McKinney-James as board chair; ESG Dive reports her joining the Ceres board in 2025. Her Energy Foundation term ended March 2024, before the Ceres seat began.",
+   "tie_type": "funder-group",
+   "crosses_sides": true,
+   "cross_kind": "funder-on-group",
+   "ended_note": "Her Energy Foundation term ended March 2024, before the Ceres seat began in October 2025; the two never overlapped."
   }
  ],
  "name_only_left_out": 16

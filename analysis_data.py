@@ -24,7 +24,8 @@ def rollup(C):
             key = x.get('key') or x['name']
             st = x.get('state') or ''
             r = by.setdefault(key, dict(name=key, type=x.get('type'), city=x.get('city') or '', state=st.upper() if len(st) == 2 else st, opp=0, sup=0, non=0, total=0, gifts=[]))
-            k = {'Opposes': 'opp', 'Supports': 'sup'}.get(side.get(grp), 'non')
+            # a gift marked not-counted stays on the group's card but adds to neither side
+            k = 'non' if x.get('nc') else {'Opposes': 'opp', 'Supports': 'sup'}.get(side.get(grp), 'non')
             a = x.get('amount') or 0
             r[k] += a; r['total'] += a
             r['gifts'].append(dict(grp=grp, k=k, amount=a, years=x.get('years'), what=x.get('what'), source=x.get('source'), conf=x.get('conf'), soft=False))

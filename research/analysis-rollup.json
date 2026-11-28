@@ -39,7 +39,7 @@
     "k": "opp",
     "amount": 100000000,
     "years": "2020",
-    "what": "One-time climate grant announced November 2020 (just before the 2021-2025 window); part went to the NRDC Action Fund",
+    "what": "One-time climate grant announced November 2020; part went to the NRDC Action Fund",
     "source": "https://www.nrdc.org/press-releases/nrdc-receives-100-million-bezos-earth-fund-accelerate-climate-action",
     "conf": "high",
     "soft": false
@@ -624,411 +624,6 @@
   "sided": 62807500
  },
  {
-  "name": "Energy Foundation",
-  "type": "foundation",
-  "city": "San Francisco",
-  "state": "CA",
-  "opp": 16449873,
-  "sup": 41142130,
-  "non": 2782458,
-  "total": 60374461,
-  "gifts": [
-   {
-    "grp": "NRDC",
-    "k": "opp",
-    "amount": 2847666,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Sierra Club",
-    "k": "opp",
-    "amount": 2531747,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE ENERGY OPTIMIZATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Earthjustice",
-    "k": "opp",
-    "amount": 1174000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD ",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "League of Conservation Voters",
-    "k": "opp",
-    "amount": 1690429,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD ",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Center for Biological Diversity",
-    "k": "opp",
-    "amount": 295005,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Union of Concerned Scientists",
-    "k": "opp",
-    "amount": 1040000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.; TO PROMOTE EDUCATION AND ANALYSIS ON THE BE",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "NAACP",
-    "k": "opp",
-    "amount": 136860,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "GreenLatinos",
-    "k": "opp",
-    "amount": 515000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD ",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Climate Justice Alliance",
-    "k": "opp",
-    "amount": 220000,
-    "years": "2023",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202423189349311477/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "WE ACT for Environmental Justice",
-    "k": "opp",
-    "amount": 2831666,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD AN EQUITABLE CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH. TO PROMOT",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Environment America",
-    "k": "opp",
-    "amount": 760500,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE ENERGY OPTIMIZATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Evergreen Action",
-    "k": "sup",
-    "amount": 1005000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE ENERGY OPTIMIZATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF ",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Citizens' Climate Lobby",
-    "k": "sup",
-    "amount": 185800,
-    "years": "2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Ceres",
-    "k": "sup",
-    "amount": 1419000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.; TO PROMOTE EDUCATION AND ANALYSIS TO ADVANC",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Niskanen Center",
-    "k": "sup",
-    "amount": 65000,
-    "years": "2023",
-    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202423189349311477/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Environmental Defense Fund",
-    "k": "non",
-    "amount": 1706458,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD ",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Public Citizen",
-    "k": "opp",
-    "amount": 1040000,
-    "years": "2022-2024",
-    "what": "Grants to Public Citizen Foundation, listed as United States Energy Foundation",
-    "source": "https://www.influencewatch.org/non-profit/public-citizen-foundation/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Environmental Law & Policy Center",
-    "k": "opp",
-    "amount": 1367000,
-    "years": "2023",
-    "what": "Largest of five annual grants listed 2020-2024 ($812,750 to $1,367,000 a year)",
-    "source": "https://www.influencewatch.org/non-profit/environmental-law-and-policy-center/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "National Audubon Society",
-    "k": "non",
-    "amount": 380000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Clean Air Task Force",
-    "k": "non",
-    "amount": 596000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Center for American Progress",
-    "k": "non",
-    "amount": 100000,
-    "years": "2024",
-    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "R Street Institute",
-    "k": "sup",
-    "amount": 825000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Securing America's Future Energy",
-    "k": "sup",
-    "amount": 262000,
-    "years": "2021",
-    "what": "Clean energy regranting foundation. Stated purpose of one grant: To support education and outreach to build a clean energy future.",
-    "source": "https://www.influencewatch.org/non-profit/securing-americas-future-energy-foundation/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Americans for a Clean Energy Grid",
-    "k": "sup",
-    "amount": 170000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.",
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Climate Power",
-    "k": "sup",
-    "amount": 21000000,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Advanced Energy Institute",
-    "k": "sup",
-    "amount": 4848000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Rocky Mountain Institute",
-    "k": "sup",
-    "amount": 2689666,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Clean Grid Alliance",
-    "k": "sup",
-    "amount": 2205000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Bluegreen Alliance Foundation",
-    "k": "sup",
-    "amount": 2020000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Clean Energy Buyers Association",
-    "k": "sup",
-    "amount": 1405000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Gridlab",
-    "k": "sup",
-    "amount": 985000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Climate Jobs National Resource Center",
-    "k": "sup",
-    "amount": 625000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "American Council On Renewable Energy",
-    "k": "sup",
-    "amount": 550000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Federation Of American Scientists",
-    "k": "sup",
-    "amount": 346557,
-    "years": "2023",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202423189349311477/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "The Nature Conservancy",
-    "k": "sup",
-    "amount": 166838,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Nature Conservancy",
-    "k": "sup",
-    "amount": 140769,
-    "years": "2023",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202423189349311477/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Rewiring America",
-    "k": "sup",
-    "amount": 116000,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Afl-Cio Working For America Institute",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Kansas Afl-Cio",
-    "k": "sup",
-    "amount": 12500,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
-    "conf": "high",
-    "soft": true
-   }
-  ],
-  "cat": "pass-through",
-  "people": [],
-  "sided": 57592003
- },
- {
   "name": "Climate Imperative Foundation",
   "type": "foundation",
   "city": "San Francisco",
@@ -1137,1086 +732,6 @@
    "Lukas Walton"
   ],
   "sided": 52932399
- },
- {
-  "name": "Wells Fargo",
-  "type": "corporate",
-  "city": "San Francisco",
-  "state": "CA",
-  "opp": 50000000,
-  "sup": 0,
-  "non": 0,
-  "total": 50000000,
-  "gifts": [
-   {
-    "grp": "NAACP",
-    "k": "opp",
-    "amount": 50000000,
-    "years": "2023",
-    "what": "Grant announced Feb. 1, 2023 for local units and branches, national policy work and a new national headquarters; the NAACP calls it the largest donation it has received from a corporation.",
-    "source": "https://naacp.org/articles/wells-fargo-announces-50-million-grant-naacp",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 50000000
- },
- {
-  "name": "Sergey Brin Family Foundation",
-  "type": "foundation",
-  "city": "San Francisco",
-  "state": "CA",
-  "opp": 10196403,
-  "sup": 32942701,
-  "non": 1594727,
-  "total": 44733831,
-  "gifts": [
-   {
-    "grp": "NRDC",
-    "k": "opp",
-    "amount": 2183781,
-    "years": "2024",
-    "what": "From the funder's own tax filings. ENERGY INITIATIVES",
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Earthjustice",
-    "k": "opp",
-    "amount": 6512343,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. GENERAL OPERATING SUPPORT; SUPPORT THE RIGHT TO ZERO TRANSPORTATION PROGRAM",
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "League of Conservation Voters",
-    "k": "opp",
-    "amount": 1500279,
-    "years": "2024",
-    "what": "From the funder's own tax filings. GENERAL OPERATING SUPPORT",
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Environmental Defense Fund",
-    "k": "non",
-    "amount": 1494727,
-    "years": "2024",
-    "what": "From the funder's own tax filings. GENERAL OPERATING SUPPORT",
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "National Audubon Society",
-    "k": "non",
-    "amount": 100000,
-    "years": "2023",
-    "what": "From the funder's own tax filings. GENERAL OPERATING SUPPORT, IN HONOR OF SUSAN ORR",
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202403199349105310/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Rewiring America",
-    "k": "sup",
-    "amount": 12000000,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Advanced Energy Institute",
-    "k": "sup",
-    "amount": 6027360,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Climate Jobs National Resource Center",
-    "k": "sup",
-    "amount": 5100000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Rocky Mountain Institute",
-    "k": "sup",
-    "amount": 5015001,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Climate Power Education Fund",
-    "k": "sup",
-    "amount": 2400000,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Interstate Renewable Energy Council",
-    "k": "sup",
-    "amount": 1200340,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Federation Of American Scientists",
-    "k": "sup",
-    "amount": 1000000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Gridlab",
-    "k": "sup",
-    "amount": 200000,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
-    "conf": "high",
-    "soft": true
-   }
-  ],
-  "cat": "living",
-  "people": [
-   "Sergey Brin"
-  ],
-  "sided": 43139104
- },
- {
-  "name": "Arnold Ventures",
-  "type": "foundation",
-  "city": "Houston",
-  "state": "TX",
-  "opp": 220000,
-  "sup": 34311923,
-  "non": 250000,
-  "total": 34781923,
-  "gifts": [
-   {
-    "grp": "Third Way",
-    "k": "sup",
-    "amount": 275000,
-    "years": "2024-2025",
-    "what": "From the funder's own tax filings. To support grantee's initiative, PACE: pathways to accelerating clean energy, and its efforts to identify the non-cost barriers in U.S. federal investments and incentives that are inten",
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Progressive Policy Institute",
-    "k": "sup",
-    "amount": 175000,
-    "years": "2024",
-    "what": "One grant",
-    "source": "https://grantable.co/nonprofits/the-third-way-foundation-inc-morg_64d918a758ff4f68ac4e24f403c0564a",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Citizens' Climate Lobby",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2025",
-    "what": "From the funder's own tax filings. To support grantee's general operations.",
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Breakthrough Institute",
-    "k": "sup",
-    "amount": 150000,
-    "years": "2024-2025",
-    "what": "From the funder's own tax filings. To support research, analysis, publication, and distribution of a report on National Environmental Policy Act lawsuits.",
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Niskanen Center",
-    "k": "sup",
-    "amount": 553454,
-    "years": "2023-2025",
-    "what": "From the funder's own tax filings. To conduct research to study and review current proposals and methodologies for determining product-level greenhouse gas emissions.; To support grantee's state capacity initiative and i",
-    "source": "https://assets.arnoldventures.org/uploads/2023-FORM-990PF-PD-COPY-44004.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Institute for Progress",
-    "k": "sup",
-    "amount": 150000,
-    "years": "2024",
-    "what": "From the funder's own tax filings. To conduct research on best practices in transit development and translate this research into actionable policy interventions at the federal level.",
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Inclusive Abundance",
-    "k": "sup",
-    "amount": 25000,
-    "years": "2024",
-    "what": "Grant listed without a stated purpose; year not stated on the source page",
-    "source": "https://impala.digital/public/profiles/93-3864714/overview",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Environmental Defense Fund",
-    "k": "non",
-    "amount": 250000,
-    "years": "2025",
-    "what": "From the funder's own tax filings. To support grantee's advocacy work regarding permitting reform.",
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Bipartisan Policy Center",
-    "k": "sup",
-    "amount": 907603,
-    "years": "2023-2025",
-    "what": "From the funder's own tax filings. To produce policy proposals for permitting reform in the United States, through the convening of a series of non-partisan roundtables.; To support grantee's efforts to improve federal p",
-    "source": "https://assets.arnoldventures.org/uploads/2023-FORM-990PF-PD-COPY-44004.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Public Citizen",
-    "k": "opp",
-    "amount": 220000,
-    "years": "2025",
-    "what": "From the funder's own tax filings. To defend the drug price negotiation provisions in the inflation reduction act (IRA) and continuing support of the IRA's implementation.",
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Up for Growth",
-    "k": "sup",
-    "amount": 270900,
-    "years": "2025",
-    "what": "From the funder's own tax filings. To develop and advocate for federal policy proposals aimed at increasing the production and preservation of housing to address the housing shortage in the United States.",
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Employ America",
-    "k": "sup",
-    "amount": 150000,
-    "years": "2024",
-    "what": "Philanthropy of John and Laura Arnold. Stated purpose of one grant: To research and amplify the macroeconomic benefits of cost control measures, like site neu",
-    "source": "https://www.influencewatch.org/non-profit/employ-america/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "American Conservation Coalition",
-    "k": "sup",
-    "amount": 50000,
-    "years": "2024",
-    "what": "From the funder's own tax filings. To provide general operating support.",
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Securing America's Future Energy",
-    "k": "sup",
-    "amount": 200000,
-    "years": "2024",
-    "what": "From the funder's own tax filings. To support grantee's permitting reform efforts and the energy security leadership council.",
-    "source": "https://assets.arnoldventures.org/uploads/2024-ANI-Form-990.pdf",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "New York University",
-    "k": "sup",
-    "amount": 4006080,
-    "years": "2022-2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2022-LJAF-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Welcoming Neighbors Network",
-    "k": "sup",
-    "amount": 2798683,
-    "years": "2024-2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2024-ANI-Form-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Amalgamated Charitable Foundation Inc",
-    "k": "sup",
-    "amount": 1579902,
-    "years": "2024-2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Hopewell Fund",
-    "k": "sup",
-    "amount": 1180515,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2023-FORM-990PF-PD-COPY-44004.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Terner Housing Innovation Labs Inc",
-    "k": "sup",
-    "amount": 1168912,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Greater Greater Washington",
-    "k": "sup",
-    "amount": 1105740,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Terner Housing Innovation Labs, Inc",
-    "k": "sup",
-    "amount": 1084872,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Brookings Institution",
-    "k": "sup",
-    "amount": 958498,
-    "years": "2024-2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Federation of American Scientists",
-    "k": "sup",
-    "amount": 769343,
-    "years": "2023-2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2023-FORM-990PF-PD-COPY-44004.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Clean Energy Buyers Association",
-    "k": "sup",
-    "amount": 750000,
-    "years": "2022-2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2022-ANI-Form-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Social Science Research Council",
-    "k": "sup",
-    "amount": 732800,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Land Liberty Movement, Inc",
-    "k": "sup",
-    "amount": 677045,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Land Use Atlas Inc",
-    "k": "sup",
-    "amount": 617970,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Urban Institute",
-    "k": "sup",
-    "amount": 530785,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Vox Media LLC",
-    "k": "sup",
-    "amount": 522044,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Texans for Housing",
-    "k": "sup",
-    "amount": 511500,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Center for Building Inc",
-    "k": "sup",
-    "amount": 500000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Policy Action for a Clean Tomorrow Inc",
-    "k": "sup",
-    "amount": 500000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Open New York Inc",
-    "k": "sup",
-    "amount": 500000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Mercatus Center, Inc",
-    "k": "sup",
-    "amount": 449232,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "National Governors Association Center for Best Practices",
-    "k": "sup",
-    "amount": 437710,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Abundant Housing MA Inc",
-    "k": "sup",
-    "amount": 428800,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Co2efficient LLC",
-    "k": "sup",
-    "amount": 407500,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Sightline Institute",
-    "k": "sup",
-    "amount": 400000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "President and Fellows of Harvard College",
-    "k": "sup",
-    "amount": 399798,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Harris County Housing Finance Corporation",
-    "k": "sup",
-    "amount": 365750,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Neighbors for More Neighbors",
-    "k": "sup",
-    "amount": 325000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Eno Transportation Foundation Inc",
-    "k": "sup",
-    "amount": 311826,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Regents of the University of California at Berkeley",
-    "k": "sup",
-    "amount": 307494,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "IEEE Foundation, Inc",
-    "k": "sup",
-    "amount": 300000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Yes in My Back Yard",
-    "k": "sup",
-    "amount": 299700,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "American Enterprise Institute for Public Policy Research",
-    "k": "sup",
-    "amount": 287172,
-    "years": "2022-2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2022-LJAF-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "University of Chicago",
-    "k": "sup",
-    "amount": 281946,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Bay Area Council Foundation",
-    "k": "sup",
-    "amount": 275744,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "National Bureau of Economic Research, Inc",
-    "k": "sup",
-    "amount": 271951,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Land Use Atlas, Inc",
-    "k": "sup",
-    "amount": 261566,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Bipartisan Climate Trust",
-    "k": "sup",
-    "amount": 250000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Smart Growth America",
-    "k": "sup",
-    "amount": 250000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Bipartisan Climate Action",
-    "k": "sup",
-    "amount": 250000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2024-ANI-Form-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Pew Charitable Trusts",
-    "k": "sup",
-    "amount": 250000,
-    "years": "2024-2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "ShelterJH",
-    "k": "sup",
-    "amount": 250000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Yes on Affordable Housing",
-    "k": "sup",
-    "amount": 250000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Gem State Housing Alliance",
-    "k": "sup",
-    "amount": 245000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "University of Notre Dame Du Lac Controllers Office 724 Grace Hall",
-    "k": "sup",
-    "amount": 240000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Mercatus Center Inc",
-    "k": "sup",
-    "amount": 225000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Abundance Network Education",
-    "k": "sup",
-    "amount": 220402,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Council on Technology and Society",
-    "k": "sup",
-    "amount": 210959,
-    "years": "2023",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2023-FORM-990PF-PD-COPY-44004.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Enterprise Community Partners, Inc",
-    "k": "sup",
-    "amount": 189013,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "World Resources Institute",
-    "k": "sup",
-    "amount": 177177,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "The Regents of the University of California, San Diego",
-    "k": "sup",
-    "amount": 144000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "The Regents of the University of California Los Angeles",
-    "k": "sup",
-    "amount": 135019,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Boldly Forward Colorado",
-    "k": "sup",
-    "amount": 130000,
-    "years": "2024-2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2024-ANI-Form-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Board of Regents of the University of Wisconsin System",
-    "k": "sup",
-    "amount": 112526,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Rocky Mountain Institute",
-    "k": "sup",
-    "amount": 105000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Abundant Housing LA Education Fund",
-    "k": "sup",
-    "amount": 101776,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Fair Share Housing Center, Inc",
-    "k": "sup",
-    "amount": 100001,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Fair Share Housing Center Inc",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "National Academy of Sciences",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "The University of North Carolina at Chapel Hill",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Trustees of Boston University",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Climate Solutions Action Fund",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Walksandiego",
-    "k": "sup",
-    "amount": 98756,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "The Regents of the University of California, Davis",
-    "k": "sup",
-    "amount": 73807,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Northwestern University",
-    "k": "sup",
-    "amount": 69460,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "George Washington University",
-    "k": "sup",
-    "amount": 62167,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Infrastrategies LLC",
-    "k": "sup",
-    "amount": 54520,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Effective Government",
-    "k": "sup",
-    "amount": 50000,
-    "years": "2023",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2023-ANI-Form-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "University of Notre Dame Du Lac",
-    "k": "sup",
-    "amount": 50000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Waypoint Strategy Group LLC",
-    "k": "sup",
-    "amount": 45000,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Yale University",
-    "k": "sup",
-    "amount": 39216,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "The Pennsylvania State University",
-    "k": "sup",
-    "amount": 32227,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Regents of the University of Minnesota",
-    "k": "sup",
-    "amount": 28062,
-    "years": "2025",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/LJAF_990-PF_2025-FORM.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "American Common Ground Council Inc",
-    "k": "sup",
-    "amount": 25000,
-    "years": "2023",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2023-FORM-990PF-PD-COPY-44004.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Inclusive Abundance Initiative Inc",
-    "k": "sup",
-    "amount": 25000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "603 Forward",
-    "k": "sup",
-    "amount": 10000,
-    "years": "2024",
-    "what": null,
-    "source": "https://assets.arnoldventures.org/uploads/2024-ANI-Form-990.pdf",
-    "conf": "high",
-    "soft": true
-   }
-  ],
-  "cat": "living",
-  "people": [
-   "John D. Arnold",
-   "Laura Arnold"
-  ],
-  "sided": 34531923
  },
  {
   "name": "National Philanthropic Trust",
@@ -2492,314 +1007,6 @@
   "sided": 31600327
  },
  {
-  "name": "Open Philanthropy",
-  "type": "foundation",
-  "city": "San Francisco",
-  "state": "CA",
-  "opp": 0,
-  "sup": 31195552,
-  "non": 0,
-  "total": 31195552,
-  "gifts": [
-   {
-    "grp": "Breakthrough Institute",
-    "k": "sup",
-    "amount": 50000,
-    "years": "2025",
-    "what": "From the funder's own tax filings. Abundance Conference (Abundance & Growth)",
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/the-breakthrough-institute-abundance-conference/",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Institute for Progress",
-    "k": "sup",
-    "amount": 9341660,
-    "years": "2023",
-    "what": "From the funder's own tax filings. General Support (2023) (Innovation Policy)",
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/institute-for-progress-general-support-2023/",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Inclusive Abundance",
-    "k": "sup",
-    "amount": 10000,
-    "years": "2024",
-    "what": "Support for the Abundance Conference",
-    "source": "https://www.longtermwiki.com/grants/AUsmoHygGx",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Employ America",
-    "k": "sup",
-    "amount": 1250000,
-    "years": "2022",
-    "what": "From the funder's own tax filings. Exit Grant (Macroeconomic Stabilization Policy)",
-    "source": "http://web.archive.org/web/20251119090524id_/https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Foundation for American Innovation",
-    "k": "sup",
-    "amount": 976000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. AI Safety Policy Advocacy (Navigating Transformative AI); Exit Grant (Navigating Transformative AI)",
-    "source": "http://web.archive.org/web/20251119090524id_/https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "California YIMBY",
-    "k": "sup",
-    "amount": 6200000,
-    "years": "2022-2025",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/california-yimby-ballot-initiative-scoping-grant/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Open New York",
-    "k": "sup",
-    "amount": 2500000,
-    "years": "2022-2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/open-new-york-housing-advocacy-in-new-york-2022/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Economic Innovation Group",
-    "k": "sup",
-    "amount": 1223935,
-    "years": "2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/economic-innovation-group-high-skilled-immigration-research-and-advocacy/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Center for Building in North America",
-    "k": "sup",
-    "amount": 1000000,
-    "years": "2022-2025",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/center-for-building-in-north-america-housing-code-reform/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "The Argument",
-    "k": "sup",
-    "amount": 1000000,
-    "years": "2025",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/the-argument-operational-costs/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Breakthrough Energy Action Inc",
-    "k": "sup",
-    "amount": 996878,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/812644663/202403209349313635/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Fair Share Housing Center",
-    "k": "sup",
-    "amount": 785000,
-    "years": "2023-2025",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/fair-share-housing-center-legal-work-in-nj/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Sightline Institute",
-    "k": "sup",
-    "amount": 710000,
-    "years": "2022-2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/sightline-institute-yimbytown-2022/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "YIMBY Law",
-    "k": "sup",
-    "amount": 680000,
-    "years": "2022-2024",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/yimby-law-general-support-2022/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "YIMBY Alliance",
-    "k": "sup",
-    "amount": 671830,
-    "years": "2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/yimby-alliance-pro-housing-advocacy/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Abundant Housing Massachusetts",
-    "k": "sup",
-    "amount": 600000,
-    "years": "2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/abundant-housing-massachusetts-general-support-2/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Affordable Maryland",
-    "k": "sup",
-    "amount": 500000,
-    "years": "2022",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/affordable-maryland-advocacy-affordable-housing-land-use-reform/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Futurewise",
-    "k": "sup",
-    "amount": 450000,
-    "years": "2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/futurewise-housing-advocacy-in-washington/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "CalHDF",
-    "k": "sup",
-    "amount": 440000,
-    "years": "2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/calhdf-general-support-2023/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Greater Greater Washington",
-    "k": "sup",
-    "amount": 405700,
-    "years": "2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/greater-greater-washington-housing-and-land-use-reform-2023/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Federation of American Scientists",
-    "k": "sup",
-    "amount": 352150,
-    "years": "2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/federation-of-american-scientists-high-skilled-immigration-reform/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Cornell University",
-    "k": "sup",
-    "amount": 312400,
-    "years": "2022",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/cornell-university-national-zoning-atlas/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Desegregate CT",
-    "k": "sup",
-    "amount": 249999,
-    "years": "2023-2025",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/desegregate-ct-exit-grant/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Abundance New York",
-    "k": "sup",
-    "amount": 150000,
-    "years": "2025",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/abundance-new-york-movement-building-efforts/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Roots of Progress Institute",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2025",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/roots-of-progress-institute-annual-conference/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Abundant Housing LA",
-    "k": "sup",
-    "amount": 80000,
-    "years": "2022",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/abundant-housing-la-lawmaker-engagement/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "AURA",
-    "k": "sup",
-    "amount": 75000,
-    "years": "2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/aura-yimbytown-2024/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Terner Housing Innovation Labs",
-    "k": "sup",
-    "amount": 75000,
-    "years": "2023",
-    "what": null,
-    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/terner-housing-innovation-labs-housing-policy-dashboard/",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Inclusive Abundance Initiative",
-    "k": "sup",
-    "amount": 10000,
-    "years": "2024",
-    "what": null,
-    "source": "http://web.archive.org/web/20251119090524id_/https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
-    "conf": "high",
-    "soft": true
-   }
-  ],
-  "cat": "living",
-  "people": [
-   "Dustin Moskovitz",
-   "Cari Tuna"
-  ],
-  "sided": 31195552
- },
- {
   "name": "Goldman Sachs Philanthropy Fund",
   "type": "donor-advised fund",
   "city": "New York",
@@ -2843,143 +1050,6 @@
   "cat": "pass-through",
   "people": [],
   "sided": 29703782
- },
- {
-  "name": "Breakthrough Energy Action",
-  "type": "other",
-  "city": "Kirkland",
-  "state": "WA",
-  "opp": 14960047,
-  "sup": 14428008,
-  "non": 0,
-  "total": 29388055,
-  "gifts": [
-   {
-    "grp": "NRDC",
-    "k": "opp",
-    "amount": 910047,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. Policy implementation; Policy development",
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "League of Conservation Voters",
-    "k": "opp",
-    "amount": 14050000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. Policy implementation; Policy development",
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Third Way",
-    "k": "sup",
-    "amount": 485935,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. Policy implementation; Policy development",
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Evergreen Action",
-    "k": "sup",
-    "amount": 500000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. Policy implementation",
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Bipartisan Policy Center",
-    "k": "sup",
-    "amount": 767884,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. Policy development; Policy implementation",
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Center for Climate and Energy Solutions",
-    "k": "sup",
-    "amount": 570000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. Policy implementation",
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "ClearPath",
-    "k": "sup",
-    "amount": 3669480,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. Policy implementation; Policy development",
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Citizens for Responsible Energy Solutions",
-    "k": "sup",
-    "amount": 579008,
-    "years": "2023",
-    "what": "From the funder's own tax filings. Policy implementation; Policy development",
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Climate Power",
-    "k": "sup",
-    "amount": 4850000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Clean Energy Buyers Association",
-    "k": "sup",
-    "amount": 1500000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Bluegreen Alliance Inc",
-    "k": "sup",
-    "amount": 1455701,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Conservative Coalition for Climate Solutions Action Inc",
-    "k": "sup",
-    "amount": 50000,
-    "years": "2023",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
-    "conf": "high",
-    "soft": true
-   }
-  ],
-  "cat": "living",
-  "people": [
-   "Bill Gates"
-  ],
-  "sided": 29388055
  },
  {
   "name": "MacArthur Foundation",
@@ -3120,6 +1190,291 @@
   "sided": 28475000
  },
  {
+  "name": "Energy Foundation",
+  "type": "foundation",
+  "city": "San Francisco",
+  "state": "CA",
+  "opp": 16449873,
+  "sup": 10734800,
+  "non": 2782458,
+  "total": 29967131,
+  "gifts": [
+   {
+    "grp": "NRDC",
+    "k": "opp",
+    "amount": 2847666,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Sierra Club",
+    "k": "opp",
+    "amount": 2531747,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE ENERGY OPTIMIZATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Earthjustice",
+    "k": "opp",
+    "amount": 1174000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD ",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "League of Conservation Voters",
+    "k": "opp",
+    "amount": 1690429,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD ",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Center for Biological Diversity",
+    "k": "opp",
+    "amount": 295005,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Union of Concerned Scientists",
+    "k": "opp",
+    "amount": 1040000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.; TO PROMOTE EDUCATION AND ANALYSIS ON THE BE",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "NAACP",
+    "k": "opp",
+    "amount": 136860,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "GreenLatinos",
+    "k": "opp",
+    "amount": 515000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD ",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Climate Justice Alliance",
+    "k": "opp",
+    "amount": 220000,
+    "years": "2023",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202423189349311477/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "WE ACT for Environmental Justice",
+    "k": "opp",
+    "amount": 2831666,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD AN EQUITABLE CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH. TO PROMOT",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Environment America",
+    "k": "opp",
+    "amount": 760500,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE ENERGY OPTIMIZATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Evergreen Action",
+    "k": "sup",
+    "amount": 1005000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE ENERGY OPTIMIZATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF ",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Citizens' Climate Lobby",
+    "k": "sup",
+    "amount": 185800,
+    "years": "2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Ceres",
+    "k": "sup",
+    "amount": 1419000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.; TO PROMOTE EDUCATION AND ANALYSIS TO ADVANC",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Niskanen Center",
+    "k": "sup",
+    "amount": 65000,
+    "years": "2023",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202423189349311477/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Environmental Defense Fund",
+    "k": "non",
+    "amount": 1706458,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD ",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Public Citizen",
+    "k": "opp",
+    "amount": 1040000,
+    "years": "2022-2024",
+    "what": "Grants to Public Citizen Foundation, listed as United States Energy Foundation",
+    "source": "https://www.influencewatch.org/non-profit/public-citizen-foundation/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Environmental Law & Policy Center",
+    "k": "opp",
+    "amount": 1367000,
+    "years": "2023",
+    "what": "Largest of five annual grants listed 2020-2024 ($812,750 to $1,367,000 a year)",
+    "source": "https://www.influencewatch.org/non-profit/environmental-law-and-policy-center/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "National Audubon Society",
+    "k": "non",
+    "amount": 380000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Clean Air Task Force",
+    "k": "non",
+    "amount": 596000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Center for American Progress",
+    "k": "non",
+    "amount": 100000,
+    "years": "2024",
+    "what": "From the funder's own tax filings. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "R Street Institute",
+    "k": "sup",
+    "amount": 825000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.; TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Securing America's Future Energy",
+    "k": "sup",
+    "amount": 262000,
+    "years": "2021",
+    "what": "Clean energy regranting foundation. Stated purpose of one grant: To support education and outreach to build a clean energy future.",
+    "source": "https://www.influencewatch.org/non-profit/securing-americas-future-energy-foundation/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Americans for a Clean Energy Grid",
+    "k": "sup",
+    "amount": 170000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Advanced Energy United",
+    "k": "sup",
+    "amount": 4848000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS ON THE BENEFITS OF CLEAN TRANSPORTATION. TO SUPPORT EDUCATION AND OUTREACH TO BUILD A CLEAN ENERGY FUTURE. GENERAL OPERATING SUPPORT.; TO SUPPORT EDUCA",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "American Council on Renewable Energy",
+    "k": "sup",
+    "amount": 550000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Corporate Energy Buyers Association",
+    "k": "sup",
+    "amount": 1405000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. TO PROMOTE EDUCATION AND ANALYSIS TO ADVANCE CLEAN, AFFORDABLE ENERGY THAT PROTECTS PUBLIC HEALTH.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/831740146/202542839349301689/full",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "pass-through",
+  "people": [],
+  "sided": 27184673
+ },
+ {
   "name": "Clean Future Forum",
   "type": "other",
   "city": "Washington",
@@ -3155,14 +1510,443 @@
   "sided": 26265028
  },
  {
+  "name": "Sixteen Thirty Fund",
+  "type": "other",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 23512000,
+  "sup": 1804599,
+  "non": 0,
+  "total": 25316599,
+  "gifts": [
+   {
+    "grp": "Sierra Club",
+    "k": "opp",
+    "amount": 3840000,
+    "years": "2024",
+    "what": "Grant to the Sierra Club (c4) for environmental programs; also $1.7M in 2022 and $1.4M in 2023",
+    "source": "https://www.influencewatch.org/non-profit/sierra-club/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "League of Conservation Voters",
+    "k": "opp",
+    "amount": 18915000,
+    "years": "2021",
+    "what": "Grant to LCV (c4); also $5.2M in 2022 and $11.8M in 2024",
+    "source": "https://www.influencewatch.org/non-profit/league-of-conservation-voters/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Environment America",
+    "k": "opp",
+    "amount": 757000,
+    "years": "2023",
+    "what": "To Environment America (c4); also $230,000 in 2022",
+    "source": "https://www.influencewatch.org/non-profit/environment-america/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Evergreen Action",
+    "k": "sup",
+    "amount": 1804599,
+    "years": "2021-2024",
+    "what": "To Evergreen Action (c4), total across 4 grants (largest $750,000 in 2021); Sixteen Thirty Fund was its earlier fiscal sponsor",
+    "source": "https://grantable.co/nonprofits/evergreen-action-morg_e2e6b5d21e0b4871aa8ea64cff81b783",
+    "conf": "medium",
+    "soft": false
+   }
+  ],
+  "cat": "pass-through",
+  "people": [
+   "Hansjörg Wyss"
+  ],
+  "sided": 25316599
+ },
+ {
+  "name": "Silicon Valley Community Foundation",
+  "type": "donor-advised fund",
+  "city": "Mountain View",
+  "state": "CA",
+  "opp": 14927600,
+  "sup": 9376000,
+  "non": 1500000,
+  "total": 25803600,
+  "gifts": [
+   {
+    "grp": "Greenpeace USA",
+    "k": "opp",
+    "amount": 2500000,
+    "years": "2022",
+    "what": "Donor-advised grant to Greenpeace Fund (the source table lists a $2.5M 2022 entry twice; it may be one grant)",
+    "source": "https://www.influencewatch.org/non-profit/greenpeace-fund/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Food & Water Watch",
+    "k": "opp",
+    "amount": 12052600,
+    "years": "2021-2024",
+    "what": "Community foundation (donor-advised) grants",
+    "source": "https://www.influencewatch.org/non-profit/food-and-water-watch/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Bipartisan Policy Center",
+    "k": "sup",
+    "amount": 2750000,
+    "years": "2022-2024",
+    "what": "Community foundation grants, most likely donor-advised; the advising donor is not disclosed. As listed by an aggregator of IRS filings.",
+    "source": "https://grantable.co/nonprofits/bipartisan-policy-center-inc-morg_b535cb15ab3e44309cbf310c0b4ef28f",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Animal Legal Defense Fund",
+    "k": "opp",
+    "amount": 375000,
+    "years": "2020-2022",
+    "what": "Community foundation grants",
+    "source": "https://www.influencewatch.org/non-profit/animal-legal-defense-fund/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Center for American Progress",
+    "k": "non",
+    "amount": 1500000,
+    "years": "2021",
+    "what": "Community foundation grant; underlying donor not named",
+    "source": "https://www.influencewatch.org/non-profit/center-for-american-progress-cap/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Employ America",
+    "k": "sup",
+    "amount": 1500000,
+    "years": "2021",
+    "what": "Community foundation; the advising donor is not public",
+    "source": "https://www.influencewatch.org/non-profit/employ-america/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Foundation for American Innovation",
+    "k": "sup",
+    "amount": 976000,
+    "years": "2023-2024",
+    "what": "Community foundation; the advising donor is not public",
+    "source": "https://www.influencewatch.org/non-profit/foundation-for-american-innovation/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "ClearPath",
+    "k": "sup",
+    "amount": 1750000,
+    "years": "2022-2023",
+    "what": "Community foundation; the advising donor is not public",
+    "source": "https://www.influencewatch.org/non-profit/clearpath/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "American Conservation Coalition",
+    "k": "sup",
+    "amount": 2400000,
+    "years": "2023-2024",
+    "what": "Community foundation; the advising donor is not public",
+    "source": "https://www.influencewatch.org/non-profit/american-conservation-coalition-campus/",
+    "conf": "medium",
+    "soft": false
+   }
+  ],
+  "cat": "pass-through",
+  "people": [
+   "Mark Zuckerberg and Priscilla Chan",
+   "Reed Hastings",
+   "Jan Koum",
+   "Nicholas and Jill Woodman"
+  ],
+  "sided": 24303600
+ },
+ {
+  "name": "Breakthrough Energy Action",
+  "type": "other",
+  "city": "Kirkland",
+  "state": "WA",
+  "opp": 14960047,
+  "sup": 8122307,
+  "non": 0,
+  "total": 23082354,
+  "gifts": [
+   {
+    "grp": "NRDC",
+    "k": "opp",
+    "amount": 910047,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. Policy implementation; Policy development",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "League of Conservation Voters",
+    "k": "opp",
+    "amount": 14050000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. Policy implementation; Policy development",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Third Way",
+    "k": "sup",
+    "amount": 485935,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. Policy implementation; Policy development",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Evergreen Action",
+    "k": "sup",
+    "amount": 500000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. Policy implementation",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Bipartisan Policy Center",
+    "k": "sup",
+    "amount": 767884,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. Policy development; Policy implementation",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Center for Climate and Energy Solutions",
+    "k": "sup",
+    "amount": 570000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. Policy implementation",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "ClearPath",
+    "k": "sup",
+    "amount": 3669480,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. Policy implementation; Policy development",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Citizens for Responsible Energy Solutions",
+    "k": "sup",
+    "amount": 579008,
+    "years": "2023",
+    "what": "From the funder's own tax filings. Policy implementation; Policy development",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Corporate Energy Buyers Association",
+    "k": "sup",
+    "amount": 1500000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. Policy implementation; Policy development",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "C3 Solutions",
+    "k": "sup",
+    "amount": 50000,
+    "years": "2023",
+    "what": "From the funder's own tax filings. Policy implementation",
+    "source": "https://projects.propublica.org/nonprofits/organizations/853694865/202403199349317630/full",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "living",
+  "people": [
+   "Bill Gates"
+  ],
+  "sided": 23082354
+ },
+ {
+  "name": "Vanguard Charitable",
+  "type": "donor-advised fund",
+  "city": "Malvern",
+  "state": "PA",
+  "opp": 8225156,
+  "sup": 11346691,
+  "non": 2470713,
+  "total": 22042560,
+  "gifts": [
+   {
+    "grp": "Center for Biological Diversity",
+    "k": "opp",
+    "amount": 1861923,
+    "years": "2025",
+    "what": "Donor-advised grants (underlying donors not named)",
+    "source": "https://www.influencewatch.org/non-profit/center-for-biological-diversity/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Union of Concerned Scientists",
+    "k": "opp",
+    "amount": 1013683,
+    "years": "2021",
+    "what": "Donor-advised grants (underlying donors not named); $987,000 in 2024",
+    "source": "https://www.influencewatch.org/non-profit/union-of-concerned-scientists/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Climate Justice Alliance",
+    "k": "opp",
+    "amount": 2008000,
+    "years": "2021-2023",
+    "what": "Donor-advised grants",
+    "source": "https://grantable.co/nonprofits/climate-justice-alliance-morg_af805518ae8149bb89533600379b3ab4",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Environment America",
+    "k": "opp",
+    "amount": 1000000,
+    "years": "fiscal year ending June 2025",
+    "what": "To the Research & Policy Center, for the recipient's exempt purpose; donor-advised fund, original donor not named",
+    "source": "https://causeiq.com/organizations/environment-america-research-and-policy-center,134339865",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Third Way",
+    "k": "sup",
+    "amount": 4500000,
+    "years": "2022 and 2023",
+    "what": "$4,500,000 in each of 2022 and 2023, then $3,075,000 (2024) and $3,250,000 (2025); donor-advised fund, original donors not named",
+    "source": "https://www.influencewatch.org/non-profit/third-way-institute/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Citizens' Climate Lobby",
+    "k": "sup",
+    "amount": 2760691,
+    "years": "2021-2024",
+    "what": "Donor-advised grants to Citizens' Climate Education; the underlying donors are not named",
+    "source": "https://grantable.co/nonprofits/citizens-climate-education-corp-morg_41f578eaf22e47099650e0ef9ca4487a",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Breakthrough Institute",
+    "k": "sup",
+    "amount": 2580000,
+    "years": "2022-2025",
+    "what": "Donor-advised grants; the underlying donor is not named",
+    "source": "https://causeiq.com/organizations/the-breakthrough-institute,814526660",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Inclusive Abundance",
+    "k": "sup",
+    "amount": 256000,
+    "years": "2024-2025",
+    "what": "Donor-advised grant; the underlying donor is not named",
+    "source": "https://causeiq.com/organizations/inclusive-abundance-initiative,933864714",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Southern Environmental Law Center",
+    "k": "opp",
+    "amount": 2215100,
+    "years": "2022-2025",
+    "what": "Donor-advised fund grants",
+    "source": "https://www.influencewatch.org/non-profit/southern-environmental-law-center/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Southern Utah Wilderness Alliance",
+    "k": "opp",
+    "amount": 126450,
+    "years": "2021-2024",
+    "what": "Donor-advised fund grants",
+    "source": "https://www.influencewatch.org/non-profit/southern-utah-wilderness-alliance/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Clean Air Task Force",
+    "k": "non",
+    "amount": 2470713,
+    "years": "2022",
+    "what": "Donor-advised grants listed every year 2021-2025; underlying donors not named",
+    "source": "https://www.influencewatch.org/non-profit/clean-air-task-force/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "ClearPath",
+    "k": "sup",
+    "amount": 1100000,
+    "years": "2025",
+    "what": "Donor-advised fund; the advising donor is not public. Stated purpose of one grant: For recipient's exempt purpose",
+    "source": "https://www.influencewatch.org/non-profit/clearpath/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Securing America's Future Energy",
+    "k": "sup",
+    "amount": 150000,
+    "years": "2023",
+    "what": "Donor-advised fund; the advising donor is not public. Stated purpose of one grant: For recipient's exempt purpose",
+    "source": "https://www.influencewatch.org/non-profit/securing-americas-future-energy-foundation/",
+    "conf": "medium",
+    "soft": false
+   }
+  ],
+  "cat": "pass-through",
+  "people": [],
+  "sided": 19571847
+ },
+ {
   "name": "Breakthrough Energy Foundation",
   "type": "foundation",
   "city": "Kirkland",
   "state": "WA",
   "opp": 5412042,
-  "sup": 20673009,
+  "sup": 12215262,
   "non": 1200000,
-  "total": 27285051,
+  "total": 18827304,
   "gifts": [
    {
     "grp": "NRDC",
@@ -3315,321 +2099,186 @@
     "soft": false
    },
    {
-    "grp": "Rocky Mountain Institute",
+    "grp": "American Council on Renewable Energy",
     "k": "sup",
-    "amount": 5847768,
+    "amount": 450000,
     "years": "2023-2024",
-    "what": null,
+    "what": "From the funder's own tax filings. Policy implementation",
     "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
     "conf": "high",
-    "soft": true
+    "soft": false
    },
    {
-    "grp": "Federation of American Scientists",
-    "k": "sup",
-    "amount": 1369479,
-    "years": "2023",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Conservative Coalition for Climate Solutions",
+    "grp": "C3 Solutions",
     "k": "sup",
     "amount": 750000,
     "years": "2023-2024",
-    "what": null,
+    "what": "From the funder's own tax filings. Policy implementation; Policy development",
     "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
     "conf": "high",
-    "soft": true
+    "soft": false
    },
    {
     "grp": "Nuclear Innovation Alliance",
     "k": "sup",
     "amount": 650000,
     "years": "2023-2024",
-    "what": null,
+    "what": "From the funder's own tax filings. Policy development; Policy implementation",
     "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
     "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Climate Leadership Council Inc",
-    "k": "sup",
-    "amount": 480000,
-    "years": "2023",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "American Council on Renewable Energy-acore",
-    "k": "sup",
-    "amount": 450000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Gridlab Inc",
-    "k": "sup",
-    "amount": 400000,
-    "years": "2023",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Good Energy Collective Incorporated",
-    "k": "sup",
-    "amount": 260500,
-    "years": "2023",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Bluegreen Alliance Inc",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2023",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/853672460/202413199349317296/full",
-    "conf": "high",
-    "soft": true
+    "soft": false
    }
   ],
   "cat": "living",
   "people": [
    "Bill Gates"
   ],
-  "sided": 26085051
+  "sided": 17627304
  },
  {
-  "name": "Sixteen Thirty Fund",
-  "type": "other",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 23512000,
-  "sup": 1804599,
-  "non": 0,
-  "total": 25316599,
-  "gifts": [
-   {
-    "grp": "Sierra Club",
-    "k": "opp",
-    "amount": 3840000,
-    "years": "2024",
-    "what": "Grant to the Sierra Club (c4) for environmental programs; also $1.7M in 2022 and $1.4M in 2023",
-    "source": "https://www.influencewatch.org/non-profit/sierra-club/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "League of Conservation Voters",
-    "k": "opp",
-    "amount": 18915000,
-    "years": "2021",
-    "what": "Grant to LCV (c4); also $5.2M in 2022 and $11.8M in 2024",
-    "source": "https://www.influencewatch.org/non-profit/league-of-conservation-voters/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Environment America",
-    "k": "opp",
-    "amount": 757000,
-    "years": "2023",
-    "what": "To Environment America (c4); also $230,000 in 2022",
-    "source": "https://www.influencewatch.org/non-profit/environment-america/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Evergreen Action",
-    "k": "sup",
-    "amount": 1804599,
-    "years": "2021-2024",
-    "what": "To Evergreen Action (c4), total across 4 grants (largest $750,000 in 2021); Sixteen Thirty Fund was its earlier fiscal sponsor",
-    "source": "https://grantable.co/nonprofits/evergreen-action-morg_e2e6b5d21e0b4871aa8ea64cff81b783",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "pass-through",
-  "people": [
-   "Hansjörg Wyss"
-  ],
-  "sided": 25316599
- },
- {
-  "name": "U.S. Department of Agriculture (Forest Service)",
-  "type": "government",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 25000000,
-  "sup": 0,
-  "non": 0,
-  "total": 25000000,
-  "gifts": [
-   {
-    "grp": "GreenLatinos",
-    "k": "opp",
-    "amount": 25000000,
-    "years": "2023",
-    "what": "Urban and Community Forestry award announced Sept. 2023, about $20M of it to be regranted to Latino community groups; GreenLatinos says the funds were frozen in January 2025.",
-    "source": "https://www.greenlatinos.org/?p=854",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 25000000
- },
- {
-  "name": "Annenberg Foundation",
+  "name": "Freedom Together Foundation",
   "type": "foundation",
-  "city": "Los Angeles",
-  "state": "CA",
-  "opp": 25000000,
+  "city": "New York",
+  "state": "NY",
+  "opp": 16500000,
   "sup": 0,
-  "non": 0,
-  "total": 25000000,
+  "non": 5000000,
+  "total": 21500000,
   "gifts": [
    {
-    "grp": "National Wildlife Federation",
+    "grp": "Earthjustice",
     "k": "opp",
-    "amount": 25000000,
+    "amount": 7500000,
     "years": "2021",
-    "what": "Conservation challenge grant to NWF's #SaveLACougars campaign for the wildlife crossing over US-101 at Liberty Canyon; NWF called it the largest grant it had received.",
-    "source": "https://www.nwf.org/Latest-News/Press-Releases/2021/05-14-21-Annenberg-Foundation-Wildlife-Crossing",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "legacy",
-  "people": [
-   "Walter Annenberg",
-   "Wallis Annenberg"
-  ],
-  "sided": 25000000
- },
- {
-  "name": "Silicon Valley Community Foundation",
-  "type": "donor-advised fund",
-  "city": "Mountain View",
-  "state": "CA",
-  "opp": 14927600,
-  "sup": 9376000,
-  "non": 1500000,
-  "total": 25803600,
-  "gifts": [
-   {
-    "grp": "Greenpeace USA",
-    "k": "opp",
-    "amount": 2500000,
-    "years": "2022",
-    "what": "Donor-advised grant to Greenpeace Fund (the source table lists a $2.5M 2022 entry twice; it may be one grant)",
-    "source": "https://www.influencewatch.org/non-profit/greenpeace-fund/",
+    "what": "Pollution control and chemical regulation work; also $3.5M in 2023",
+    "source": "https://www.influencewatch.org/non-profit/earthjustice/",
     "conf": "medium",
     "soft": false
    },
    {
-    "grp": "Food & Water Watch",
+    "grp": "Climate Justice Alliance",
     "k": "opp",
-    "amount": 12052600,
+    "amount": 5700000,
     "years": "2021-2024",
-    "what": "Community foundation (donor-advised) grants",
-    "source": "https://www.influencewatch.org/non-profit/food-and-water-watch/",
+    "what": "Just transition and general support",
+    "source": "https://grantable.co/nonprofits/climate-justice-alliance-morg_af805518ae8149bb89533600379b3ab4",
     "conf": "medium",
     "soft": false
    },
    {
-    "grp": "Bipartisan Policy Center",
-    "k": "sup",
-    "amount": 2750000,
-    "years": "2022-2024",
-    "what": "Community foundation grants, most likely donor-advised; the advising donor is not disclosed. As listed by an aggregator of IRS filings.",
-    "source": "https://grantable.co/nonprofits/bipartisan-policy-center-inc-morg_b535cb15ab3e44309cbf310c0b4ef28f",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Animal Legal Defense Fund",
+    "grp": "WE ACT for Environmental Justice",
     "k": "opp",
-    "amount": 375000,
-    "years": "2020-2022",
-    "what": "Community foundation grants",
-    "source": "https://www.influencewatch.org/non-profit/animal-legal-defense-fund/",
+    "amount": 2800000,
+    "years": "2021-2024",
+    "what": "Grants reported in 990 data",
+    "source": "https://grantable.co/nonprofits/west-harlem-environmental-action-inc-morg_dbc172282a754167ac3f8fadecd8ffe4",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Environmental Law & Policy Center",
+    "k": "opp",
+    "amount": 500000,
+    "years": "2024",
+    "what": "$500,000 a year listed for 2022, 2023 and 2024",
+    "source": "https://www.influencewatch.org/non-profit/environmental-law-and-policy-center/",
     "conf": "medium",
     "soft": false
    },
    {
     "grp": "Center for American Progress",
     "k": "non",
-    "amount": 1500000,
-    "years": "2021",
-    "what": "Community foundation grant; underlying donor not named",
+    "amount": 5000000,
+    "years": "2024",
+    "what": "$5,000,000 listed for each of 2022, 2023 and 2024",
     "source": "https://www.influencewatch.org/non-profit/center-for-american-progress-cap/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Employ America",
-    "k": "sup",
-    "amount": 1500000,
-    "years": "2021",
-    "what": "Community foundation; the advising donor is not public",
-    "source": "https://www.influencewatch.org/non-profit/employ-america/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Foundation for American Innovation",
-    "k": "sup",
-    "amount": 976000,
-    "years": "2023-2024",
-    "what": "Community foundation; the advising donor is not public",
-    "source": "https://www.influencewatch.org/non-profit/foundation-for-american-innovation/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "ClearPath",
-    "k": "sup",
-    "amount": 1750000,
-    "years": "2022-2023",
-    "what": "Community foundation; the advising donor is not public",
-    "source": "https://www.influencewatch.org/non-profit/clearpath/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "American Conservation Coalition",
-    "k": "sup",
-    "amount": 2400000,
-    "years": "2023-2024",
-    "what": "Community foundation; the advising donor is not public",
-    "source": "https://www.influencewatch.org/non-profit/american-conservation-coalition-campus/",
     "conf": "medium",
     "soft": false
    }
   ],
-  "cat": "pass-through",
+  "cat": "living",
   "people": [
-   "Mark Zuckerberg and Priscilla Chan",
-   "Reed Hastings",
-   "Jan Koum",
-   "Nicholas and Jill Woodman"
+   "Barbara Picower",
+   "Jeffry Picower"
   ],
-  "sided": 24303600
+  "sided": 16500000
+ },
+ {
+  "name": "Sergey Brin Family Foundation",
+  "type": "foundation",
+  "city": "San Francisco",
+  "state": "CA",
+  "opp": 10196403,
+  "sup": 6027360,
+  "non": 1594727,
+  "total": 17818490,
+  "gifts": [
+   {
+    "grp": "NRDC",
+    "k": "opp",
+    "amount": 2183781,
+    "years": "2024",
+    "what": "From the funder's own tax filings. ENERGY INITIATIVES",
+    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Earthjustice",
+    "k": "opp",
+    "amount": 6512343,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. GENERAL OPERATING SUPPORT; SUPPORT THE RIGHT TO ZERO TRANSPORTATION PROGRAM",
+    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "League of Conservation Voters",
+    "k": "opp",
+    "amount": 1500279,
+    "years": "2024",
+    "what": "From the funder's own tax filings. GENERAL OPERATING SUPPORT",
+    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Environmental Defense Fund",
+    "k": "non",
+    "amount": 1494727,
+    "years": "2024",
+    "what": "From the funder's own tax filings. GENERAL OPERATING SUPPORT",
+    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "National Audubon Society",
+    "k": "non",
+    "amount": 100000,
+    "years": "2023",
+    "what": "From the funder's own tax filings. GENERAL OPERATING SUPPORT, IN HONOR OF SUSAN ORR",
+    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202403199349105310/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Advanced Energy United",
+    "k": "sup",
+    "amount": 6027360,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. ENERGY INITIATIVES; CLEAN ENERGY INITIATIVES",
+    "source": "https://projects.propublica.org/nonprofits/organizations/472107200/202533169349103858/full",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "living",
+  "people": [
+   "Sergey Brin"
+  ],
+  "sided": 16223763
  },
  {
   "name": "Heising-Simons Foundation",
@@ -3637,9 +2286,9 @@
   "city": "Los Altos",
   "state": "CA",
   "opp": 11535000,
-  "sup": 10160000,
+  "sup": 4150000,
   "non": 12140000,
-  "total": 33835000,
+  "total": 27825000,
   "gifts": [
    {
     "grp": "NRDC",
@@ -3772,94 +2421,14 @@
     "soft": false
    },
    {
-    "grp": "Climate Power Education Fund",
+    "grp": "Advanced Energy United",
     "k": "sup",
-    "amount": 1710000,
+    "amount": 1700000,
     "years": "2023-2024",
-    "what": null,
+    "what": "From the funder's own tax filings. TO REFORM WHOLESALE POWER MARKETS, EXPAND TRANSMISSION, ENGAGE IN UTILITY PLANNING IN KEY STATES ($800,000), AND DEFEND CLEAN ENERGY TAX CREDITS ($100,000).; TO REFORM WHOLESALE POWER M",
     "source": "https://projects.propublica.org/nonprofits/organizations/260799587/202543219349106499/full",
     "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Rocky Mountain Institute",
-    "k": "sup",
-    "amount": 1400000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/260799587/202543219349106499/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Advanced Energy Institute",
-    "k": "sup",
-    "amount": 900000,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/260799587/202543219349106499/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Advanced Energy Works",
-    "k": "sup",
-    "amount": 800000,
-    "years": "2023",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/260799587/202443169349102959/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Climate Power",
-    "k": "sup",
-    "amount": 800000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/844316553/202513219349321916/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Gridlab",
-    "k": "sup",
-    "amount": 700000,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/260799587/202543219349106499/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Climate Jobs National Resource Center Action Fund",
-    "k": "sup",
-    "amount": 700000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/844316553/202513219349321916/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Resource Media A Nonprofit Corporation",
-    "k": "sup",
-    "amount": 600000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/260799587/202543219349106499/full",
-    "conf": "high",
-    "soft": true
-   },
-   {
-    "grp": "Regulatory Assistance Project",
-    "k": "sup",
-    "amount": 100000,
-    "years": "2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/260799587/202543219349106499/full",
-    "conf": "high",
-    "soft": true
+    "soft": false
    }
   ],
   "cat": "living",
@@ -3867,280 +2436,7 @@
    "Liz Simons",
    "Mark Heising"
   ],
-  "sided": 21695000
- },
- {
-  "name": "California Wildlife Conservation Board",
-  "type": "government",
-  "city": "Sacramento",
-  "state": "CA",
-  "opp": 20000000,
-  "sup": 0,
-  "non": 0,
-  "total": 20000000,
-  "gifts": [
-   {
-    "grp": "National Wildlife Federation",
-    "k": "opp",
-    "amount": 20000000,
-    "years": "2020-2021",
-    "what": "State grant to NWF for construction of the Liberty Canyon wildlife crossing; with the 2020 grant it matched the Annenberg challenge.",
-    "source": "https://www.nwf.org/Latest-News/Press-Releases/2021/09-02-21-Liberty-Canyon-Funding",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 20000000
- },
- {
-  "name": "Vanguard Charitable",
-  "type": "donor-advised fund",
-  "city": "Malvern",
-  "state": "PA",
-  "opp": 8225156,
-  "sup": 11346691,
-  "non": 2470713,
-  "total": 22042560,
-  "gifts": [
-   {
-    "grp": "Center for Biological Diversity",
-    "k": "opp",
-    "amount": 1861923,
-    "years": "2025",
-    "what": "Donor-advised grants (underlying donors not named)",
-    "source": "https://www.influencewatch.org/non-profit/center-for-biological-diversity/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Union of Concerned Scientists",
-    "k": "opp",
-    "amount": 1013683,
-    "years": "2021",
-    "what": "Donor-advised grants (underlying donors not named); $987,000 in 2024",
-    "source": "https://www.influencewatch.org/non-profit/union-of-concerned-scientists/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Climate Justice Alliance",
-    "k": "opp",
-    "amount": 2008000,
-    "years": "2021-2023",
-    "what": "Donor-advised grants",
-    "source": "https://grantable.co/nonprofits/climate-justice-alliance-morg_af805518ae8149bb89533600379b3ab4",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Environment America",
-    "k": "opp",
-    "amount": 1000000,
-    "years": "fiscal year ending June 2025",
-    "what": "To the Research & Policy Center, for the recipient's exempt purpose; donor-advised fund, original donor not named",
-    "source": "https://causeiq.com/organizations/environment-america-research-and-policy-center,134339865",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Third Way",
-    "k": "sup",
-    "amount": 4500000,
-    "years": "2022 and 2023",
-    "what": "$4,500,000 in each of 2022 and 2023, then $3,075,000 (2024) and $3,250,000 (2025); donor-advised fund, original donors not named",
-    "source": "https://www.influencewatch.org/non-profit/third-way-institute/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Citizens' Climate Lobby",
-    "k": "sup",
-    "amount": 2760691,
-    "years": "2021-2024",
-    "what": "Donor-advised grants to Citizens' Climate Education; the underlying donors are not named",
-    "source": "https://grantable.co/nonprofits/citizens-climate-education-corp-morg_41f578eaf22e47099650e0ef9ca4487a",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Breakthrough Institute",
-    "k": "sup",
-    "amount": 2580000,
-    "years": "2022-2025",
-    "what": "Donor-advised grants; the underlying donor is not named",
-    "source": "https://causeiq.com/organizations/the-breakthrough-institute,814526660",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Inclusive Abundance",
-    "k": "sup",
-    "amount": 256000,
-    "years": "2024-2025",
-    "what": "Donor-advised grant; the underlying donor is not named",
-    "source": "https://causeiq.com/organizations/inclusive-abundance-initiative,933864714",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Southern Environmental Law Center",
-    "k": "opp",
-    "amount": 2215100,
-    "years": "2022-2025",
-    "what": "Donor-advised fund grants",
-    "source": "https://www.influencewatch.org/non-profit/southern-environmental-law-center/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Southern Utah Wilderness Alliance",
-    "k": "opp",
-    "amount": 126450,
-    "years": "2021-2024",
-    "what": "Donor-advised fund grants",
-    "source": "https://www.influencewatch.org/non-profit/southern-utah-wilderness-alliance/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Clean Air Task Force",
-    "k": "non",
-    "amount": 2470713,
-    "years": "2022",
-    "what": "Donor-advised grants listed every year 2021-2025; underlying donors not named",
-    "source": "https://www.influencewatch.org/non-profit/clean-air-task-force/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "ClearPath",
-    "k": "sup",
-    "amount": 1100000,
-    "years": "2025",
-    "what": "Donor-advised fund; the advising donor is not public. Stated purpose of one grant: For recipient's exempt purpose",
-    "source": "https://www.influencewatch.org/non-profit/clearpath/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Securing America's Future Energy",
-    "k": "sup",
-    "amount": 150000,
-    "years": "2023",
-    "what": "Donor-advised fund; the advising donor is not public. Stated purpose of one grant: For recipient's exempt purpose",
-    "source": "https://www.influencewatch.org/non-profit/securing-americas-future-energy-foundation/",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "pass-through",
-  "people": [],
-  "sided": 19571847
- },
- {
-  "name": "U.S. Environmental Protection Agency",
-  "type": "government",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 19000000,
-  "sup": 0,
-  "non": 0,
-  "total": 19000000,
-  "gifts": [
-   {
-    "grp": "WE ACT for Environmental Justice",
-    "k": "opp",
-    "amount": 11000000,
-    "years": "2023-2025",
-    "what": "Region 2 Environmental Justice Thriving Communities Technical Assistance Center ($8.0M, 2023) and an Inflation Reduction Act award for community input in New York City environmental decisions ($3.0M, 2025)",
-    "source": "https://www.usaspending.gov/award/ASST_NON_96230923_068",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "National Wildlife Federation",
-    "k": "opp",
-    "amount": 8000000,
-    "years": "2023-2025",
-    "what": "Cooperative agreement to run the Mid-Atlantic Thriving Communities Hub, an environmental justice technical assistance center for EPA Region 3.",
-    "source": "https://www.usaspending.gov/award/ASST_NON_95314201_068",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 19000000
- },
- {
-  "name": "Freedom Together Foundation",
-  "type": "foundation",
-  "city": "New York",
-  "state": "NY",
-  "opp": 16500000,
-  "sup": 0,
-  "non": 5000000,
-  "total": 21500000,
-  "gifts": [
-   {
-    "grp": "Earthjustice",
-    "k": "opp",
-    "amount": 7500000,
-    "years": "2021",
-    "what": "Pollution control and chemical regulation work; also $3.5M in 2023",
-    "source": "https://www.influencewatch.org/non-profit/earthjustice/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Climate Justice Alliance",
-    "k": "opp",
-    "amount": 5700000,
-    "years": "2021-2024",
-    "what": "Just transition and general support",
-    "source": "https://grantable.co/nonprofits/climate-justice-alliance-morg_af805518ae8149bb89533600379b3ab4",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "WE ACT for Environmental Justice",
-    "k": "opp",
-    "amount": 2800000,
-    "years": "2021-2024",
-    "what": "Grants reported in 990 data",
-    "source": "https://grantable.co/nonprofits/west-harlem-environmental-action-inc-morg_dbc172282a754167ac3f8fadecd8ffe4",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Environmental Law & Policy Center",
-    "k": "opp",
-    "amount": 500000,
-    "years": "2024",
-    "what": "$500,000 a year listed for 2022, 2023 and 2024",
-    "source": "https://www.influencewatch.org/non-profit/environmental-law-and-policy-center/",
-    "conf": "medium",
-    "soft": false
-   },
-   {
-    "grp": "Center for American Progress",
-    "k": "non",
-    "amount": 5000000,
-    "years": "2024",
-    "what": "$5,000,000 listed for each of 2022, 2023 and 2024",
-    "source": "https://www.influencewatch.org/non-profit/center-for-american-progress-cap/",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "living",
-  "people": [
-   "Barbara Picower",
-   "Jeffry Picower"
-  ],
-  "sided": 16500000
+  "sided": 15685000
  },
  {
   "name": "The Columbus Foundation",
@@ -4389,29 +2685,72 @@
   "sided": 13430000
  },
  {
-  "name": "U.S. Department of Justice, Office of Justice Programs",
-  "type": "government",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 13000000,
-  "sup": 0,
+  "name": "Open Philanthropy",
+  "type": "foundation",
+  "city": "San Francisco",
+  "state": "CA",
+  "opp": 0,
+  "sup": 11627660,
   "non": 0,
-  "total": 13000000,
+  "total": 11627660,
   "gifts": [
    {
-    "grp": "National Congress of American Indians",
-    "k": "opp",
-    "amount": 13000000,
-    "years": "2019-2026",
-    "what": "FY2019 Tribal Victim Assistance Micro-Grant Program, an award running Oct 2019 to Sept 2026",
-    "source": "https://www.usaspending.gov/award/ASST_NON_2019VOGXK145_015",
+    "grp": "Breakthrough Institute",
+    "k": "sup",
+    "amount": 50000,
+    "years": "2025",
+    "what": "From the funder's own tax filings. Abundance Conference (Abundance & Growth)",
+    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/the-breakthrough-institute-abundance-conference/",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Institute for Progress",
+    "k": "sup",
+    "amount": 9341660,
+    "years": "2023",
+    "what": "From the funder's own tax filings. General Support (2023) (Innovation Policy)",
+    "source": "http://web.archive.org/web/20251102185225/https://www.openphilanthropy.org/grants/institute-for-progress-general-support-2023/",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Inclusive Abundance",
+    "k": "sup",
+    "amount": 10000,
+    "years": "2024",
+    "what": "From the funder's own tax filings. Abundance Conference (Navigating Transformative AI)",
+    "source": "http://web.archive.org/web/20251119090524id_/https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Employ America",
+    "k": "sup",
+    "amount": 1250000,
+    "years": "2022",
+    "what": "From the funder's own tax filings. Exit Grant (Macroeconomic Stabilization Policy)",
+    "source": "http://web.archive.org/web/20251119090524id_/https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Foundation for American Innovation",
+    "k": "sup",
+    "amount": 976000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. AI Safety Policy Advocacy (Navigating Transformative AI); Exit Grant (Navigating Transformative AI)",
+    "source": "http://web.archive.org/web/20251119090524id_/https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
     "conf": "high",
     "soft": false
    }
   ],
-  "cat": "institution",
-  "people": [],
-  "sided": 13000000
+  "cat": "living",
+  "people": [
+   "Dustin Moskovitz",
+   "Cari Tuna"
+  ],
+  "sided": 11627660
  },
  {
   "name": "Robert Wood Johnson Foundation",
@@ -4831,31 +3170,6 @@
   "sided": 8765592
  },
  {
-  "name": "American Federation of Teachers (AFT)",
-  "type": "union",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 0,
-  "sup": 8751600,
-  "non": 0,
-  "total": 8751600,
-  "gifts": [
-   {
-    "grp": "AFL-CIO",
-    "k": "sup",
-    "amount": 8751600,
-    "years": "July 2023 to June 2025",
-    "what": "Per capita tax paid to the AFL-CIO, shown as average paid membership in the Executive Council's 2026 convention report (Schedule 3)",
-    "source": "https://aflcio.org/sites/default/files/2026-07/2026%20EC%20Report%20Convention%20%281%29.pdf",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 8751600
- },
- {
   "name": "Stand Together (The Seminar Network)",
   "type": "other",
   "city": "Arlington",
@@ -4889,56 +3203,6 @@
   "cat": "unknown",
   "people": [],
   "sided": 8475000
- },
- {
-  "name": "Service Employees International Union (SEIU)",
-  "type": "union",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 0,
-  "sup": 8190000,
-  "non": 0,
-  "total": 8190000,
-  "gifts": [
-   {
-    "grp": "AFL-CIO",
-    "k": "sup",
-    "amount": 8190000,
-    "years": "July 2023 to June 2025",
-    "what": "Per capita tax paid to the AFL-CIO, shown as average paid membership in the Executive Council's 2026 convention report (Schedule 3)",
-    "source": "https://aflcio.org/sites/default/files/2026-07/2026%20EC%20Report%20Convention%20%281%29.pdf",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 8190000
- },
- {
-  "name": "American Federation of State, County and Municipal Employees (AFSCME)",
-  "type": "union",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 0,
-  "sup": 8026200,
-  "non": 0,
-  "total": 8026200,
-  "gifts": [
-   {
-    "grp": "AFL-CIO",
-    "k": "sup",
-    "amount": 8026200,
-    "years": "July 2023 to June 2025",
-    "what": "Per capita tax paid to the AFL-CIO, shown as average paid membership in the Executive Council's 2026 convention report (Schedule 3)",
-    "source": "https://aflcio.org/sites/default/files/2026-07/2026%20EC%20Report%20Convention%20%281%29.pdf",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 8026200
  },
  {
   "name": "David and Lucile Packard Foundation",
@@ -5147,31 +3411,6 @@
   "sided": 7195674
  },
  {
-  "name": "United Food and Commercial Workers (UFCW)",
-  "type": "union",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 0,
-  "sup": 6918600,
-  "non": 0,
-  "total": 6918600,
-  "gifts": [
-   {
-    "grp": "AFL-CIO",
-    "k": "sup",
-    "amount": 6918600,
-    "years": "July 2023 to June 2025",
-    "what": "Per capita tax paid to the AFL-CIO, shown as average paid membership in the Executive Council's 2026 convention report (Schedule 3)",
-    "source": "https://aflcio.org/sites/default/files/2026-07/2026%20EC%20Report%20Convention%20%281%29.pdf",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 6918600
- },
- {
   "name": "Combined Jewish Philanthropies of Greater Boston",
   "type": "donor-advised fund",
   "city": "Boston",
@@ -5215,64 +3454,6 @@
   "cat": "pass-through",
   "people": [],
   "sided": 6760320
- },
- {
-  "name": "Sea Change Foundation",
-  "type": "foundation",
-  "city": "San Francisco",
-  "state": "CA",
-  "opp": 5650000,
-  "sup": 912500,
-  "non": 0,
-  "total": 6562500,
-  "gifts": [
-   {
-    "grp": "Sierra Club",
-    "k": "opp",
-    "amount": 350000,
-    "years": "2023-2024",
-    "what": "From the funder's own tax filings. Promote energy efficiency",
-    "source": "https://projects.propublica.org/nonprofits/organizations/204952986/202533149349103208/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "League of Conservation Voters",
-    "k": "opp",
-    "amount": 5300000,
-    "years": "2023",
-    "what": "From the funder's own tax filings. Educate public about climate and clean energy",
-    "source": "https://projects.propublica.org/nonprofits/organizations/204952986/202423189349104162/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Ceres",
-    "k": "sup",
-    "amount": 562500,
-    "years": "2023",
-    "what": "From the funder's own tax filings. Promote energy efficiency",
-    "source": "https://projects.propublica.org/nonprofits/organizations/204952986/202423189349104162/full",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Bluegreen Alliance Foundation",
-    "k": "sup",
-    "amount": 350000,
-    "years": "2023-2024",
-    "what": null,
-    "source": "https://projects.propublica.org/nonprofits/organizations/204952986/202533149349103208/full",
-    "conf": "high",
-    "soft": true
-   }
-  ],
-  "cat": "living",
-  "people": [
-   "Nat Simons",
-   "Laura Baxter-Simons"
-  ],
-  "sided": 6562500
  },
  {
   "name": "Walton Family Foundation",
@@ -5368,6 +3549,54 @@
   "sided": 6290000
  },
  {
+  "name": "Sea Change Foundation",
+  "type": "foundation",
+  "city": "San Francisco",
+  "state": "CA",
+  "opp": 5650000,
+  "sup": 562500,
+  "non": 0,
+  "total": 6212500,
+  "gifts": [
+   {
+    "grp": "Sierra Club",
+    "k": "opp",
+    "amount": 350000,
+    "years": "2023-2024",
+    "what": "From the funder's own tax filings. Promote energy efficiency",
+    "source": "https://projects.propublica.org/nonprofits/organizations/204952986/202533149349103208/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "League of Conservation Voters",
+    "k": "opp",
+    "amount": 5300000,
+    "years": "2023",
+    "what": "From the funder's own tax filings. Educate public about climate and clean energy",
+    "source": "https://projects.propublica.org/nonprofits/organizations/204952986/202423189349104162/full",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Ceres",
+    "k": "sup",
+    "amount": 562500,
+    "years": "2023",
+    "what": "From the funder's own tax filings. Promote energy efficiency",
+    "source": "https://projects.propublica.org/nonprofits/organizations/204952986/202423189349104162/full",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "living",
+  "people": [
+   "Nat Simons",
+   "Laura Baxter-Simons"
+  ],
+  "sided": 6212500
+ },
+ {
   "name": "Sequoia Climate Foundation",
   "type": "foundation",
   "city": "Irvine",
@@ -5439,9 +3668,7 @@
    }
   ],
   "cat": "unknown",
-  "people": [
-   "C. Frederick Taylor"
-  ],
+  "people": [],
   "sided": 6200000
  },
  {
@@ -5985,41 +4212,6 @@
   "sided": 4700000
  },
  {
-  "name": "U.S. Fish and Wildlife Service",
-  "type": "government",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 4109934,
-  "sup": 0,
-  "non": 0,
-  "total": 4109934,
-  "gifts": [
-   {
-    "grp": "International Fund for Animal Welfare",
-    "k": "opp",
-    "amount": 933684,
-    "years": "2022-2027",
-    "what": "Grant on illegal trafficking of live cheetahs",
-    "source": "https://www.usaspending.gov/award/ASST_NON_F22AP03602_014",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "American Bird Conservancy",
-    "k": "opp",
-    "amount": 3176250,
-    "years": "2024-2029",
-    "what": "Cooperative agreement for Texas coast bird conservation with Audubon Texas and other partners",
-    "source": "https://www.usaspending.gov/award/ASST_NON_F24AC00584_014",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 4109934
- },
- {
   "name": "Skyline Foundation",
   "type": "foundation",
   "city": "Palo Alto",
@@ -6120,29 +4312,172 @@
   "sided": 4000000
  },
  {
-  "name": "U.S. Agency for International Development",
-  "type": "government",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 3959695,
-  "sup": 0,
-  "non": 0,
-  "total": 3959695,
+  "name": "Arnold Ventures",
+  "type": "foundation",
+  "city": "Houston",
+  "state": "TX",
+  "opp": 220000,
+  "sup": 3756957,
+  "non": 250000,
+  "total": 4226957,
   "gifts": [
    {
-    "grp": "International Fund for Animal Welfare",
+    "grp": "Third Way",
+    "k": "sup",
+    "amount": 275000,
+    "years": "2024-2025",
+    "what": "From the funder's own tax filings. To support grantee's initiative, PACE: pathways to accelerating clean energy, and its efforts to identify the non-cost barriers in U.S. federal investments and incentives that are inten",
+    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Progressive Policy Institute",
+    "k": "sup",
+    "amount": 175000,
+    "years": "2024",
+    "what": "One grant",
+    "source": "https://grantable.co/nonprofits/the-third-way-foundation-inc-morg_64d918a758ff4f68ac4e24f403c0564a",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "Citizens' Climate Lobby",
+    "k": "sup",
+    "amount": 100000,
+    "years": "2025",
+    "what": "From the funder's own tax filings. To support grantee's general operations.",
+    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Breakthrough Institute",
+    "k": "sup",
+    "amount": 150000,
+    "years": "2024-2025",
+    "what": "From the funder's own tax filings. To support research, analysis, publication, and distribution of a report on National Environmental Policy Act lawsuits.",
+    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Niskanen Center",
+    "k": "sup",
+    "amount": 553454,
+    "years": "2023-2025",
+    "what": "From the funder's own tax filings. To conduct research to study and review current proposals and methodologies for determining product-level greenhouse gas emissions.; To support grantee's state capacity initiative and i",
+    "source": "https://assets.arnoldventures.org/uploads/2023-FORM-990PF-PD-COPY-44004.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Institute for Progress",
+    "k": "sup",
+    "amount": 150000,
+    "years": "2024",
+    "what": "From the funder's own tax filings. To conduct research on best practices in transit development and translate this research into actionable policy interventions at the federal level.",
+    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Inclusive Abundance",
+    "k": "sup",
+    "amount": 25000,
+    "years": "2024",
+    "what": "From the funder's own tax filings. The event will provide a nonpartisan space for policy experts, public officials, and business leaders to convene.",
+    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Environmental Defense Fund",
+    "k": "non",
+    "amount": 250000,
+    "years": "2025",
+    "what": "From the funder's own tax filings. To support grantee's advocacy work regarding permitting reform.",
+    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Bipartisan Policy Center",
+    "k": "sup",
+    "amount": 907603,
+    "years": "2023-2025",
+    "what": "From the funder's own tax filings. To produce policy proposals for permitting reform in the United States, through the convening of a series of non-partisan roundtables.; To support grantee's efforts to improve federal p",
+    "source": "https://assets.arnoldventures.org/uploads/2023-FORM-990PF-PD-COPY-44004.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Public Citizen",
     "k": "opp",
-    "amount": 3959695,
-    "years": "2022-2027",
-    "what": "Foreign assistance cooperative agreement (award 72061522CA00003)",
-    "source": "https://www.usaspending.gov/award/ASST_NON_72061522CA00003_072",
+    "amount": 220000,
+    "years": "2025",
+    "what": "From the funder's own tax filings. To defend the drug price negotiation provisions in the inflation reduction act (IRA) and continuing support of the IRA's implementation.",
+    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Up for Growth",
+    "k": "sup",
+    "amount": 270900,
+    "years": "2025",
+    "what": "From the funder's own tax filings. To develop and advocate for federal policy proposals aimed at increasing the production and preservation of housing to address the housing shortage in the United States.",
+    "source": "https://assets.arnoldventures.org/uploads/PDFs/2025-ANI-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Employ America",
+    "k": "sup",
+    "amount": 150000,
+    "years": "2024",
+    "what": "Philanthropy of John and Laura Arnold. Stated purpose of one grant: To research and amplify the macroeconomic benefits of cost control measures, like site neu",
+    "source": "https://www.influencewatch.org/non-profit/employ-america/",
+    "conf": "medium",
+    "soft": false
+   },
+   {
+    "grp": "American Conservation Coalition",
+    "k": "sup",
+    "amount": 50000,
+    "years": "2024",
+    "what": "From the funder's own tax filings. To provide general operating support.",
+    "source": "https://assets.arnoldventures.org/uploads/PDFs/LJAF-2024-FORM-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Securing America's Future Energy",
+    "k": "sup",
+    "amount": 200000,
+    "years": "2024",
+    "what": "From the funder's own tax filings. To support grantee's permitting reform efforts and the energy security leadership council.",
+    "source": "https://assets.arnoldventures.org/uploads/2024-ANI-Form-990.pdf",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Corporate Energy Buyers Association",
+    "k": "sup",
+    "amount": 750000,
+    "years": "2022-2024",
+    "what": "From the funder's own tax filings. To provide general operating support.",
+    "source": "https://assets.arnoldventures.org/uploads/2022-ANI-Form-990.pdf",
     "conf": "high",
     "soft": false
    }
   ],
-  "cat": "institution",
-  "people": [],
-  "sided": 3959695
+  "cat": "living",
+  "people": [
+   "John D. Arnold",
+   "Laura Arnold"
+  ],
+  "sided": 3976957
  },
  {
   "name": "New Tamarind Foundation",
@@ -6168,41 +4503,6 @@
   "cat": "unknown",
   "people": [],
   "sided": 3950287
- },
- {
-  "name": "USDA Forest Service",
-  "type": "government",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 3942787,
-  "sup": 0,
-  "non": 0,
-  "total": 3942787,
-  "gifts": [
-   {
-    "grp": "National Wildlife Federation",
-    "k": "opp",
-    "amount": 1938770,
-    "years": "2024-2029",
-    "what": "Cooperative agreement titled Pioneering Wildlife Friendly Climate Smart Pine Straw Markets.",
-    "source": "https://www.usaspending.gov/award/ASST_NON_25CA11083150102_012",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Xerces Society",
-    "k": "opp",
-    "amount": 2004017,
-    "years": "2021-2026",
-    "what": "Grant titled Recovering Monarch Butterflies in California",
-    "source": "https://www.usaspending.gov/award/ASST_NON_21DG11132762274_012",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 3942787
  },
  {
   "name": "The Chicago Community Trust",
@@ -6312,51 +4612,6 @@
   "sided": 3507139
  },
  {
-  "name": "USDA Natural Resources Conservation Service",
-  "type": "government",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 3498439,
-  "sup": 0,
-  "non": 2546300,
-  "total": 6044739,
-  "gifts": [
-   {
-    "grp": "American Bird Conservancy",
-    "k": "opp",
-    "amount": 1398439,
-    "years": "2024-2029",
-    "what": "Agreement to supply forestry experts for conservation planning in Pennsylvania and West Virginia",
-    "source": "https://www.usaspending.gov/award/ASST_NON_NR242D37XXXXC012_012",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "Xerces Society",
-    "k": "opp",
-    "amount": 2100000,
-    "years": "2021-2029",
-    "what": "NRCS-Xerces Society Partnership for Pollinators and related cooperative agreements",
-    "source": "https://www.usaspending.gov/award/ASST_NON_NR213A750008C005_012",
-    "conf": "high",
-    "soft": false
-   },
-   {
-    "grp": "National Audubon Society",
-    "k": "non",
-    "amount": 2546300,
-    "years": "2024-2029",
-    "what": "Federal award for grassland conservation practices in Minnesota, Iowa and Wisconsin",
-    "source": "https://www.usaspending.gov/award/ASST_NON_NR243A750011G010_012",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 3498439
- },
- {
   "name": "Amalgamated Charitable Foundation",
   "type": "donor-advised fund",
   "city": "Washington",
@@ -6419,39 +4674,14 @@
   "sided": 3340000
  },
  {
-  "name": "Swedish International Development Cooperation Agency (Sida)",
-  "type": "government",
-  "city": "Stockholm",
-  "state": "Sweden",
-  "opp": 3200000,
-  "sup": 0,
-  "non": 0,
-  "total": 3200000,
-  "gifts": [
-   {
-    "grp": "EarthRights International",
-    "k": "opp",
-    "amount": 3200000,
-    "years": "2020-2024",
-    "what": "Multi-year support from Sweden's aid agency, as reported by InfluenceWatch",
-    "source": "https://www.influencewatch.org/non-profit/earthrights-international/",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 3200000
- },
- {
   "name": "Energy Action Fund",
   "type": "other",
   "city": "San Francisco",
   "state": "CA",
   "opp": 2419050,
-  "sup": 699000,
+  "sup": 899000,
   "non": 295000,
-  "total": 3413050,
+  "total": 3613050,
   "gifts": [
    {
     "grp": "NRDC",
@@ -6572,11 +4802,21 @@
     "source": "https://projects.propublica.org/nonprofits/organizations/263390444/202533099349303248/full",
     "conf": "high",
     "soft": false
+   },
+   {
+    "grp": "Corporate Energy Buyers Association",
+    "k": "sup",
+    "amount": 200000,
+    "years": "2024",
+    "what": "From the funder's own tax filings. TO SUPPORT CLEAN ENERGY POLICY ADVANCEMENT IN THE STATES.",
+    "source": "https://projects.propublica.org/nonprofits/organizations/263390444/202533099349303248/full",
+    "conf": "high",
+    "soft": false
    }
   ],
   "cat": "pass-through",
   "people": [],
-  "sided": 3118050
+  "sided": 3318050
  },
  {
   "name": "Windward Fund",
@@ -6702,56 +4942,6 @@
   "sided": 3000000
  },
  {
-  "name": "United Auto Workers (UAW)",
-  "type": "union",
-  "city": "Detroit",
-  "state": "MI",
-  "opp": 0,
-  "sup": 2964000,
-  "non": 0,
-  "total": 2964000,
-  "gifts": [
-   {
-    "grp": "AFL-CIO",
-    "k": "sup",
-    "amount": 2964000,
-    "years": "July 2023 to June 2025",
-    "what": "Per capita tax paid to the AFL-CIO, shown as average paid membership in the Executive Council's 2026 convention report (Schedule 3)",
-    "source": "https://aflcio.org/sites/default/files/2026-07/2026%20EC%20Report%20Convention%20%281%29.pdf",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 2964000
- },
- {
-  "name": "Communications Workers of America (CWA)",
-  "type": "union",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 0,
-  "sup": 2909400,
-  "non": 0,
-  "total": 2909400,
-  "gifts": [
-   {
-    "grp": "AFL-CIO",
-    "k": "sup",
-    "amount": 2909400,
-    "years": "July 2023 to June 2025",
-    "what": "Per capita tax paid to the AFL-CIO, shown as average paid membership in the Executive Council's 2026 convention report (Schedule 3)",
-    "source": "https://aflcio.org/sites/default/files/2026-07/2026%20EC%20Report%20Convention%20%281%29.pdf",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 2909400
- },
- {
   "name": "Santa Barbara Foundation",
   "type": "donor-advised fund",
   "city": "Santa Barbara",
@@ -6823,31 +5013,6 @@
    "Betty Moore"
   ],
   "sided": 2750000
- },
- {
-  "name": "United Steelworkers (USW)",
-  "type": "union",
-  "city": "Pittsburgh",
-  "state": "PA",
-  "opp": 0,
-  "sup": 2691000,
-  "non": 0,
-  "total": 2691000,
-  "gifts": [
-   {
-    "grp": "AFL-CIO",
-    "k": "sup",
-    "amount": 2691000,
-    "years": "July 2023 to June 2025",
-    "what": "Per capita tax paid to the AFL-CIO, shown as average paid membership in the Executive Council's 2026 convention report (Schedule 3)",
-    "source": "https://aflcio.org/sites/default/files/2026-07/2026%20EC%20Report%20Convention%20%281%29.pdf",
-    "conf": "medium",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 2691000
  },
  {
   "name": "Barr Foundation",
@@ -7025,31 +5190,6 @@
   "cat": "pass-through",
   "people": [],
   "sided": 2500000
- },
- {
-  "name": "U.S. Department of State",
-  "type": "government",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 2312078,
-  "sup": 0,
-  "non": 0,
-  "total": 2312078,
-  "gifts": [
-   {
-    "grp": "International Fund for Animal Welfare",
-    "k": "opp",
-    "amount": 2312078,
-    "years": "2021-2026",
-    "what": "Grant to work with Guyana, Indonesia and the Republic of Congo against wildlife trafficking",
-    "source": "https://www.usaspending.gov/award/ASST_NON_SINLEC21GR3379_019",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 2312078
  },
  {
   "name": "JPMorgan Chase Foundation",
@@ -7964,31 +6104,6 @@
   "cat": "pass-through",
   "people": [],
   "sided": 1204000
- },
- {
-  "name": "U.S. Department of the Interior, Bureau of Indian Affairs",
-  "type": "government",
-  "city": "Washington",
-  "state": "DC",
-  "opp": 1179226,
-  "sup": 0,
-  "non": 0,
-  "total": 1179226,
-  "gifts": [
-   {
-    "grp": "National Congress of American Indians",
-    "k": "opp",
-    "amount": 1179226,
-    "years": "2020-2026",
-    "what": "Strengthening Tribal Nations cooperative award",
-    "source": "https://www.usaspending.gov/award/ASST_NON_A20AC00044_014",
-    "conf": "high",
-    "soft": false
-   }
-  ],
-  "cat": "institution",
-  "people": [],
-  "sided": 1179226
  },
  {
   "name": "Charlottesville Area Community Foundation",
@@ -9899,6 +8014,141 @@
   "sided": 25000
  },
  {
+  "name": "Wells Fargo",
+  "type": "corporate",
+  "city": "San Francisco",
+  "state": "CA",
+  "opp": 0,
+  "sup": 0,
+  "non": 50000000,
+  "total": 50000000,
+  "gifts": [
+   {
+    "grp": "NAACP",
+    "k": "non",
+    "amount": 50000000,
+    "years": "2023",
+    "what": "Not counted in the money split: it paid for local branches and a new national headquarters, not work on the bill. Grant announced Feb. 1, 2023 for local units and branches, national policy work and a new national headquarters; the NAACP calls it the largest donation it has received from a corporation.",
+    "source": "https://naacp.org/articles/wells-fargo-announces-50-million-grant-naacp",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
+  "name": "U.S. Department of Agriculture (Forest Service)",
+  "type": "government",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 0,
+  "sup": 0,
+  "non": 8798141,
+  "total": 8798141,
+  "gifts": [
+   {
+    "grp": "GreenLatinos",
+    "k": "non",
+    "amount": 8798141,
+    "years": "2023",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Urban and Community Forestry award announced Sept. 2023, about $20M of it to be regranted to Latino community groups; GreenLatinos says the funds were frozen in January 2025.",
+    "source": "https://www.usaspending.gov/award/ASST_NON_24CA11132544013_012",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
+  "name": "U.S. Department of Justice, Office of Justice Programs",
+  "type": "government",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 0,
+  "sup": 0,
+  "non": 10129657,
+  "total": 10129657,
+  "gifts": [
+   {
+    "grp": "National Congress of American Indians",
+    "k": "non",
+    "amount": 10129657,
+    "years": "2019-2026",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. FY2019 Tribal Victim Assistance Micro-Grant Program, an award running Oct 2019 to Sept 2026",
+    "source": "https://www.usaspending.gov/award/ASST_NON_2019VOGXK145_015",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
+  "name": "U.S. Department of the Interior, Bureau of Indian Affairs",
+  "type": "government",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 0,
+  "sup": 0,
+  "non": 1179226,
+  "total": 1179226,
+  "gifts": [
+   {
+    "grp": "National Congress of American Indians",
+    "k": "non",
+    "amount": 1179226,
+    "years": "2020-2026",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Strengthening Tribal Nations cooperative award",
+    "source": "https://www.usaspending.gov/award/ASST_NON_A20AC00044_014",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
+  "name": "U.S. Environmental Protection Agency",
+  "type": "government",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 0,
+  "sup": 0,
+  "non": 4988596,
+  "total": 4988596,
+  "gifts": [
+   {
+    "grp": "WE ACT for Environmental Justice",
+    "k": "non",
+    "amount": 2720271,
+    "years": "2023-2025",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Region 2 Environmental Justice Thriving Communities Technical Assistance Center ($8.0M, 2023) and an Inflation Reduction Act award for community input in New York City environmental decisions ($3.0M, 2025)",
+    "source": "https://www.usaspending.gov/award/ASST_NON_96230923_068",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "National Wildlife Federation",
+    "k": "non",
+    "amount": 2268325,
+    "years": "2023-2025",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Cooperative agreement to run the Mid-Atlantic Thriving Communities Hub, an environmental justice technical assistance center for EPA Region 3.",
+    "source": "https://www.usaspending.gov/award/ASST_NON_95314201_068",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
   "name": "Valhalla Foundation",
   "type": "foundation",
   "city": "Woodside",
@@ -9941,7 +8191,7 @@
     "k": "non",
     "amount": 6000000,
     "years": "2023-2028",
-    "what": "Cooperative agreement to install residential solar and battery storage for very low-income households in Culebra, Puerto Rico.",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Cooperative agreement to install residential solar and battery storage for very low-income households in Culebra, Puerto Rico.",
     "source": "https://www.usaspending.gov/award/ASST_NON_DEGD0000944_089",
     "conf": "high",
     "soft": false
@@ -9977,6 +8227,94 @@
    "Robert E. \"Bob\" King",
    "Dorothy J. \"Dottie\" King"
   ],
+  "sided": 0
+ },
+ {
+  "name": "Annenberg Foundation",
+  "type": "foundation",
+  "city": "Los Angeles",
+  "state": "CA",
+  "opp": 0,
+  "sup": 0,
+  "non": 25000000,
+  "total": 25000000,
+  "gifts": [
+   {
+    "grp": "National Wildlife Federation",
+    "k": "non",
+    "amount": 25000000,
+    "years": "2021",
+    "what": "Not counted in the money split: it paid for the Liberty Canyon wildlife crossing, not work on the bill. Conservation challenge grant to NWF's #SaveLACougars campaign for the wildlife crossing over US-101 at Liberty Canyon; NWF called it the largest grant it had received.",
+    "source": "https://www.nwf.org/Latest-News/Press-Releases/2021/05-14-21-Annenberg-Foundation-Wildlife-Crossing",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "legacy",
+  "people": [
+   "Walter Annenberg",
+   "Wallis Annenberg"
+  ],
+  "sided": 0
+ },
+ {
+  "name": "California Wildlife Conservation Board",
+  "type": "government",
+  "city": "Sacramento",
+  "state": "CA",
+  "opp": 0,
+  "sup": 0,
+  "non": 20000000,
+  "total": 20000000,
+  "gifts": [
+   {
+    "grp": "National Wildlife Federation",
+    "k": "non",
+    "amount": 20000000,
+    "years": "2020-2021",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. State grant to NWF for construction of the Liberty Canyon wildlife crossing; with the 2020 grant it matched the Annenberg challenge.",
+    "source": "https://www.nwf.org/Latest-News/Press-Releases/2021/09-02-21-Liberty-Canyon-Funding",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
+  "name": "USDA Forest Service",
+  "type": "government",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 0,
+  "sup": 0,
+  "non": 3942787,
+  "total": 3942787,
+  "gifts": [
+   {
+    "grp": "National Wildlife Federation",
+    "k": "non",
+    "amount": 1938770,
+    "years": "2024-2029",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Cooperative agreement titled Pioneering Wildlife Friendly Climate Smart Pine Straw Markets.",
+    "source": "https://www.usaspending.gov/award/ASST_NON_25CA11083150102_012",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Xerces Society",
+    "k": "non",
+    "amount": 2004017,
+    "years": "2021-2026",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Grant titled Recovering Monarch Butterflies in California",
+    "source": "https://www.usaspending.gov/award/ASST_NON_21DG11132762274_012",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
   "sided": 0
  },
  {
@@ -10034,6 +8372,161 @@
   "sided": 0
  },
  {
+  "name": "U.S. Agency for International Development",
+  "type": "government",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 0,
+  "sup": 0,
+  "non": 3959695,
+  "total": 3959695,
+  "gifts": [
+   {
+    "grp": "International Fund for Animal Welfare",
+    "k": "non",
+    "amount": 3959695,
+    "years": "2022-2027",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Foreign assistance cooperative agreement (award 72061522CA00003)",
+    "source": "https://www.usaspending.gov/award/ASST_NON_72061522CA00003_072",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
+  "name": "U.S. Department of State",
+  "type": "government",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 0,
+  "sup": 0,
+  "non": 2312078,
+  "total": 2312078,
+  "gifts": [
+   {
+    "grp": "International Fund for Animal Welfare",
+    "k": "non",
+    "amount": 2312078,
+    "years": "2021-2026",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Grant to work with Guyana, Indonesia and the Republic of Congo against wildlife trafficking",
+    "source": "https://www.usaspending.gov/award/ASST_NON_SINLEC21GR3379_019",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
+  "name": "U.S. Fish and Wildlife Service",
+  "type": "government",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 0,
+  "sup": 0,
+  "non": 4109934,
+  "total": 4109934,
+  "gifts": [
+   {
+    "grp": "International Fund for Animal Welfare",
+    "k": "non",
+    "amount": 933684,
+    "years": "2022-2027",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Grant on illegal trafficking of live cheetahs",
+    "source": "https://www.usaspending.gov/award/ASST_NON_F22AP03602_014",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "American Bird Conservancy",
+    "k": "non",
+    "amount": 3176250,
+    "years": "2024-2029",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Cooperative agreement for Texas coast bird conservation with Audubon Texas and other partners",
+    "source": "https://www.usaspending.gov/award/ASST_NON_F24AC00584_014",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
+  "name": "USDA Natural Resources Conservation Service",
+  "type": "government",
+  "city": "Washington",
+  "state": "DC",
+  "opp": 0,
+  "sup": 0,
+  "non": 6044739,
+  "total": 6044739,
+  "gifts": [
+   {
+    "grp": "American Bird Conservancy",
+    "k": "non",
+    "amount": 1398439,
+    "years": "2024-2029",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Agreement to supply forestry experts for conservation planning in Pennsylvania and West Virginia",
+    "source": "https://www.usaspending.gov/award/ASST_NON_NR242D37XXXXC012_012",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "Xerces Society",
+    "k": "non",
+    "amount": 2100000,
+    "years": "2021-2029",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. NRCS-Xerces Society Partnership for Pollinators and related cooperative agreements",
+    "source": "https://www.usaspending.gov/award/ASST_NON_NR213A750008C005_012",
+    "conf": "high",
+    "soft": false
+   },
+   {
+    "grp": "National Audubon Society",
+    "k": "non",
+    "amount": 2546300,
+    "years": "2024-2029",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Federal award for grassland conservation practices in Minnesota, Iowa and Wisconsin",
+    "source": "https://www.usaspending.gov/award/ASST_NON_NR243A750011G010_012",
+    "conf": "high",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
+  "name": "Swedish International Development Cooperation Agency (Sida)",
+  "type": "government",
+  "city": "Stockholm",
+  "state": "Sweden",
+  "opp": 0,
+  "sup": 0,
+  "non": 3200000,
+  "total": 3200000,
+  "gifts": [
+   {
+    "grp": "EarthRights International",
+    "k": "non",
+    "amount": 3200000,
+    "years": "2020-2024",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Multi-year support from Sweden's aid agency, as reported by InfluenceWatch",
+    "source": "https://www.influencewatch.org/non-profit/earthrights-international/",
+    "conf": "medium",
+    "soft": false
+   }
+  ],
+  "cat": "institution",
+  "people": [],
+  "sided": 0
+ },
+ {
   "name": "National Oceanic and Atmospheric Administration",
   "type": "government",
   "city": "Washington",
@@ -10048,7 +8541,7 @@
     "k": "non",
     "amount": 2696000,
     "years": "2025-2027",
-    "what": "Federal award for culvert replacement and marsh restoration design",
+    "what": "Not counted in the money split: it is a government grant for an unrelated program. Federal award for culvert replacement and marsh restoration design",
     "source": "https://www.usaspending.gov/award/ASST_NON_NA25NMFX469C0008_013",
     "conf": "high",
     "soft": false

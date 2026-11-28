@@ -25,6 +25,286 @@
       "source": "/union-designs(/.*)?",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/AK",
+      "destination": "/ak",
+      "permanent": true
+    },
+    {
+      "source": "/AL",
+      "destination": "/al",
+      "permanent": true
+    },
+    {
+      "source": "/AR",
+      "destination": "/ar",
+      "permanent": true
+    },
+    {
+      "source": "/AS",
+      "destination": "/as",
+      "permanent": true
+    },
+    {
+      "source": "/AZ",
+      "destination": "/az",
+      "permanent": true
+    },
+    {
+      "source": "/CA",
+      "destination": "/ca",
+      "permanent": true
+    },
+    {
+      "source": "/CO",
+      "destination": "/co",
+      "permanent": true
+    },
+    {
+      "source": "/CT",
+      "destination": "/ct",
+      "permanent": true
+    },
+    {
+      "source": "/DC",
+      "destination": "/dc",
+      "permanent": true
+    },
+    {
+      "source": "/DE",
+      "destination": "/de",
+      "permanent": true
+    },
+    {
+      "source": "/FL",
+      "destination": "/fl",
+      "permanent": true
+    },
+    {
+      "source": "/GA",
+      "destination": "/ga",
+      "permanent": true
+    },
+    {
+      "source": "/GU",
+      "destination": "/gu",
+      "permanent": true
+    },
+    {
+      "source": "/HI",
+      "destination": "/hi",
+      "permanent": true
+    },
+    {
+      "source": "/IA",
+      "destination": "/ia",
+      "permanent": true
+    },
+    {
+      "source": "/ID",
+      "destination": "/id",
+      "permanent": true
+    },
+    {
+      "source": "/IL",
+      "destination": "/il",
+      "permanent": true
+    },
+    {
+      "source": "/IN",
+      "destination": "/in",
+      "permanent": true
+    },
+    {
+      "source": "/KS",
+      "destination": "/ks",
+      "permanent": true
+    },
+    {
+      "source": "/KY",
+      "destination": "/ky",
+      "permanent": true
+    },
+    {
+      "source": "/LA",
+      "destination": "/la",
+      "permanent": true
+    },
+    {
+      "source": "/MA",
+      "destination": "/ma",
+      "permanent": true
+    },
+    {
+      "source": "/MD",
+      "destination": "/md",
+      "permanent": true
+    },
+    {
+      "source": "/ME",
+      "destination": "/me",
+      "permanent": true
+    },
+    {
+      "source": "/MI",
+      "destination": "/mi",
+      "permanent": true
+    },
+    {
+      "source": "/MN",
+      "destination": "/mn",
+      "permanent": true
+    },
+    {
+      "source": "/MO",
+      "destination": "/mo",
+      "permanent": true
+    },
+    {
+      "source": "/MP",
+      "destination": "/mp",
+      "permanent": true
+    },
+    {
+      "source": "/MS",
+      "destination": "/ms",
+      "permanent": true
+    },
+    {
+      "source": "/MT",
+      "destination": "/mt",
+      "permanent": true
+    },
+    {
+      "source": "/NC",
+      "destination": "/nc",
+      "permanent": true
+    },
+    {
+      "source": "/ND",
+      "destination": "/nd",
+      "permanent": true
+    },
+    {
+      "source": "/NE",
+      "destination": "/ne",
+      "permanent": true
+    },
+    {
+      "source": "/NH",
+      "destination": "/nh",
+      "permanent": true
+    },
+    {
+      "source": "/NJ",
+      "destination": "/nj",
+      "permanent": true
+    },
+    {
+      "source": "/NM",
+      "destination": "/nm",
+      "permanent": true
+    },
+    {
+      "source": "/NV",
+      "destination": "/nv",
+      "permanent": true
+    },
+    {
+      "source": "/NY",
+      "destination": "/ny",
+      "permanent": true
+    },
+    {
+      "source": "/OH",
+      "destination": "/oh",
+      "permanent": true
+    },
+    {
+      "source": "/OK",
+      "destination": "/ok",
+      "permanent": true
+    },
+    {
+      "source": "/OR",
+      "destination": "/or",
+      "permanent": true
+    },
+    {
+      "source": "/PA",
+      "destination": "/pa",
+      "permanent": true
+    },
+    {
+      "source": "/PR",
+      "destination": "/pr",
+      "permanent": true
+    },
+    {
+      "source": "/RI",
+      "destination": "/ri",
+      "permanent": true
+    },
+    {
+      "source": "/SC",
+      "destination": "/sc",
+      "permanent": true
+    },
+    {
+      "source": "/SD",
+      "destination": "/sd",
+      "permanent": true
+    },
+    {
+      "source": "/TN",
+      "destination": "/tn",
+      "permanent": true
+    },
+    {
+      "source": "/TX",
+      "destination": "/tx",
+      "permanent": true
+    },
+    {
+      "source": "/UT",
+      "destination": "/ut",
+      "permanent": true
+    },
+    {
+      "source": "/VA",
+      "destination": "/va",
+      "permanent": true
+    },
+    {
+      "source": "/VI",
+      "destination": "/vi",
+      "permanent": true
+    },
+    {
+      "source": "/VT",
+      "destination": "/vt",
+      "permanent": true
+    },
+    {
+      "source": "/WA",
+      "destination": "/wa",
+      "permanent": true
+    },
+    {
+      "source": "/WI",
+      "destination": "/wi",
+      "permanent": true
+    },
+    {
+      "source": "/WV",
+      "destination": "/wv",
+      "permanent": true
+    },
+    {
+      "source": "/WY",
+      "destination": "/wy",
+      "permanent": true
     }
   ],
   "headers": [
@@ -34,6 +314,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=604800, stale-while-revalidate=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/cards/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
         }
       ]
     },

@@ -12,6 +12,7 @@ import sys
 
 PAGE = 'public/index.html'
 MAX_PER_GROUP = 8
+COUNT_UNLISTED = False
 
 # Funder spellings that mean the same organisation -> one display name.
 ALIASES = {
@@ -106,6 +107,12 @@ def main():
                     'years': str(d.get('years') or '').strip(), 'what': (d.get('what') or '').strip(), 'source': src,
                     'conf': 'high' if (d.get('confidence') or '').lower() == 'high' else 'medium',
                 })
+                # Shown on the group's card but left out of the money split: government grants, and any gift the
+                # research marks "count": false because it paid for something unrelated to the bill.
+                why = d.get('count_why') if d.get('count') is False else ('it is a government grant for an unrelated program' if (d.get('type') or '').strip() == 'government' else '')
+                if why:
+                    donors[-1]['nc'] = True
+                    donors[-1]['what'] = ('Not counted in the money split: %s. %s' % (why, donors[-1]['what'])).strip()
             donors.sort(key=lambda d: -(d['amount'] or 0))
             out[name] = {'notes': (g.get('notes') or '').strip(), 'donors': donors[:MAX_PER_GROUP]}  # the page shows the top eight on a group's card
     # Grants read from funders' own IRS filings (research/ca-pro-funders-*.json): add them to the groups they went to.
@@ -125,7 +132,7 @@ def main():
              ('conservation law foundation', 'Conservation Law Foundation'), ('defenders of wildlife', 'Defenders of Wildlife'), ('wilderness society', 'The Wilderness Society'),
              ('oceana', 'Oceana'), ('friends of the earth', 'Friends of the Earth'), ('greenpeace', 'Greenpeace USA'), ('food & water watch', 'Food & Water Watch'), ('food and water watch', 'Food & Water Watch'),
              ('native american rights fund', 'Native American Rights Fund'), ('climate justice alliance', 'Climate Justice Alliance'), ('oil change international', 'Oil Change International'),
-             ('national wildlife federation', 'National Wildlife Federation'), ('mercatus', None), ('r street', 'R Street Institute'), ('clearpath', 'ClearPath'), ('american conservation coalition', 'American Conservation Coalition'), ('employ america', 'Employ America'), ('abundance institute', 'Abundance Institute'), ('foundation for american innovation', 'Foundation for American Innovation'), ('americans for a clean energy grid', 'Americans for a Clean Energy Grid'), ('pacific legal foundation', 'Pacific Legal Foundation'), ('americans for prosperity', 'Americans for Prosperity'), ('citizens for responsible energy solutions', 'Citizens for Responsible Energy Solutions'), ("securing america's future energy", "Securing America's Future Energy"), ('naacp', 'NAACP'), ('surfrider', 'Surfrider Foundation'), ('yimby action', 'YIMBY Action'), ('up for growth', 'Up for Growth')]
+             ('national wildlife federation', 'National Wildlife Federation'), ('mercatus', None), ('r street', 'R Street Institute'), ('clearpath', 'ClearPath'), ('american conservation coalition', 'American Conservation Coalition'), ('advanced energy institute', 'Advanced Energy United'), ('advanced energy works', 'Advanced Energy United'), ('advanced energy united', 'Advanced Energy United'), ('clean energy buyers', 'Corporate Energy Buyers Association'), ('american council on renewable energy', 'American Council on Renewable Energy'), ('conservative coalition for climate solutions', 'C3 Solutions'), ('nuclear innovation alliance', 'Nuclear Innovation Alliance'), ('inclusive abundance', 'Inclusive Abundance'), ('employ america', 'Employ America'), ('abundance institute', 'Abundance Institute'), ('foundation for american innovation', 'Foundation for American Innovation'), ('americans for a clean energy grid', 'Americans for a Clean Energy Grid'), ('pacific legal foundation', 'Pacific Legal Foundation'), ('americans for prosperity', 'Americans for Prosperity'), ('citizens for responsible energy solutions', 'Citizens for Responsible Energy Solutions'), ("securing america's future energy", "Securing America's Future Energy"), ('naacp', 'NAACP'), ('surfrider', 'Surfrider Foundation'), ('yimby action', 'YIMBY Action'), ('up for growth', 'Up for Growth')]
     EXACT = {'ceres': 'Ceres', 'ceres inc': 'Ceres', 'sierra club': 'Sierra Club', 'league of conservation voters': 'League of Conservation Voters', 'league of conservation voters inc': 'League of Conservation Voters'}
     def group_of(recipient):
         low = re.sub(r'\s+', ' ', recipient.lower()).strip()
@@ -172,7 +179,8 @@ def main():
             for e in sorted(ex.values(), key=lambda e: -e['amount']):
                 ys = sorted(e['years']); rowsx.append({'grp': e['grp'], 'amount': round(e['amount']), 'years': ys[0] if len(ys) == 1 else (ys[0] + '-' + ys[-1] if ys else ''), 'source': e['source']})
             total_doc = sum((g.get('amount') or 0) for g in (f.get('grants_pro') or []) + (f.get('grants_against') or []) if isinstance(g.get('amount'), (int, float)))
-            if rowsx and total_doc >= 10e6: extra[canon(fname)] = {'name': fname, 'type': ftype, 'city': fcity, 'state': fstate, 'gifts': rowsx}
+            # Grants to recipients that are not on the Groups tab are no longer counted: their positions on the bill are not confirmed.
+            if COUNT_UNLISTED and rowsx and total_doc >= 10e6: extra[canon(fname)] = {'name': fname, 'type': ftype, 'city': fcity, 'state': fstate, 'gifts': rowsx}
             agg = {}
             for g in (f.get('grants_pro') or []) + (f.get('grants_against') or []):
                 amt = g.get('amount')
@@ -227,9 +235,10 @@ def main():
         emp = {k: {'employees': v.get('employees') or 0, 'year': v.get('year')} for k, v in (json.load(open('research/employees.json')).get('families') or {}).items() if v.get('employees')}
     except Exception:
         emp = {}
-    eblob = 'const EMP = ' + json.dumps(emp, ensure_ascii=False) + ';\n'
-    s, n = re.subn(r'const EMP = .*?;\n', lambda m: eblob, s, count=1)
-    assert n == 1, 'EMP line not found'
+    if '--employees' in sys.argv:  # the page's employee counts were emptied on purpose; rewrite them only when asked
+        eblob = 'const EMP = ' + json.dumps(emp, ensure_ascii=False) + ';\n'
+        s, n = re.subn(r'const EMP = .*?;\n', lambda m: eblob, s, count=1)
+        assert n == 1, 'EMP line not found'
     print('groups with employee counts: %d' % len(emp))
     fblob = 'const FUNDERS = ' + json.dumps(prof, ensure_ascii=False).replace('</', '<\\/') + ';\n'
     s, n = re.subn(r'const FUNDERS = .*?;\n', lambda m: fblob, s, count=1)

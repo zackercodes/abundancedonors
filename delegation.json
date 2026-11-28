@@ -105,8 +105,8 @@
   "member": "Josh Harder",
   "party": "Democratic",
   "position": "Supports",
-  "basis": "Chair, Build America Caucus; reported strong supporter — BAAJA gives regulators a 'bigger hammer' on transmission; hailed it Nov 24 as long overdue to lower CA energy costs. Also New Dem member.",
-  "source": "https://hillheat.news/p/cyberpocalypse-monday",
+  "basis": "Chair of the Build America Caucus. On Sept 30 he and his co-chair said 'Congress needs to make passing this deal priority number one in November'; he later told Utility Dive the bill gives regulators a 'bigger hammer' on transmission. Also New Dem member.",
+  "source": "https://buildamericacaucus-harder.house.gov/media/press-releases/permitting-build-america-caucus-chairs-call-on-congress-to-pass-senate-permitting-deal",
   "bioguide": "H001090"
  },
  {
@@ -145,8 +145,8 @@
   "member": "Adam Gray",
   "party": "Democratic",
   "position": "Supports",
-  "basis": "Statement Sept 30 on Senate agreement: permitting reform 'long-overdue,' provisions of his CURRENT Act included. No post-Nov 19 restatement found. Also New Dem / Blue Dog.",
-  "source": "https://www.smartcitiesdive.com/news/what-the-senate-permitting-bill-means-for-local-infrastructure-projects/832493/",
+  "basis": "His own Sept 30 statement, before the final text: 'Reaching an agreement on permitting reform is an important and long-overdue first step.' The Blue Dog Coalition, of which he is a member, backed the bill on Nov 11. No statement of his own after Senate passage found.",
+  "source": "https://gray.house.gov/media/press-releases/gray-issues-statement-federal-permitting-reform-agreement",
   "bioguide": "G000605"
  },
  {
@@ -184,8 +184,8 @@
   "district": "CA-17",
   "member": "Ro Khanna",
   "party": "Democratic",
-  "position": "Opposes",
-  "basis": "Reported as opposing as written in multiple roundups; Oct 20 post amplifying NEPA/ESA/CWA/NHPA warnings, plus data-center concerns. No house.gov press release with explicit final-vote pledge found — lean No, not a hard pledge. Progressive Caucus Vice Chair.",
+  "position": "Don't Know",
+  "basis": "Seeking changes, with no pledge on the final vote. Roundups list him as opposing the bill as currently written, and on Oct 20 he amplified warnings about its changes to environmental laws and about data centers. Progressive Caucus Vice Chair.",
   "source": "https://bommaritollc.com/insights/baaja-house-vote/",
   "bioguide": "K000389"
  },
@@ -285,7 +285,7 @@
   "member": "George Whitesides",
   "party": "Democratic",
   "position": "Supports",
-  "basis": "Lean Supports — Heatmap Nov 10 event: argued against waiting until next year, trusts Whitehouse/Heinrich on the bill. Counted as Supports (lean) — no explicit final-vote pledge found. New Dem member.",
+  "basis": "Said at a Heatmap event on Nov 10 that Congress should not wait until next year and that he trusts Senators Whitehouse and Heinrich on the bill. New Dem member.",
   "source": "https://heatmap.news/politics/house-baaja",
   "bioguide": "W000830"
  },
@@ -454,9 +454,9 @@
   "district": "CA-44",
   "member": "Nanette Barragán",
   "party": "Democratic",
-  "position": "Don't Know",
-  "basis": "No public statement found. Signal only: Progressive Caucus member.",
-  "source": "",
+  "position": "Opposes",
+  "basis": "Posted Nov 27, 2026 that 'the Senate-passed permitting reform bill weakens critical environmental and historic preservation laws'; her attached statement says she cannot support the bill.",
+  "source": "https://bsky.app/profile/repbarragan.bsky.social/post/3n3cjdln2as2f",
   "bioguide": "B001300"
  },
  {
@@ -484,9 +484,9 @@
   "district": "CA-47",
   "member": "Dave Min",
   "party": "Democratic",
-  "position": "Don't Know",
-  "basis": "No public statement found.",
-  "source": "",
+  "position": "Opposes",
+  "basis": "His House office reposted a Nov 21 Orange County Register report that says, in the reporter's words: 'Though in principle, Min is in favor of the bill, he said he will ultimately be a no-vote when the time comes.'",
+  "source": "https://min.house.gov/media/press-releases/icymi-rep-dave-min-attends-cop31-calls-renewed-us-climate-leadership",
   "bioguide": "M001241"
  },
  {

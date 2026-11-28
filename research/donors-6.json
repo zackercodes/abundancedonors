@@ -125,7 +125,9 @@
           "years": "2021",
           "what": "Conservation challenge grant to NWF's #SaveLACougars campaign for the wildlife crossing over US-101 at Liberty Canyon; NWF called it the largest grant it had received.",
           "source": "https://www.nwf.org/Latest-News/Press-Releases/2021/05-14-21-Annenberg-Foundation-Wildlife-Crossing",
-          "confidence": "high"
+          "confidence": "high",
+          "count": false,
+          "count_why": "it paid for the Liberty Canyon wildlife crossing, not work on the bill"
         },
         {
           "name": "California Wildlife Conservation Board",
@@ -146,8 +148,8 @@
           "city": "Washington",
           "state": "DC",
           "ca": false,
-          "amount": 8000000,
-          "amount_text": "$8M obligated (about $2.27M paid out; the agreement ended Feb 2025)",
+          "amount": 2268325,
+          "amount_text": "$2.27M paid of $8M awarded; the agreement ended in February 2025",
           "years": "2023-2025",
           "what": "Cooperative agreement to run the Mid-Atlantic Thriving Communities Hub, an environmental justice technical assistance center for EPA Region 3.",
           "source": "https://www.usaspending.gov/award/ASST_NON_95314201_068",

@@ -39,3 +39,7 @@ People named in the research files appear only where a public record or a second
 ## License
 
 The code and the compiled data are released under the [MIT License](LICENSE). Logos and photographs of people and organizations belong to their owners and are not covered by it.
+
+## Share pages
+
+`build-share-pages.py` writes a small page and a 1200x630 picture for each state (`/tx`) and for each member with a position (`/tx/cruz`), so a link pasted into X, LinkedIn or Messages shows that state or member. A person who opens one is sent straight into the app. It reads positions from `public/index.html`, and `build-congress.py` runs it at the end; run it by hand after any other change to a member's position. `public/share.js` adds the share buttons on member cards and charts.

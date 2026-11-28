@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the three age cards into public/analysis/index.html from research/ages-analysis.json.
+"""Write the age card (age of the organizations) into public/analysis/index.html from research/ages-analysis.json.
 
 Run analyze-ages.py first. Replaces the 'Age and generation' card, or the block
 between the AGE-CARDS markers on later runs.
@@ -63,9 +63,9 @@ def main():
              '<div><b class="rs">%d</b><span>median age, donors giving mostly for</span></div></div>'
              '<p>Donors counted by which side gets most of their money:</p><div class="bars">%s</div>'
              '<p>Yes, by head count: the younger the donor, the more likely the money leans pro. By dollars the picture flips at the top, '
-             'because Charles Koch (%d) accounts for %s of the %s that donors over 80 gave to pro groups. Without him that band is %d%% for.</p>'
+             'because Stand Together, the donor network founded by Charles Koch (%d), accounts for %s of the %s that donors over 80 gave to pro groups. Without it that band is %d%% for.</p>'
              '<p class="note">%d living donors or couples with a published or estimated birth year; a couple counts once at its average age, '
-             'and several foundations of one donor are merged. Rank correlation between age and share of dollars to pro groups: −0.44.</p></article>'
+             'and several foundations of one donor are merged.</p></article>'
              % (round(med_a), round(med_f), ''.join(rows), round(koch['age']), money(koch['for_']), money(old_for), round(100 * ex), len(P)))
 
     G = [g for g in d['groups'] if g['side'] in ('against', 'for')]
@@ -119,12 +119,16 @@ def main():
              '<div class="tiles"><div><b class="ro">%d</b><span>median years since founding, groups against</span></div>'
              '<div><b class="rs">%d</b><span>median years since founding, groups for</span></div></div>'
              '<div class="bars">%s</div>'
-             '<p>This is the strongest age signal in the data. Of the groups against, 26 of 32 were founded before 2000; of the groups for, 20 of 25 were founded in 2000 or later.</p>'
-             '<p class="note">All %d groups that took a side. Founding years are the standard published dates; a few were not re-checked.</p></article>'
+             '<p>Of the groups against, %d of %d were founded before 2000; of the groups for, %d of %d were founded in 2000 or later.</p>'
+             '<p class="note">All %d groups that took a side and have a published founding year. Founding years are the standard published dates; a few were not re-checked.</p></article>'
              % (round(st.median([2026 - y for s, y in O if s == 'against'])), round(st.median([2026 - y for s, y in O if s == 'for'])),
-                ''.join(rows), len(O)))
+                ''.join(rows),
+                sum(s == 'against' and y < 2000 for s, y in O), sum(s == 'against' for s, _ in O),
+                sum(s == 'for' and y >= 2000 for s, y in O), sum(s == 'for' for s, _ in O), len(O)))
 
-    block = '<!--AGE-CARDS-->' + card1 + card2 + card3 + '<!--/AGE-CARDS-->'
+    # Only the organizations card is published. The donor and leader cards rested on estimated birth years of named
+    # people and on small counts (card1, card2 above are still computed so analyze-ages.py output stays checked).
+    block = '<!--AGE-CARDS-->' + card3 + '<!--/AGE-CARDS-->'
     s = open(PAGE).read()
     if '<!--AGE-CARDS-->' in s:
         s2 = re.sub(r'<!--AGE-CARDS-->.*?<!--/AGE-CARDS-->', lambda m: block, s, flags=re.S)

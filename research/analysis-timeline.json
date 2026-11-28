@@ -741,17 +741,6 @@
    "url": "https://www.c2es.org/wp-content/uploads/2026/11/Sign-on-Letter_Bipartisan-American-Affordability-and-Jobs-Act-of-2026_Senate-Committee-Leadership-1.pdf"
   },
   {
-   "name": "YIMBY Action",
-   "kind": "group",
-   "side": "for",
-   "date": "2026-11-09",
-   "date_precision": "day",
-   "form": "coalition letter",
-   "what": "YIMBY Action and chapters signed the pro-housing coalition letter.",
-   "url": "https://iai-website-storage-prod.s3.amazonaws.com/upload/abundance_landscape/pdf/housing-letter-of-support-on-baaja.pdf",
-   "in_orgs_json": false
-  },
-  {
    "name": "Environment America",
    "kind": "group",
    "side": "against",

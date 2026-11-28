@@ -137,6 +137,70 @@
     "what": "Institute for Progress is a signer.",
     "url": "https://www.uschamber.com/energy/coalition-in-support-of-the-bipartisan-american-affordability-and-jobs-act-of-2026"
    }
+  ],
+  "Advanced Energy United": [
+   {
+    "date": "2026-11-19",
+    "form": "press release",
+    "outlet": "Advanced Energy United",
+    "title": "Advanced Energy United Congratulates Bipartisan Leadership on Senate Passage of BAAJA",
+    "url": "https://advancedenergyunited.org/press-releases/advanced-energy-united-congratulates-bipartisan-leadership-on-senate-passage-of-baaja/"
+   },
+   {
+    "date": "2026-10-21",
+    "form": "press release",
+    "outlet": "Advanced Energy United",
+    "title": "Clean Energy Industry United in Support of BAAJA",
+    "url": "https://advancedenergyunited.org/press-releases/clean-energy-industry-united-in-support-of-baaja/"
+   }
+  ],
+  "Corporate Energy Buyers Association": [
+   {
+    "date": "2026-11-09",
+    "form": "coalition letter",
+    "outlet": "C2ES Action",
+    "title": "Sign-on letter to Senate committee leaders: \"We encourage passage of this bipartisan legislation\"",
+    "what": "Corporate Energy Buyers Association (CEBA) is a signer.",
+    "url": "https://www.c2es.org/wp-content/uploads/2026/11/Sign-on-Letter_Bipartisan-American-Affordability-and-Jobs-Act-of-2026_Senate-Committee-Leadership-1.pdf"
+   }
+  ],
+  "American Council on Renewable Energy": [
+   {
+    "date": "2026-11-19",
+    "form": "endorsement list",
+    "outlet": "Senate Energy Committee Democrats",
+    "title": "Bipartisan American Affordability & Jobs Act Endorsements",
+    "what": "Lists ACORE with a statement and a joint letter.",
+    "url": "https://www.energy.senate.gov/wp-content/uploads/2026/11/Bipartisan-American-Affordability-Jobs-Act-Endorsements-1.pdf"
+   }
+  ],
+  "C3 Solutions": [
+   {
+    "date": "2026-11-09",
+    "form": "coalition letter",
+    "outlet": "C2ES Action",
+    "title": "Sign-on letter to Senate committee leaders: \"We encourage passage of this bipartisan legislation\"",
+    "what": "C3 Solutions Action is a signer.",
+    "url": "https://www.c2es.org/wp-content/uploads/2026/11/Sign-on-Letter_Bipartisan-American-Affordability-and-Jobs-Act-of-2026_Senate-Committee-Leadership-1.pdf"
+   },
+   {
+    "date": "2026-10-27",
+    "form": "coalition letter",
+    "outlet": "Pacific Legal Foundation",
+    "title": "Coalition letter urging Congress to pass S. 5653",
+    "what": "C3 Solutions is a signer.",
+    "url": "https://pacificlegal.org/wp-content/uploads/2026/10/S.5653-BAAJA-Coalition-Letter_Organizations.pdf"
+   }
+  ],
+  "Nuclear Innovation Alliance": [
+   {
+    "date": "2026-11-09",
+    "form": "coalition letter",
+    "outlet": "C2ES Action",
+    "title": "Sign-on letter to Senate committee leaders: \"We encourage passage of this bipartisan legislation\"",
+    "what": "Nuclear Innovation Alliance is a signer.",
+    "url": "https://www.c2es.org/wp-content/uploads/2026/11/Sign-on-Letter_Bipartisan-American-Affordability-and-Jobs-Act-of-2026_Senate-Committee-Leadership-1.pdf"
+   }
   ]
  }
 }

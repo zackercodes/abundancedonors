@@ -5,7 +5,7 @@ Inputs: research/congress-members.json (from the unitedstates/congress-legislato
 senator's vote on Senate Roll Call 270 from research/senate-vote-119-2-270.xml), congress-view.js, public/faces/.
 California stays in const DELEG, with its researched positions.
 """
-import json
+import datetime, json
 import os
 import re
 
@@ -23,6 +23,25 @@ CSS = '.d-pick { display: inline-flex; align-items: center; gap: 8px; font-size:
 
 def main():
     members = json.load(open('research/congress-members.json'))
+    SKIP = {'J000299', 'F000482', 'P000609'}  # support known only through a reporter's post
+    FOR = {x['bioguide']: x for x in json.load(open('research/house-supporters.json'))['for'] if x['bioguide'] not in SKIP and x['state'] != 'CA'} if os.path.exists('research/house-supporters.json') else {}
+    # Second pass (research/house-positions-*.json): each member was re-checked against a primary source and given a class.
+    # Only the two unambiguous classes are used: "for" (own words support passing it) and "against" (own words oppose it
+    # or urge a no vote, or they signed a letter whose text urges opposition). "wants_changes", "favorable" and the rest stay unplaced.
+    AGAINST = {}
+    import glob
+    # Researched as against, but held back from the chart: the evidence is not the member's own clear statement on the House vote.
+    HOLD = {'M000312': 'McGovern: known only through a journalist\'s post quoting him',
+            'V000136': 'Vasquez: signed the Nov. 24 letter, but his own statement says he cannot support it "at this time" and will work to improve it',
+            'E000299': 'Escobar: urged the Senate to vote no on Nov. 8; nothing found on the House vote'}
+    for f in sorted(glob.glob('research/house-positions-*.json')):
+        for x in json.load(open(f)).get('members', []):
+            b = x.get('bioguide'); st = x.get('state') or json.load(open(f)).get('state')
+            if not b or st == 'CA' or not x.get('url') or b in SKIP: continue
+            if x.get('class') == 'for' and b not in FOR: FOR[b] = x
+            elif x.get('class') == 'against' and b not in HOLD: AGAINST[b] = x
+    both = set(FOR) & set(AGAINST)
+    for b in both: print('CONFLICT, left unplaced:', b, FOR[b].get('name')); FOR.pop(b); AGAINST.pop(b)
     rows = []
     for m in members:
         if m['st'] == 'CA':
@@ -32,6 +51,19 @@ def main():
             r['v'] = m['v']
         if os.path.exists('public/faces/%s.jpg' % m['b']):
             r['img'] = m['b']
+        r['b'] = m['b']
+        # House members outside California who are on record for the bill, from research/house-supporters.json.
+        # Same list and same exclusions as the header's thank-you data (apply-house-supporters.py). The research
+        # file's "against" list is not applied here: several of those entries ask for changes rather than oppose.
+        x = FOR.get(m['b']) or AGAINST.get(m['b'])
+        if x and m['d'] != 'S':
+            try: when = datetime.date.fromisoformat(x['date']).strftime('%B %-d, %Y')
+            except Exception: when = ''
+            r['pos'] = 'Supports' if m['b'] in FOR else 'Opposes'
+            # For a member placed as against, the card carries the member's own words, so the reason for the placement is in view.
+            said = ' In their words: \u201c' + x['quote'].strip().strip('"\u201c\u201d').rstrip('.') + '.\u201d' if m['b'] in AGAINST and x.get('quote') else ''
+            r['basis'] = x['what'].rstrip('.') + '.' + said + ' ' + (x.get('form', 'statement').capitalize() + (', ' + when if when else '') + '.')
+            r['src'] = x.get('url', '')
         rows.append(r)
     s = open(PAGE).read()
     consts = 'const CONGRESS = ' + json.dumps(rows, separators=(',', ':'), ensure_ascii=False) + ';\nconst ST_NAMES = ' + json.dumps(NAMES, separators=(',', ':')) + ';\n'
@@ -59,6 +91,10 @@ def main():
         s = s.replace(a, "(view === 'congress' && window.CONGRESS_HASH ? window.CONGRESS_HASH() : view === 'funders' && window.FUNDING_HASH ? window.FUNDING_HASH() : ")
     open(PAGE, 'w').write(s)
     print(len(rows), 'members outside California;', sum('img' in r for r in rows), 'with a portrait')
+    # The share pages and preview cards repeat these positions, so rebuild them whenever this runs.
+    if os.path.exists('build-share-pages.py'):
+        import subprocess, sys
+        subprocess.run([sys.executable, 'build-share-pages.py'], check=True)
 
 
 if __name__ == '__main__':

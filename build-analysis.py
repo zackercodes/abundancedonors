@@ -225,7 +225,7 @@ def c_arms(C):
 def c_leftout():
     return ('<article class="card"><div class="ch"><h3>What is left out, and why</h3></div><p class="q">What does this report choose not to show?</p>'
             '<p>Race, ethnicity and religion of named people. These would have to be guessed from names or photos, which is unreliable and unfair to the people named. '
-            'Age is used only where a birth year is published or can be estimated from a public biography. Home addresses are never shown; places are the city of an organization\'s filing address.</p></article>')
+            'Ages of named people are not shown. Home addresses are never shown; places are the city of an organization\'s filing address.</p></article>')
 
 
 # ---------- cards from research files ----------
@@ -289,8 +289,21 @@ def c_fec(d):
             seen[k] = dict(h)
     hh = list(seen.values())
     hh.sort(key=lambda h: -((h.get('dem') or 0) + (h.get('rep') or 0) + (h.get('other') or 0)))
+    # A person is labeled by the split of their foundations' grants only when the split rests on enough money and
+    # enough separate grants; one or two gifts, often for unrelated work, are not a stance on the bill.
+    FLOOR_USD, FLOOR_N = 5_000_000, 3
+    ngr = {}
+    for f in json.load(open('research/analysis-rollup.json')):
+        ngr[f['name']] = sum(1 for g in f.get('gifts') or [] if g.get('k') in ('opp', 'sup'))
+
+    def leans(h):
+        n = sum(ngr.get(x.strip(), 0) for x in h['funder'].split(' and '))
+        return (h.get('grants_against') or 0) + (h.get('grants_for') or 0) >= FLOOR_USD and n >= FLOOR_N
+
     camp = {'against': [0, 0, 0], 'for': [0, 0, 0]}
     for h in hh:
+        if not leans(h):
+            continue
         c = camp['against' if (h.get('grants_against') or 0) >= (h.get('grants_for') or 0) else 'for']
         c[0] += h.get('dem') or 0; c[1] += h.get('rep') or 0; c[2] += h.get('other') or 0
     kp = ''.join(row('Donors whose grants lean %s the bill' % w, '%s to Democrats · %s to Republicans · %s other' % (money(c[0]), money(c[1]), money(c[2])),
@@ -302,7 +315,11 @@ def c_fec(d):
         tot = dm + rp + ot
         ga, gf = h.get('grants_against') or 0, h.get('grants_for') or 0
         who = ' and '.join(h.get('people') or []) or h['funder']
-        b.append(row(who, '%s · grants %d%% against, %d%% for' % (h['funder'], pct(ga, ga + gf), pct(gf, ga + gf)),
+        if leans(h):
+            gsub = '%s · grants %d%% against, %d%% for' % (h['funder'], pct(ga, ga + gf), pct(gf, ga + gf))
+        else:
+            gsub = '%s · %s in grants on file to groups that took a side, too little to show a lean' % (h['funder'], money(ga + gf))
+        b.append(row(who, gsub,
                      bar([('s', dm), ('o', rp), ('n', ot)], width=max(2, (tot / mx) ** 0.5 * 100),
                          tip='%s to Democrats, %s to Republicans, %s other' % (money(dm), money(rp), money(ot))),
                      '<b>%s</b><span>%d%% Dem · %d%% Rep</span>' % (link(money(tot), h.get('url')), pct(dm, tot), pct(rp, tot)), tight=True))
@@ -319,7 +336,7 @@ def c_fec(d):
                 'Federal campaign contributions from 2019 to October 2026, from the FEC\'s published contribution files, matched to each person by city and employer; records that could not be tied to the right person were dropped. In this card only, blue is Democratic and red is Republican. '
                 'Money a candidate gave to their own campaign, and gifts through companies, trusts or nonprofits, are not included. Which committees count as Democratic- or Republican-aligned is a judgment for a few outside groups. '
                 'Bar length is on a square-root scale so small givers stay visible; the dollar figure is exact and opens the records. '
-                '%d of %d households gave more to Democrats than to Republicans.%s' % (lean_d, len(hh), extra), wide=True)
+                '%d of %d households gave more to Democrats than to Republicans. A household is shown as leaning against or for the bill only when its foundations\' grants to groups that took a side total at least $5M across at least three grants; the others are listed without a lean and left out of the two summary rows.%s' % (lean_d, len(hh), extra), wide=True)
 
 
 def c_boards_shared(d):

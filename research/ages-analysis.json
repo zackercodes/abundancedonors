@@ -50,8 +50,8 @@
  },
  "funders_living": {
   "n": 39,
-  "rho": -0.2240764482080651,
-  "p": 0.1734913254337283,
+  "rho": -0.27745034572672805,
+  "p": 0.09064546772661367,
   "lean": {
    "n_against": 26,
    "n_for": 13,
@@ -82,7 +82,7 @@
  },
  "funders_foundation_age": {
   "n": 50,
-  "rho": -0.1267322336272294
+  "rho": -0.14804258663801514
  },
  "groups": [
   {
@@ -470,7 +470,7 @@
    "founded": 2007,
    "kind": "group",
    "side": "for",
-   "rev": 37835818,
+   "rev": 42756735,
    "org_kind": "Think tank",
    "age": 69.0,
    "org_age": 19
@@ -673,9 +673,9 @@
    "age": 71.0,
    "eldest": 71,
    "against": 20372089,
-   "for_": 16937569,
-   "share_for": 0.4539727756282301,
-   "total": 37309658,
+   "for_": 20337569,
+   "share_for": 0.49957602198475853,
+   "total": 40709658,
    "founded": 2015,
    "methods": [
     "stated"
@@ -708,9 +708,9 @@
    "age": 66.0,
    "eldest": 66,
    "against": 11535000,
-   "for_": 2450000,
-   "share_for": 0.17518770110833035,
-   "total": 13985000,
+   "for_": 4150000,
+   "share_for": 0.2645839974497928,
+   "total": 15685000,
    "founded": 2007,
    "methods": [
     "other"
@@ -743,9 +743,9 @@
    "age": 53.0,
    "eldest": 53,
    "against": 10196403,
-   "for_": 0,
-   "share_for": 0.0,
-   "total": 10196403,
+   "for_": 6027360,
+   "share_for": 0.3715143028161839,
+   "total": 16223763,
    "founded": 2014,
    "methods": [
     "stated"
@@ -847,9 +847,9 @@
    "age": 52.5,
    "eldest": 53,
    "against": 220000,
-   "for_": 4727857,
-   "share_for": 0.9555363059199165,
-   "total": 4947857,
+   "for_": 5477857,
+   "share_for": 0.9613889923878398,
+   "total": 5697857,
    "founded": 2008,
    "methods": [
     "stated"

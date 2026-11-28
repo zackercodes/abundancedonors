@@ -32,7 +32,9 @@
     '.shr-menu .shr-t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
     '@media (max-width:700px){.opt-head>h2{flex:1 1 0;min-width:0}.shr-open{width:36px;height:36px;min-height:0;padding:0;display:grid;place-items:center;font-size:0;align-self:flex-start}.shr-open svg{width:17px;height:17px}}.shr-open svg{display:none}@media (max-width:700px){.shr-open svg{display:block}}' +
     '.shr-hit{outline:2px solid var(--neu,#d9b84a);outline-offset:4px}' +
-    '.opt::after,#ax article.card::after,.rev::after,.detail::after{content:"abundancedonors.org";display:block;order:99;align-self:flex-end;margin-top:6px;font:600 11px/1 var(--body,Inter,sans-serif);letter-spacing:.02em;color:var(--muted);opacity:.9;pointer-events:none}';
+    '.pop>.shr-open{position:absolute;top:8px;right:46px;margin:0;height:30px;min-height:0;padding:0 12px;font-size:12px;z-index:2}' +
+    '.pop h3{padding-right:96px}@media (max-width:700px){.pop>.shr-open{width:30px;height:30px;padding:0;font-size:0}.pop>.shr-open svg{width:15px;height:15px}.pop h3{padding-right:72px}}' +
+    '.opt::after,#ax article.card::after,main article.card::after,.rev::after,.detail::after{content:"abundancedonors.org";display:block;order:99;align-self:flex-end;margin-top:6px;font:600 11px/1 var(--body,Inter,sans-serif);letter-spacing:.02em;color:var(--muted);opacity:.9;pointer-events:none}';
   var st0 = mk('style'); st0.textContent = css; document.head.append(st0);
 
   // ---------- preview pages: /groups, /funders, /a/<card>, /g/<group>, /f/<funder> (build-social-pages.py) ----------
@@ -47,6 +49,7 @@
   var houseSoon = Date.now() < Date.parse('2026-12-04T00:00:00Z');
   var lastName = function (m) { var w = m.name.replace(/,.*$/, '').split(' ').filter(function (x) { return !/^(Jr\.?|Sr\.?|II|III|IV)$/.test(x); }); return w[w.length - 1]; };
 
+  var LAST_MEMBER = null;
   // Called by the Congress view each time a member's card opens.
   window.SHARE_MEMBER = function (box, m) {
     var id = m.b || m.img, rec = MEMBERS[id] || [], sen = m.d === 'S', role = sen ? 'Sen.' : 'Rep.', who = role + ' ' + m.name, tag = rec[1] ? '@' + rec[1] : who;
@@ -56,11 +59,11 @@
     else if (m.pos === 'Opposes') { text = who + (sen ? ' voted against' : ' is against') + ' BAAJA, the bipartisan permitting bill. See where every member stands:'; label = 'Post on X'; }
     else if (sen) { text = who + ' did not vote on BAAJA, the bipartisan permitting bill. See where every member stands:'; label = 'Post on X'; }
     else { text = who + ', where do you stand on BAAJA, the bipartisan permitting bill?' + (houseSoon ? ' The House votes this week.' : ''); label = 'Ask ' + role + ' ' + lastName(m) + ' on X'; }
-    var row = mk('div', 'shr-row');
+    var row = mk('div', 'shr-row'); row.setAttribute('data-noshot', '');
     row.append(link('shr-b p', label, xUrl(text, url)));
-    if (NATIVE && PHONE) row.append(btn('shr-b', 'Share', function () { native({text: text, url: url}); }));
-    row.append(btn('shr-b', PHONE ? 'Copy' : 'Copy text', function () { copy(text + ' ' + url, this); }));
     box.append(row);
+    // The card's Share button (top right, as on every chart) reads this when it opens.
+    LAST_MEMBER = {title: who, text: text, url: url, xLabel: label};
   };
 
   // ---------- header banner: email, and the phone's own share menu ----------
@@ -105,12 +108,14 @@
   // Draw one element of the page into a PNG: copy it with its computed styles, inline its pictures and fonts, and paint it through an SVG.
   var snapshot = function (node, title) {
     var r = node.getBoundingClientRect(), W = Math.ceil(r.width), H0 = Math.ceil(r.height);
+    // Boxes keep their on-screen height in the copy; when something inside is left out, let them close up.
+    var shrink = function (d) { if (d.namespaceURI === 'http://www.w3.org/2000/svg') return; for (var a = d.parentNode; a && a.nodeType === 1 && a.namespaceURI !== 'http://www.w3.org/2000/svg'; a = a.parentNode) { a.style.height = 'auto'; a.style.minHeight = '0'; a.style.gridTemplateRows = 'none'; if (a === clone) break; } };
     var clone = node.cloneNode(true), src = [node].concat([].slice.call(node.querySelectorAll('*'))), dst = [clone].concat([].slice.call(clone.querySelectorAll('*'))), drop = [], jobs = [], sprite = {};
     for (var i = 0; i < src.length; i++) {
       var s = src[i], d = dst[i];
-      if (s.hasAttribute('data-noshot') || s.hidden || (s.matches && s.matches('.read, .verdict, .more-btn, .f-filters, .shr-menu, script, style'))) { drop.push(d); continue; }
+      if (s.hasAttribute('data-noshot') || s.hidden || (s.matches && s.matches('.read, .verdict, .more-btn, .f-filters, .shr-menu, .pop-x, script, style'))) { drop.push(d); shrink(d); continue; }
       var cs = getComputedStyle(s), inSvg = !!s.ownerSVGElement, props = inSvg ? SVG_PROPS : HTML_PROPS, out = '';
-      if (cs.display === 'none') { drop.push(d); continue; }
+      if (cs.display === 'none') { drop.push(d); shrink(d); continue; }
       for (var k = 0; k < props.length; k++) { var v = cs.getPropertyValue(props[k]); if (v && !(inSvg && props[k] === 'display' && v !== 'none')) out += props[k] + ':' + v + ';'; }
       if (s.tagName === 'svg' && !inSvg) out += 'width:' + cs.width + ';height:' + cs.height + ';display:block;';
       d.setAttribute('style', out); d.removeAttribute('class'); d.removeAttribute('tabindex');
@@ -156,7 +161,7 @@
   // One menu row: an icon tile and a label. The label sits in its own span so status text can replace it.
   var item = function (node, icon, hot) { var t = node.textContent; node.textContent = ''; node.className = 'shr-i' + (hot ? ' hot' : ''); node.setAttribute('role', 'menuitem'); var ic = mk('span', 'shr-ic'); ic.innerHTML = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[icon] + '</svg>'; node.append(ic, mk('span', 'shr-t', t)); return node; };
   var say = function (node, t) { var l = node.querySelector('.shr-t'); if (l) l.textContent = t; };
-  var slug = function (t) { return t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48); };
+  var slug = function (t) { return t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48).replace(/-+$/, ''); };  // same as build-social-pages.py
   var openMenu = null, closeMenu = function () { if (openMenu) { openMenu.remove(); openMenu = null; } };
   document.addEventListener('pointerdown', function (ev) { if (openMenu && !openMenu.contains(ev.target) && !(ev.target.closest && ev.target.closest('.shr-open'))) closeMenu(); });
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && openMenu) { var back = openMenu._for; closeMenu(); if (back) back.focus(); } });
@@ -165,8 +170,9 @@
     var b = btn('shr-open', 'Share', function () {
       if (openMenu && openMenu._for === b) { closeMenu(); return; }
       closeMenu();
-      var i = info(), text = i.title + ' · BAAJA vote count', file = slug(i.title) + '.png', shot = null, get = function () { return shot || (shot = snapshot(node, i.title)); };
+      var i = info(); if (!i) return; var text = i.text || (i.title + ' · BAAJA vote count'), file = slug(i.title) + '.png', shot = null, get = function () { return shot || (shot = snapshot(node, i.title)); };
       var m = mk('div', 'shr-menu'); m._for = b; m.setAttribute('data-noshot', ''); m.setAttribute('role', 'menu');
+      m.addEventListener('pointerdown', function (ev) { ev.stopPropagation(); });  // a floating card closes on any click outside it
       m.append(mk('div', 'shr-h', i.title));
       m.append(item(btn('', 'Copy link', function () { var me = this; (navigator.clipboard ? navigator.clipboard.writeText(i.url) : Promise.reject()).then(function () { say(me, 'Link copied'); }, function () { say(me, 'Copy failed'); }); setTimeout(function () { say(me, 'Copy link'); }, 1800); }), 'link', true));
       var canFile = NATIVE && PHONE && navigator.canShare && (function () { try { return navigator.canShare({files: [new File([''], 'a.png', {type: 'image/png'})]}); } catch (e) { return false; } })();
@@ -181,7 +187,7 @@
       m.append(item(save, 'pic'));
       if (NATIVE && PHONE) m.append(item(btn('', 'Text or other apps', function () { native({text: text, url: i.url}); }), 'apps'));
       m.append(mk('div', 'shr-sep'));
-      m.append(item(link('', 'Post on X', xUrl(text, i.url)), 'x'), item(link('', 'Post on LinkedIn', liUrl(text, i.url)), 'li'));
+      m.append(item(link('', i.xLabel || 'Post on X', xUrl(text, i.url)), 'x'), item(link('', 'Post on LinkedIn', liUrl(text, i.url)), 'li'));
       var em = link('', 'Email', mailUrl(i.title, text, i.url)); em.removeAttribute('target'); m.append(item(em, 'mail'));
       document.body.append(m);
       var r = b.getBoundingClientRect(), mw = m.offsetWidth;
@@ -189,7 +195,7 @@
       openMenu = m; var f1 = m.querySelector('.shr-i'); if (f1) f1.focus({preventScroll: true});
       if (canFile) get().catch(function () {});   // start early, so the share sheet can open straight from the tap
     });
-    b.setAttribute('data-noshot', ''); b.setAttribute('aria-haspopup', 'menu'); b.setAttribute('aria-label', 'Share this chart');
+    b.setAttribute('data-noshot', ''); b.setAttribute('aria-haspopup', 'menu'); b.setAttribute('aria-label', 'Share this');
     b.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC.apps + '</svg>'); host.append(b);
   };
   var hashUrl = function (fn, fallback) { var h = (window[fn] && window[fn]()) || fallback; return SITE + '/' + h; };
@@ -199,7 +205,7 @@
     ['opt-f', function () { return {title: 'The funders behind each side', url: SITE + '/funders' + qs(window.FUNDING_HASH && window.FUNDING_HASH())}; }]
   ];
   sections.forEach(function (s) { var sec = $(s[0]); if (sec) attach(sec.querySelector('.opt-head'), sec, s[1]); });
-  var cards = [].slice.call(document.querySelectorAll('#ax article.card'));
+  var cards = [].slice.call(document.querySelectorAll('#ax article.card')); if (!cards.length) cards = [].slice.call(document.querySelectorAll('main article.card'));
   cards.forEach(function (c) { var h = c.querySelector('h3'); if (!h) return; var id = slug(h.textContent); c.dataset.card = id; attach(c.querySelector('.ch') || h.parentNode, c, function () { return {title: h.textContent.trim(), url: has('cards', id) ? SITE + '/a/' + id : SITE + '/#analysis?card=' + id}; }); });
 
   // A link to one Analysis card: open its section if it is folded, bring it into view, and mark it for a moment.
@@ -215,39 +221,23 @@
   // ---------- a group's, a union's or a funder's card: its own share row ----------
   var short$ = function (v) { return v >= 1e9 ? '$' + (v / 1e9).toFixed(1) + 'B' : v >= 1e6 ? '$' + (v >= 1e7 ? Math.round(v / 1e6) : (v / 1e6).toFixed(1)) + 'M' : v >= 1e3 ? '$' + Math.round(v / 1e3) + 'K' : '$' + Math.round(v); };
   var nameOf = function (det) { var h = det.querySelector('h3'); if (!h) return ''; var t = ''; h.childNodes.forEach(function (n) { if (n.nodeType === 3) t += n.textContent; }); return t.trim(); };
-  var detailRow = function (det, kind) {
-    if (det.hidden || det.querySelector('.shr-row')) return;
-    var name = nameOf(det); if (!name) return;
-    var id = slug(name), text, url, title = name;
+  var detailInfo = function (det, kind) {
+    if (kind === 'member') return LAST_MEMBER;
+    var name = nameOf(det); if (!name) return null;
+    var id = slug(name);
     if (kind === 'funder') {
-      var r = (window.FUNDER_ROWS || []).filter(function (x) { return x.name === name; })[0]; if (!r) return;
+      var r = (window.FUNDER_ROWS || []).filter(function (x) { return x.name === name; })[0]; if (!r) return null;
       var parts = []; if (r.opp) parts.push(short$(r.opp) + ' to groups against BAAJA'); if (r.sup) parts.push(short$(r.sup) + ' to groups for it');
-      text = name + ' gave ' + (parts.join(' and ') || 'grants to groups on BAAJA') + ', the bipartisan permitting bill. See where the money went:';
-      url = has('funders', id) ? SITE + '/f/' + id : SITE + '/funders?where=all';
-    } else {
-      var o = (typeof ORGS !== 'undefined' ? ORGS : []).filter(function (x) { return x.name === name; })[0];
-      var side = o ? o.side : 'Supports';
-      text = name + (side === 'Opposes' ? ' is against BAAJA' : side === 'Supports' ? ' is for BAAJA' : ' is split on BAAJA') + ', the bipartisan permitting bill. ' + (kind === 'union' ? 'See every union and group on record:' : 'See who funds it:');
-      url = kind === 'group' && has('groups', id) ? SITE + '/g/' + id : SITE + '/groups';
+      return {title: name, text: name + ' gave ' + (parts.join(' and ') || 'grants to groups on BAAJA') + ', the bipartisan permitting bill. See where the money went:', url: has('funders', id) ? SITE + '/f/' + id : SITE + '/funders?where=all'};
     }
-    var row = mk('div', 'shr-row'); row.setAttribute('data-noshot', '');
-    row.append(link('shr-b p', 'Post on X', xUrl(text, url)));
-    if (NATIVE && PHONE) row.append(btn('shr-b', 'Share', function () { native({text: text, url: url}); }));
-    row.append(btn('shr-b', 'Copy link', function () { copy(url, this); }));
-    row.append(btn('shr-b', NATIVE && PHONE ? 'Picture' : 'Save picture', function () {
-      var me = this; flash(me, 'Making…');
-      snapshot(det, title).then(function (blob) {
-        if (!blob) throw 0;
-        var file = slug(title) + '.png';
-        if (NATIVE && PHONE && navigator.canShare && navigator.canShare({files: [new File([blob], file, {type: 'image/png'})]})) return navigator.share({files: [new File([blob], file, {type: 'image/png'})], text: text + ' ' + url}).catch(function () {});
-        var u = URL.createObjectURL(blob), a = mk('a'); a.href = u; a.download = file; document.body.append(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000);
-      }).catch(function () { flash(me, 'Could not make it'); });
-    }));
-    var h3 = det.querySelector('h3'), head = h3; while (head && head.parentNode !== det) head = head.parentNode; if (head) det.insertBefore(row, head.nextSibling); else det.append(row);
+    var o = (typeof ORGS !== 'undefined' ? ORGS : []).filter(function (x) { return x.name === name; })[0], side = o ? o.side : 'Supports';
+    return {title: name, text: name + (side === 'Opposes' ? ' is against BAAJA' : side === 'Supports' ? ' is for BAAJA' : ' is split on BAAJA') + ', the bipartisan permitting bill. ' + (kind === 'union' ? 'See every union and group on record:' : 'See who funds it:'),
+            url: kind === 'group' && has('groups', id) ? SITE + '/g/' + id : SITE + '/groups'};
   };
-  [['b-detail', 'group'], ['un-detail', 'union'], ['f-detail', 'funder']].forEach(function (p) {
+  var detailShare = function (det, kind) { if (!det.hidden && det.firstChild && !det.querySelector(':scope > .shr-open')) attach(det, det, function () { return detailInfo(det, kind); }); };
+  [['b-detail', 'group'], ['un-detail', 'union'], ['f-detail', 'funder'], ['d-detail', 'member']].forEach(function (p) {
     var det = $(p[0]); if (!det || !window.MutationObserver) return;
-    new MutationObserver(function () { detailRow(det, p[1]); }).observe(det, {childList: true, attributes: true, attributeFilter: ['hidden']});
+    new MutationObserver(function () { detailShare(det, p[1]); }).observe(det, {childList: true, attributes: true, attributeFilter: ['hidden']});
   });
 
   // A link to one group (#unions?g=sierra-club) or one funder (#funding?f=arnold-ventures): open its card once the chart is drawn.

@@ -589,6 +589,7 @@ def main():
     s = re.sub(r'<h2 id="web">4\. .*?</h2><p class="sub">.*?</p>', '<h2 id="web">4. Lobbying, statements and other public records</h2><p class="sub">Records beyond grants and tax filings: who lobbies, who advertises, who sits on whose board, and when each side spoke up.</p>', s, flags=re.S)
     s = s.replace('<a href="#web">Web research</a>', '<a href="#web">Public records</a>')
     s = re.sub(r'<p class="by">.*?</p>', '', s)
+    if '/share.js' not in s: s = s.replace('</body>', '<script src="/share.js" defer></script></body>')  # Share on every card, as on the main page
     s = s.replace('</main>', '<p class="by">Made by <a href="https://www.linkedin.com/in/zacharyrosen/" target="_blank" rel="noopener">Zack Rosen</a> and Claude. Zack founded Abundance Network and co-founded California YIMBY, and he supports the bill. Some funders shown here also fund those organizations; grants to them are not counted in the money split. The code and data are open source <a href="https://github.com/zackercodes/abundancedonors" target="_blank" rel="noopener">on GitHub</a>. Edits and pull requests are welcome. <a href="/">Back to the site</a> · <a href="/#analysis">Methodology and corrections</a></p></main>', 1)
 
     built, waiting = [], []

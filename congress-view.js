@@ -68,7 +68,7 @@
     titleEl.textContent = v === 'senate' ? 'The full Senate' : v === 'house' ? 'The full House' : stName(st) + "'s congressional delegation";
     verdictEl.textContent = v === 'ca' ? 'One face per California member, grouped by position, with the two senators first and tagged. A position counts only if the member cast a recorded vote or said it publicly. As of November 27, 2026. Click a face for the evidence behind the call.'
       : v === 'senate' ? 'One face per senator, placed by the vote on final passage: Senate Roll Call 270 on November 19, 2026, which passed 62 to 33 with 5 not voting. Click a face for the record.'
-      : v === 'house' ? 'One face per House member, including the six non-voting delegates, grouped by position. The House has not voted; passing takes ' + need + ' votes, a majority of the ' + voting + ' members who can vote. California members are placed by what they have said publicly. Outside California, members found on record for the bill are placed; the rest have not been researched one by one and are shown as "don\'t know".'
+      : v === 'house' ? ''
       : 'One face per member from ' + stName(st) + '. Senators are placed by their vote on final passage (Senate Roll Call 270, November 19, 2026). The House has not voted. House members found on record for the bill are placed; the rest have not been researched one by one and are shown as "don\'t know".';
     svg.attr('aria-label', set.length + ' portraits, one per member, ringed by position');
     // A state view also uses the stacked grid on a tablet: the three-column layout scaled down to that width makes the names too small.
@@ -147,6 +147,7 @@
     const senG = g.filter((d) => d.sen);
     senG.append('rect').attr('x', -15).attr('y', (d) => rOf(d) - 8).attr('width', 30).attr('height', 15).attr('rx', 7.5).style('fill', 'var(--bg)').attr('stroke', (d) => COLOR[d.pos]).style('pointer-events', 'none');
     senG.append('text').attr('class', 'lab').attr('text-anchor', 'middle').attr('y', (d) => rOf(d) + 3).style('fill', 'var(--fg)').style('font-size', '10px').text('Sen');
+    verdictEl.hidden = !verdictEl.textContent;
     // Mousing over a small face enlarges it, in full colour and from the full-size portrait, with the name under it.
     const ZMAX = 26, unzoom = () => svg.selectAll('g.zoom').remove();
     const zoom = (d) => {
